@@ -4,3 +4,4 @@ H to D,FG11,Isotope editing needs a dedicated atom conservation test,pending
 SF5 for tert-butyl or trifluoromethyl or nitro,FG06,Octahedral sulfur needs dedicated geometry checks beyond generic embedding,pending
 Tropane head to substituted amidines,FG10,Abstract does not establish the exact attachment and stereochemical map,pending
 Fused phenol replacements,FG03,Individual fused ring positions require structure review,pending
+Phenol to pyridine or fused or amino heteroarenes,LKR01,Figure 6 aggregates multiple phenolic series. Individual substitution positions and exit maps require confirmation.,pending

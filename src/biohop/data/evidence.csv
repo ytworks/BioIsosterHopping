@@ -157,6 +157,14 @@ AC078-F,AC078,reported,ACR14,activity,"Abstract, compounds 4 and 7",The boronic 
 AC078-R,AC078,inferred_reverse,ACR14,activity,"Abstract, compounds 4 and 7",The boronic acid 7 bound STAT3 SH2 more strongly than acid 4. The authors report evidence for a covalent component.
 AC079-F,AC079,reported,ACR15,activity,"Abstract, telmisartan 6 and analogue 7. Connectivity in ACR16, ESI p. 41 (6T).",The telmisartan tetrazolone showed AT1 antagonism with Kb 0.14 nM versus 0.44 nM for the parent.
 AC079-R,AC079,inferred_reverse,ACR15,activity,"Abstract, telmisartan 6 and analogue 7. Connectivity in ACR16, ESI p. 41 (6T).",The telmisartan tetrazolone showed AT1 antagonism with Kb 0.14 nM versus 0.44 nM for the parent.
+AC080-F,AC080,reported,LKR01,mmp,Figure 5 and discussion of alpha fluorination,The mean exposed polar surface area (EPSA) increased by 129 units across matched pairs.
+AC080-R,AC080,inferred_reverse,LKR01,mmp,Figure 5 and discussion of alpha fluorination,The mean exposed polar surface area (EPSA) increased by 129 units across matched pairs.
+AC081-F,AC081,reported,LKR01,mmp,Figure 5 and discussion of alpha methylation,Mean EPSA decreased by 19 units across matched pairs.
+AC081-R,AC081,inferred_reverse,LKR01,mmp,Figure 5 and discussion of alpha methylation,Mean EPSA decreased by 19 units across matched pairs.
+AC082-F,AC082,reported,LKR01,mmp,Figure 5 and discussion of the nitro comparison,Mean EPSA decreased by 73 units. The authors use this as a benchmark.
+AC082-R,AC082,inferred_reverse,LKR01,mmp,Figure 5 and discussion of the nitro comparison,Mean EPSA decreased by 73 units. The authors use this as a benchmark.
+AC083-F,AC083,reported,LKR01,mmp,"Figure 5, 1,3,4-oxadiazolones",Mean EPSA decreased by 47 units. The reported change was smaller for the regioisomer in AC018.
+AC083-R,AC083,inferred_reverse,LKR01,mmp,"Figure 5, 1,3,4-oxadiazolones",Mean EPSA decreased by 47 units. The reported change was smaller for the regioisomer in AC018.
 FG001-F,FG001,reported,FG01,literature,Monovalent groups and Table 10,The 8-substituted purines differ in assay response.
 FG001-R,FG001,inferred_reverse,FG01,literature,Monovalent groups and Table 10,The 8-substituted purines differ in assay response.
 FG002-F,FG002,reported,FG01,literature,Table 15,C8 guanosine analogues differ in immune response.
