@@ -73,6 +73,39 @@ def restore_alkenes(mol, product, retained):
     Chem.SetDoubleBondNeighborDirections(product)
 
 
+def symmetrized(before, after):
+    """Permit a dropped stereo label only when substituents have become equivalent."""
+    atom = isinstance(before, Chem.Atom)
+    kind = Chem.StereoType.Atom_Tetrahedral if atom else Chem.StereoType.Bond_Double
+    # Absence alone is inconclusive, e.g. for an alkene distinguished only by H/D.
+    if not any(
+        info.type == kind
+        and info.centeredOn == before.GetIdx()
+        and info.specified == Chem.StereoSpecified.Specified
+        for info in Chem.FindPotentialStereo(before.GetOwningMol())
+    ):
+        return False
+    product = after.GetOwningMol()
+    if any(
+        info.type == kind and info.centeredOn == after.GetIdx()
+        for info in Chem.FindPotentialStereo(product)
+    ):
+        return False
+    ranks = Chem.CanonicalRankAtoms(
+        product, breakTies=False, includeChirality=True, includeIsotopes=True
+    )
+    centers = [after] if atom else [after.GetBeginAtom(), after.GetEndAtom()]
+    for center in centers:
+        ligands = [
+            ranks[b.GetOtherAtomIdx(center.GetIdx())]
+            for b in center.GetBonds()
+            if atom or b.GetIdx() != after.GetIdx()
+        ]
+        if len(ligands) > len(set(ligands)):
+            return True
+    return False
+
+
 def checked_product(mol, product, query, mapped):
     retained = {}
     anchors = {}
@@ -109,7 +142,7 @@ def checked_product(mol, product, query, mapped):
             b.GetIsotope(),
         ):
             raise ValueError("changed retained atom")
-        if a.GetChiralTag() and not b.GetChiralTag():
+        if a.GetChiralTag() and not b.GetChiralTag() and not symmetrized(a, b):
             raise ValueError("lost stereochemistry at a retained atom")
     for bond in mol.GetBonds():
         i, j = bond.GetBeginAtomIdx(), bond.GetEndAtomIdx()
@@ -117,7 +150,7 @@ def checked_product(mol, product, query, mapped):
             other = product.GetBondBetweenAtoms(retained[i], retained[j])
             if not other or bond.GetBondType() != other.GetBondType():
                 raise ValueError("changed bond outside replacement")
-            if bond.GetStereo() and not other.GetStereo():
+            if bond.GetStereo() and not other.GetStereo() and not symmetrized(bond, other):
                 raise ValueError("lost double bond stereochemistry")
     return smiles(product), site
 

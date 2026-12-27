@@ -76,8 +76,9 @@ record and preserve the requested ID in `requested_rule_id`.
   preserved. `atom_indices` are zero-based RDKit indices after ordinary H removal.
 - Use a single connected molecule without atom maps, radicals, dummy atoms, CXSMILES
   or trailing names. The CLI keeps the supplied charge state and tautomer. A local
-  rule may change charge. Isotopes on removed atoms and loss of retained stereo
-  cause a rejected edit. Unspecified stereochemistry remains unspecified.
+  rule may change charge. A tetrahedral or E/Z label can disappear when the edit
+  makes two substituents equivalent. Other or uncertain losses of stereochemistry
+  and isotopes on removed atoms cause a rejected edit. Unspecified stereo stays unspecified.
 - Rules have one to three single-bond attachments to neutral carbon. Some require
   aromatic carbon. A cut through a ring, an extra branch in the replaced part or
   an anchor double-bonded to O, S or N is outside the supported context.

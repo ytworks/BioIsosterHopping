@@ -1,7 +1,9 @@
 import json
 
 import pytest
+from rdkit import Chem
 
+from biohop import chemistry
 from biohop.catalog import Catalog
 from biohop.chemistry import parse, smiles
 from biohop.generate import COLUMNS, generate, select
@@ -54,9 +56,51 @@ def test_keep_neighbors_of_alkene_and_continue_other_sites(db):
 
 
 def test_one_rejected_site_does_not_discard_another(db):
-    rows, errors = generate(db, [db.rules["FG003-F"]], "loss", "O[C@H](F)CCO")
-    assert errors
-    assert [r[2] for r in rows] == [smiles(parse("O[C@H](F)CCF"))]
+    rows, errors = generate(db, [db.rules["FG003-F"]], "loss", "[18OH]CCCO")
+    assert errors == [("FG003-F", "isotope-labelled replacement site")]
+    assert [r[2] for r in rows] == [smiles(parse("[18OH]CCCF"))]
+
+
+@pytest.mark.parametrize(
+    "rule,parent,expected",
+    [
+        ("RG040-F", "O[C@H](c1ccccc1)c1ccncc1", "OC(c1ccncc1)c1ccncc1"),
+        ("RG040-F", "C/C=C(/c1ccncc1)c1ccccc1", "CC=C(c1ccncc1)c1ccncc1"),
+        ("AC015-F", "C[C@H](c1nnn[nH]1)C(=O)O", "CC(c1nnn[nH]1)c1nnn[nH]1"),
+        ("RG040-F", "C[C@H](O)[C@H](c1ccccc1)c1ccncc1", "C[C@H](O)C(c1ccncc1)c1ccncc1"),
+    ],
+)
+def test_symmetrization_removes_only_the_redundant_stereo_label(db, rule, parent, expected):
+    rows, errors = generate(db, [db.rules[rule]], "symmetric", parent)
+    assert not errors
+    assert [r[2] for r in rows] == [smiles(parse(expected))]
+
+
+def test_fluorination_can_remove_or_preserve_stereo_depending_on_site(db):
+    rows, errors = generate(db, [db.rules["FG003-F"]], "both", "O[C@H](F)CCO")
+    assert not errors
+    assert {r[2] for r in rows} == {smiles(parse("FC(F)CCO")), smiles(parse("O[C@H](F)CCF"))}
+
+
+@pytest.mark.parametrize(
+    "parent,expected,error",
+    [
+        ("[2H][C@H](F)CCO", "[2H][C@H](F)CCF", "lost stereochemistry at a retained atom"),
+        ("F/C=C(/Cl)CCO", "F/C=C(/Cl)CCF", "lost double bond stereochemistry"),
+        ("[2H]/C=C/CCO", "[2H]/C=C/CCF", "lost double bond stereochemistry"),
+    ],
+)
+def test_missing_retained_stereo_is_rejected(db, monkeypatch, parent, expected, error):
+    rule = [db.rules["FG003-F"]]
+    rows, errors = generate(db, rule, "intact", parent)
+    assert not errors and [r[2] for r in rows] == [smiles(parse(expected))]
+
+    # Simulate a stereo label dropped by the reaction or subsequent restoration.
+    monkeypatch.setattr(
+        chemistry, "restore_alkenes", lambda _, p, __: Chem.RemoveStereochemistry(p)
+    )
+    rows, errors = generate(db, rule, "loss", parent)
+    assert not rows and errors == [("FG003-F", error)]
 
 
 def test_no_silent_loss_of_isotope(db):
