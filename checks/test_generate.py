@@ -117,3 +117,21 @@ def test_maps_cannot_be_hidden_on_removed_hydrogen_or_zero(text):
         parse(text)
     assert smiles(parse("[H]OC")) == "CO"
     assert smiles(parse("[2H]OC")) == "[2H]OC"
+
+
+def test_repeated_sites_share_parent_and_profile_work(monkeypatch):
+    from unittest.mock import Mock
+
+    db = Catalog()
+    rules = [db.rules["AC015-F"], db.rules["AC001-F"]]
+    canonical = Mock(wraps=Chem.MolToSmiles)
+    loads = Mock(wraps=json.loads)
+    monkeypatch.setattr(Chem, "MolToSmiles", canonical)
+    monkeypatch.setattr(json, "loads", loads)
+    text = "OC(=O)CCC(=O)O"
+    rows, errors = generate(db, rules, "1", text)
+    assert not errors and len(rows) == 2
+    assert rows == generate(db, rules, "1", text)[0]
+    # Products of both edits have a different atom count from the parent.
+    assert sum(c.args[0].GetNumAtoms() == 8 for c in canonical.call_args_list) == 2
+    assert loads.call_count == 2

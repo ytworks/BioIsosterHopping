@@ -3,7 +3,7 @@
 import json
 from collections import defaultdict
 
-from .chemistry import parse, transformations
+from .chemistry import parse, smiles, transformations
 
 COLUMNS = (
     "input_id",
@@ -43,11 +43,14 @@ def enumerate_products(mol, rules):
     """Return unique isomeric product SMILES and all (rule, site) keys, plus failures."""
     routes = defaultdict(set)
     errors = []
+    parent = smiles(mol)
     for rule in rules:
         rid = rule["rule_id"]
         failures = []
         try:
-            for result, site in transformations(mol, rule["reaction_smarts"], failures=failures):
+            for result, site in transformations(
+                mol, rule["reaction_smarts"], failures=failures, parent_smiles=parent
+            ):
                 routes[result].add((rid, site))
         except (ValueError, RuntimeError) as exc:
             failures.append(str(exc))
@@ -57,14 +60,13 @@ def enumerate_products(mol, rules):
 
 def provenance(db, rid, site):
     rule = db.rules[rid]
-    diff = json.loads(db.profiles[rid]["comparison"])
     return (
         rid,
         [rule["source_name"], rule["target_name"]],
         site,
         [e["evidence_type"] for e in db.evidence[rid]],
         [e["reference_id"] for e in db.evidence[rid]],
-        {k: diff[k] for k in ("shared", "lost", "gained", "charge_change", "aromatic_atom_change")},
+        db.changes(rid),
         rule["validation_status"],
         rule["direction"],
     )

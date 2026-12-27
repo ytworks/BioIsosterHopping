@@ -46,6 +46,15 @@ class Catalog:
         for row in records("evidence", directory):
             self.evidence[row["rule_id"]].append(row)
         self.profiles = index(records("pharmacophores", directory), "rule_id")
+        self._changes = {}
+
+    def changes(self, rule_id):
+        """Parse each rule's exported feature summary once per batch catalog."""
+        if rule_id not in self._changes:
+            diff = json.loads(self.profiles[rule_id]["comparison"])
+            keys = ("shared", "lost", "gained", "charge_change", "aromatic_atom_change")
+            self._changes[rule_id] = {key: diff[key] for key in keys}
+        return self._changes[rule_id]
 
     def details(self, rule_id):
         requested = rule_id

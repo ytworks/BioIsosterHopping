@@ -155,9 +155,13 @@ def checked_product(mol, product, query, mapped):
     return smiles(product), site
 
 
-def transformations(mol, pattern, *, failures=None) -> Iterator[tuple[str, tuple[int, ...]]]:
+def transformations(
+    mol, pattern, *, failures=None, parent_smiles=None
+) -> Iterator[tuple[str, tuple[int, ...]]]:
     """Yield one connected product and the original zero-based replacement site."""
     rxn = compile_reaction(pattern)
+    if parent_smiles is None:
+        parent_smiles = smiles(mol)
     query = rxn.GetReactantTemplate(0)
     mapped = {a.GetAtomMapNum(): a.GetIdx() for a in query.GetAtoms() if a.GetAtomMapNum()}
     for (product,) in rxn.RunReactants((mol,), maxProducts=0):
@@ -168,5 +172,5 @@ def transformations(mol, pattern, *, failures=None) -> Iterator[tuple[str, tuple
                 raise
             failures.append(str(exc))
             continue
-        if result and result[0] != smiles(mol):
+        if result and result[0] != parent_smiles:
             yield result
