@@ -7,28 +7,26 @@ name = "biohop"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "numpy" },
     { name = "rdkit" },
-    { name = "scipy" },
 ]
 
 [package.dev-dependencies]
 dev = [
+    { name = "numpy" },
     { name = "pytest" },
     { name = "ruff" },
+    { name = "scipy" },
 ]
 
 [package.metadata]
-requires-dist = [
-    { name = "numpy", specifier = "==2.5.5" },
-    { name = "rdkit", specifier = "==2026.9.3" },
-    { name = "scipy", specifier = "==1.18.1" },
-]
+requires-dist = [{ name = "rdkit", specifier = "==2026.9.3" }]
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "numpy", specifier = "==2.5.5" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "ruff", specifier = ">=0.15,<1" },
+    { name = "scipy", specifier = "==1.18.1" },
 ]
 
 [[package]]

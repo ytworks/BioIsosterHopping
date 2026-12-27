@@ -24,6 +24,8 @@ The CLI generalizes that comparison to other structures. It makes no prediction
 of activity, permeability or synthetic feasibility.
 
 For an existing Python 3.12 environment, install with `python -m pip install .`.
+RDKit brings in NumPy. Only the development environment pins NumPy and
+installs SciPy to rebuild the pharmacophore data.
 The remaining examples use `biohop` on PATH. With uv, prefix it with `uv run --locked`.
 
 ```sh

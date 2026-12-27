@@ -39,7 +39,9 @@ uv run --locked biohop generate --smiles 'Cc1nnn[nH]1' --category acid --reverse
 ```
 
 Python 3.12 の仮想環境があれば `python -m pip install .` でも導入できます。
-その場合は `biohop` から始めます。Docker では初回ビルド時に依存関係を取得します。
+その場合は `biohop` から始めます。NumPy は RDKit の依存関係として入ります。
+NumPy のバージョン固定と SciPy の導入はファーマコフォアを再計算する開発環境だけで行います。
+Docker では初回ビルド時に依存関係を取得します。
 
 ```sh
 docker build -t biohop:dev .

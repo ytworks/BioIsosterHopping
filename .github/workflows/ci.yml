@@ -44,6 +44,13 @@ jobs:
           uv venv --python 3.12 /tmp/wheel
           uv pip install --python /tmp/wheel/bin/python dist/*.whl
           cd /tmp
+          wheel/bin/python - <<'PY'
+          from importlib.metadata import requires
+          from importlib.util import find_spec
+          deps = requires("biohop")
+          assert not any(d.lower().startswith(("numpy", "scipy")) for d in deps), deps
+          assert find_spec("scipy") is None
+          PY
           wheel/bin/biohop validate
           wheel/bin/biohop generate --smiles 'CC(=O)O' -o products.csv
           grep -q AC015-F products.csv
