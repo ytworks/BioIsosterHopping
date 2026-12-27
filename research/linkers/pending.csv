@@ -4,3 +4,7 @@ Urea to 2-aminopyrimidin-4-one,LKR07,Fig. 12 does not establish the second exit 
 Thiourea to 2-methylacrylamide,LKR07,Fig. 17 requires a check of which side was retained and of the alkene geometry.,pending
 Amide to hemiaminal,LKR15,The text following Fig. 4 describes the direct carbonyl reduction product as unstable.,excluded
 Hydrazine and amideoxy series,LKR15,Fig. 4 structures 22 and 23 also modify an adjacent residue. A generic two-point amide edit is insufficient.,excluded
+Ester to azetidine ether,LKR25,The nitrogen substituent of the azetidine must be specified before defining a transferable rule.,pending
+Ester to oxazolidinedione,LKR34,The tryptophan derivative changes the backbone context. The abstract does not resolve the attachment mapping.,pending
+Methyl ester to N-methoxyimidoyl halide,LKR35,The abstract omits the identity and orientation of individual halides for each replacement.,pending
+Glycosidic oxygen to difluoromethylene,LKR36,Anomeric context at both ends is essential to this example and absent from a generic carbon-capped ether rule.,excluded

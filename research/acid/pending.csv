@@ -4,3 +4,8 @@ cis-3-hydroxythietan-3-yl 1-oxide (5),ACR02,Scheme 1 distinguishes cis and trans
 Fluorinated phenol 32,ACR03,The same replacement as 7 was measured on a second scaffold. Count the two observations once.,excluded
 Trifluoromethylsulfonyl phenol,ACR03,The authors report unsuccessful conversion to the sulfone following Scheme 2. No measured pair.,excluded
 cis-thietane 1-oxides 21–23,ACR04,Scheme 1 used cis amine 45. Ring stereochemistry needs a specifically validated representation.,pending
+Phosphinate pTyr mimetics,ACR21,The abstract does not resolve the substituents at phosphorus well enough to encode the reported ligands.,pending
+Monosquarate-amide series,ACR22,The survey found physicochemical measurements for squarate amides. A matched parent carboxylic acid for each example has not been verified.,pending
+2-Furyl as a replacement for COOH,ACR23,Figure 1 presents a computational hypothesis derived from SwissBioisostere. An experimental matched pair needs verification.,pending
+"Cyclopentane-1,2-dione TP receptor study",ACR19,Two distinct cyclic enol connectivities already occur in ACR01. A new attachment mode could not be established from this abstract.,excluded
+Amino acid to 3-oxetanol,ACR20,The oxetanol replacement already appears in ACR02. This study expands synthetic scope.,excluded

@@ -1,0 +1,487 @@
+rule_id,record_id,relation,reference_id,evidence_type,locator,observation
+AC001-F,AC001,reported,ACR01,property,"Table 1, 1 vs 2, and Experimental Section, compound 2",Phenylpropionic acid series. 2 was less acidic than 1 and had a higher unbound plasma fraction.
+AC001-R,AC001,inferred_reverse,ACR01,property,"Table 1, 1 vs 2, and Experimental Section, compound 2",Phenylpropionic acid series. 2 was less acidic than 1 and had a higher unbound plasma fraction.
+AC002-F,AC002,reported,ACR01,property,"Table 1, 1 vs 3, and Experimental Section, compound 3",Phenylpropionic acid series. 3 was among the weak acids with pKa above 8.
+AC002-R,AC002,inferred_reverse,ACR01,property,"Table 1, 1 vs 3, and Experimental Section, compound 3",Phenylpropionic acid series. 3 was among the weak acids with pKa above 8.
+AC003-F,AC003,reported,ACR01,property,"Table 1, 1 vs 4, and Experimental Section, compound 4",Phenylpropionic acid series. The plasma fraction unbound for 4 was 68%.
+AC003-R,AC003,inferred_reverse,ACR01,property,"Table 1, 1 vs 4, and Experimental Section, compound 4",Phenylpropionic acid series. The plasma fraction unbound for 4 was 68%.
+AC004-F,AC004,reported,ACR01,property,"Table 1, 1 vs 5, and Experimental Section, compound 5",Phenylpropionic acid series. The plasma fraction unbound for 5 was 64%.
+AC004-R,AC004,inferred_reverse,ACR01,property,"Table 1, 1 vs 5, and Experimental Section, compound 5",Phenylpropionic acid series. The plasma fraction unbound for 5 was 64%.
+AC005-F,AC005,reported,ACR01,property,"Table 1, 1 vs 6, and Experimental Section, compound 6",Phenylpropionic acid series. The first dissociation of 6 had a pKa below 4.
+AC005-R,AC005,inferred_reverse,ACR01,property,"Table 1, 1 vs 6, and Experimental Section, compound 6",Phenylpropionic acid series. The first dissociation of 6 had a pKa below 4.
+AC006-F,AC006,reported,ACR01,property,"Table 1, 1 vs 7, and Experimental Section, compound 7",Phenylpropionic acid series. 7 had a pKa below 4 and lower apparent permeability than amino squarate 31.
+AC006-R,AC006,inferred_reverse,ACR01,property,"Table 1, 1 vs 7, and Experimental Section, compound 7",Phenylpropionic acid series. 7 had a pKa below 4 and lower apparent permeability than amino squarate 31.
+AC007-F,AC007,reported,ACR01,property,"Table 1, 1 vs 8, and Experimental Section, compound 8",Phenylpropionic acid series. 8 was studied as the sodium salt and belonged to the pKa below 4 group.
+AC007-R,AC007,inferred_reverse,ACR01,property,"Table 1, 1 vs 8, and Experimental Section, compound 8",Phenylpropionic acid series. 8 was studied as the sodium salt and belonged to the pKa below 4 group.
+AC008-F,AC008,reported,ACR01,property,"Table 1, 1 vs 9, and Experimental Section, compound 9",Phenylpropionic acid series. 9 was studied as the sodium salt and belonged to the pKa below 4 group.
+AC008-R,AC008,inferred_reverse,ACR01,property,"Table 1, 1 vs 9, and Experimental Section, compound 9",Phenylpropionic acid series. 9 was studied as the sodium salt and belonged to the pKa below 4 group.
+AC009-F,AC009,reported,ACR01,property,"Table 1, 1 vs 10, and Experimental Section, compound 10",Phenylpropionic acid series. The plasma fraction unbound for 10 was 61%.
+AC009-R,AC009,inferred_reverse,ACR01,property,"Table 1, 1 vs 10, and Experimental Section, compound 10",Phenylpropionic acid series. The plasma fraction unbound for 10 was 61%.
+AC010-F,AC010,reported,ACR01,property,"Table 1, 1 vs 11, and Experimental Section, compound 11",Phenylpropionic acid series. 11 had pKa above 8 and PAMPA log Papp above −5.8.
+AC010-R,AC010,inferred_reverse,ACR01,property,"Table 1, 1 vs 11, and Experimental Section, compound 11",Phenylpropionic acid series. 11 had pKa above 8 and PAMPA log Papp above −5.8.
+AC011-F,AC011,reported,ACR01,property,"Table 1, 1 vs 12, and Experimental Section, compound 12",Phenylpropionic acid series. 12 had pKa 4.94 compared with 4.64 for acid 1.
+AC011-R,AC011,inferred_reverse,ACR01,property,"Table 1, 1 vs 12, and Experimental Section, compound 12",Phenylpropionic acid series. 12 had pKa 4.94 compared with 4.64 for acid 1.
+AC012-F,AC012,reported,ACR01,property,"Table 1, 1 vs 13, and Experimental Section, compound 13",Phenylpropionic acid series. 13 had pKa 5.86 compared with 4.94 for the methylsulfonyl analogue 12.
+AC012-R,AC012,inferred_reverse,ACR01,property,"Table 1, 1 vs 13, and Experimental Section, compound 13",Phenylpropionic acid series. 13 had pKa 5.86 compared with 4.94 for the methylsulfonyl analogue 12.
+AC013-F,AC013,reported,ACR01,property,"Table 1, 1 vs 14, and Experimental Section, compound 14",Phenylpropionic acid series. Partitioning and PAMPA data for 14 were averaged over three experiments.
+AC013-R,AC013,inferred_reverse,ACR01,property,"Table 1, 1 vs 14, and Experimental Section, compound 14",Phenylpropionic acid series. Partitioning and PAMPA data for 14 were averaged over three experiments.
+AC014-F,AC014,reported,ACR01,property,"Table 1, 1 vs 15, and Experimental Section, compound 15",Phenylpropionic acid series. 15 had 77% unbound plasma fraction and PAMPA log Papp above −5.8.
+AC014-R,AC014,inferred_reverse,ACR01,property,"Table 1, 1 vs 15, and Experimental Section, compound 15",Phenylpropionic acid series. 15 had 77% unbound plasma fraction and PAMPA log Papp above −5.8.
+AC015-F,AC015,reported,ACR01,property,"Table 1, 1 vs 16, and Experimental Section, compound 16",Phenylpropionic acid series. 16 showed lower PAMPA permeability than 1 despite similar acidity and logD at pH 7.4.
+AC015-R,AC015,inferred_reverse,ACR01,property,"Table 1, 1 vs 16, and Experimental Section, compound 16",Phenylpropionic acid series. 16 showed lower PAMPA permeability than 1 despite similar acidity and logD at pH 7.4.
+AC016-F,AC016,reported,ACR01,property,"Table 1, 1 vs 17, and Experimental Section, compound 17",Phenylpropionic acid series. 17 gave PAMPA log Papp above −5.8.
+AC016-R,AC016,inferred_reverse,ACR01,property,"Table 1, 1 vs 17, and Experimental Section, compound 17",Phenylpropionic acid series. 17 gave PAMPA log Papp above −5.8.
+AC017-F,AC017,reported,ACR01,property,"Table 1, 1 vs 18, and Experimental Section, compound 18",Phenylpropionic acid series. 18 was among the compounds closest to 1 in logD at pH 7.4.
+AC017-R,AC017,inferred_reverse,ACR01,property,"Table 1, 1 vs 18, and Experimental Section, compound 18",Phenylpropionic acid series. 18 was among the compounds closest to 1 in logD at pH 7.4.
+AC018-F,AC018,reported,ACR01,property,"Table 1, 1 vs 19, and Experimental Section, compound 19",Phenylpropionic acid series. 19 gave pKa 5.73 compared with 4.64 for acid 1.
+AC018-R,AC018,inferred_reverse,ACR01,property,"Table 1, 1 vs 19, and Experimental Section, compound 19",Phenylpropionic acid series. 19 gave pKa 5.73 compared with 4.64 for acid 1.
+AC019-F,AC019,reported,ACR01,property,"Table 1, 1 vs 20, and Experimental Section, compound 20",Phenylpropionic acid series. 20 gave PAMPA log Papp above −5.8.
+AC019-R,AC019,inferred_reverse,ACR01,property,"Table 1, 1 vs 20, and Experimental Section, compound 20",Phenylpropionic acid series. 20 gave PAMPA log Papp above −5.8.
+AC020-F,AC020,reported,ACR01,property,"Table 1, 1 vs 21, and Experimental Section, compound 21",Phenylpropionic acid series. 21 was less soluble than 1 and precipitation made its PAMPA result unreliable.
+AC020-R,AC020,inferred_reverse,ACR01,property,"Table 1, 1 vs 21, and Experimental Section, compound 21",Phenylpropionic acid series. 21 was less soluble than 1 and precipitation made its PAMPA result unreliable.
+AC021-F,AC021,reported,ACR01,property,"Table 1, 1 vs 22, and Experimental Section, compound 22",Phenylpropionic acid series. 22 had pKa below 4 and less than 1% unbound in plasma.
+AC021-R,AC021,inferred_reverse,ACR01,property,"Table 1, 1 vs 22, and Experimental Section, compound 22",Phenylpropionic acid series. 22 had pKa below 4 and less than 1% unbound in plasma.
+AC022-F,AC022,reported,ACR01,property,"Table 1, 1 vs 23, and Experimental Section, compound 23",Phenylpropionic acid series. 23 had less than 1% unbound in plasma.
+AC022-R,AC022,inferred_reverse,ACR01,property,"Table 1, 1 vs 23, and Experimental Section, compound 23",Phenylpropionic acid series. 23 had less than 1% unbound in plasma.
+AC023-F,AC023,reported,ACR01,property,"Table 1, 1 vs 24, and Experimental Section, compound 24",Phenylpropionic acid series. 24 was among the compounds closest to 1 in logD at pH 7.4.
+AC023-R,AC023,inferred_reverse,ACR01,property,"Table 1, 1 vs 24, and Experimental Section, compound 24",Phenylpropionic acid series. 24 was among the compounds closest to 1 in logD at pH 7.4.
+AC024-F,AC024,reported,ACR01,property,"Table 1, 1 vs 25, and Experimental Section, compound 25","Phenylpropionic acid series. 25 was in the cyclic 1,3-dione group with logD at pH 7.4 close to 1."
+AC024-R,AC024,inferred_reverse,ACR01,property,"Table 1, 1 vs 25, and Experimental Section, compound 25","Phenylpropionic acid series. 25 was in the cyclic 1,3-dione group with logD at pH 7.4 close to 1."
+AC025-F,AC025,reported,ACR01,property,"Table 1, 1 vs 26, and Experimental Section, compound 26","Phenylpropionic acid series. 26 was in the cyclic 1,3-dione group with logD at pH 7.4 close to 1."
+AC025-R,AC025,inferred_reverse,ACR01,property,"Table 1, 1 vs 26, and Experimental Section, compound 26","Phenylpropionic acid series. 26 was in the cyclic 1,3-dione group with logD at pH 7.4 close to 1."
+AC026-F,AC026,reported,ACR01,property,"Table 1, 1 vs 27, and Experimental Section, compound 27","Phenylpropionic acid series. 27 was in the cyclic 1,3-dione group with logD at pH 7.4 close to 1."
+AC026-R,AC026,inferred_reverse,ACR01,property,"Table 1, 1 vs 27, and Experimental Section, compound 27","Phenylpropionic acid series. 27 was in the cyclic 1,3-dione group with logD at pH 7.4 close to 1."
+AC027-F,AC027,reported,ACR01,property,"Table 1, 1 vs 28, and Experimental Section, compound 28",Phenylpropionic acid series. 28 gave PAMPA log Papp above −5.8.
+AC027-R,AC027,inferred_reverse,ACR01,property,"Table 1, 1 vs 28, and Experimental Section, compound 28",Phenylpropionic acid series. 28 gave PAMPA log Papp above −5.8.
+AC028-F,AC028,reported,ACR01,property,"Table 1, 1 vs 29, and Experimental Section, compound 29",Phenylpropionic acid series. 29 gave PAMPA log Papp above −5.8.
+AC028-R,AC028,inferred_reverse,ACR01,property,"Table 1, 1 vs 29, and Experimental Section, compound 29",Phenylpropionic acid series. 29 gave PAMPA log Papp above −5.8.
+AC029-F,AC029,reported,ACR01,property,"Table 1, 1 vs 30, and Experimental Section, compound 30",Phenylpropionic acid series. The squaric acid derivative 30 had pKa below 4.
+AC029-R,AC029,inferred_reverse,ACR01,property,"Table 1, 1 vs 30, and Experimental Section, compound 30",Phenylpropionic acid series. The squaric acid derivative 30 had pKa below 4.
+AC030-F,AC030,reported,ACR01,property,"Table 1, 1 vs 31, and Experimental Section, compound 31",Phenylpropionic acid series. 31 had pKa below 4 and appeared more permeable than phosphinic acid 7.
+AC030-R,AC030,inferred_reverse,ACR01,property,"Table 1, 1 vs 31, and Experimental Section, compound 31",Phenylpropionic acid series. 31 had pKa below 4 and appeared more permeable than phosphinic acid 7.
+AC031-F,AC031,reported,ACR01,property,"Table 1, 1 vs 32, and Experimental Section, compound 32",Phenylpropionic acid series. Nonspecific binding made the PAMPA result for 32 unreliable.
+AC031-R,AC031,inferred_reverse,ACR01,property,"Table 1, 1 vs 32, and Experimental Section, compound 32",Phenylpropionic acid series. Nonspecific binding made the PAMPA result for 32 unreliable.
+AC032-F,AC032,reported,ACR01,property,"Table 1, 1 vs 33, and Experimental Section, compound 33",Phenylpropionic acid series. Precipitation made the PAMPA result for 33 unreliable.
+AC032-R,AC032,inferred_reverse,ACR01,property,"Table 1, 1 vs 33, and Experimental Section, compound 33",Phenylpropionic acid series. Precipitation made the PAMPA result for 33 unreliable.
+AC033-F,AC033,reported,ACR01,property,"Table 1, 1 vs 34, and Experimental Section, compound 34",Phenylpropionic acid series. 34 could not be detected after 24 h in the aqueous solubility assay.
+AC033-R,AC033,inferred_reverse,ACR01,property,"Table 1, 1 vs 34, and Experimental Section, compound 34",Phenylpropionic acid series. 34 could not be detected after 24 h in the aqueous solubility assay.
+AC034-F,AC034,reported,ACR01,property,"Table 1, 1 vs 35, and Experimental Section, compound 35",Phenylpropionic acid series. 35 gave PAMPA log Papp above −5.8.
+AC034-R,AC034,inferred_reverse,ACR01,property,"Table 1, 1 vs 35, and Experimental Section, compound 35",Phenylpropionic acid series. 35 gave PAMPA log Papp above −5.8.
+AC035-F,AC035,reported,ACR01,property,"Table 1, 1 vs 36, and Experimental Section, compound 36",Phenylpropionic acid series. 36 gave PAMPA log Papp above −5.8.
+AC035-R,AC035,inferred_reverse,ACR01,property,"Table 1, 1 vs 36, and Experimental Section, compound 36",Phenylpropionic acid series. 36 gave PAMPA log Papp above −5.8.
+AC036-F,AC036,reported,ACR02,property,"Table 1, 1 vs 3, and Scheme 1",Phenylpropionic acid series. 3 had pKa above 12 but retained measurable binding to the H-bond acceptor probe.
+AC036-R,AC036,inferred_reverse,ACR02,property,"Table 1, 1 vs 3, and Scheme 1",Phenylpropionic acid series. 3 had pKa above 12 but retained measurable binding to the H-bond acceptor probe.
+AC037-F,AC037,reported,ACR02,property,"Table 1, 1 vs 4, and Scheme 1",Phenylpropionic acid series. 4 showed pKa above the assay limit of 12.
+AC037-R,AC037,inferred_reverse,ACR02,property,"Table 1, 1 vs 4, and Scheme 1",Phenylpropionic acid series. 4 showed pKa above the assay limit of 12.
+AC038-F,AC038,reported,ACR02,property,"Table 1, 1 vs 6, and Scheme 1","Phenylpropionic acid series. Sulfone 6 gave pKa around 9.3, lower than thietanol 4 and higher than acid 1."
+AC038-R,AC038,inferred_reverse,ACR02,property,"Table 1, 1 vs 6, and Scheme 1","Phenylpropionic acid series. Sulfone 6 gave pKa around 9.3, lower than thietanol 4 and higher than acid 1."
+AC039-F,AC039,reported,ACR03,property,"Table 1, 2 vs 3, and Scheme 1",para-Aminophenylpropionic acid series. 3 had an alcohol pKa of 7.96 and logD at pH 7.4 of 3.04.
+AC039-R,AC039,inferred_reverse,ACR03,property,"Table 1, 2 vs 3, and Scheme 1",para-Aminophenylpropionic acid series. 3 had an alcohol pKa of 7.96 and logD at pH 7.4 of 3.04.
+AC040-F,AC040,reported,ACR03,property,"Table 1, 2 vs 4, and Scheme 1","para-Aminophenylpropionic acid series. The logD at pH 7.4 of 4 was 1.46, below the 1.83 for 5."
+AC040-R,AC040,inferred_reverse,ACR03,property,"Table 1, 2 vs 4, and Scheme 1","para-Aminophenylpropionic acid series. The logD at pH 7.4 of 4 was 1.46, below the 1.83 for 5."
+AC041-F,AC041,reported,ACR03,property,"Table 1, 2 vs 5, and Scheme 1",para-Aminophenylpropionic acid series. 5 had an alcohol pKa of 11.67 and logD at pH 7.4 of 1.83.
+AC041-R,AC041,inferred_reverse,ACR03,property,"Table 1, 2 vs 5, and Scheme 1",para-Aminophenylpropionic acid series. 5 had an alcohol pKa of 11.67 and logD at pH 7.4 of 1.83.
+AC042-F,AC042,reported,ACR03,property,"Table 1, 2 vs 6, and Scheme 1",para-Aminophenylpropionic acid series. 6 gave logD at pH 7.4 of 0.92 and alcohol pKa above 12.
+AC042-R,AC042,inferred_reverse,ACR03,property,"Table 1, 2 vs 6, and Scheme 1",para-Aminophenylpropionic acid series. 6 gave logD at pH 7.4 of 0.92 and alcohol pKa above 12.
+AC043-F,AC043,reported,ACR03,property,"Table 1, 2 vs 7, and Scheme 2",para-Aminophenylpropionic acid series. The phenol in 7 had pKa 8.85. Analogue 32 without the para amino group gave pKa 8.91.
+AC043-R,AC043,inferred_reverse,ACR03,property,"Table 1, 2 vs 7, and Scheme 2",para-Aminophenylpropionic acid series. The phenol in 7 had pKa 8.85. Analogue 32 without the para amino group gave pKa 8.91.
+AC044-F,AC044,reported,ACR03,property,"Table 1, 2 vs 8, and Scheme 2","para-Aminophenylpropionic acid series. The measured logD at pH 7.4 of 8 was 2.29, over two units below the prediction."
+AC044-R,AC044,inferred_reverse,ACR03,property,"Table 1, 2 vs 8, and Scheme 2","para-Aminophenylpropionic acid series. The measured logD at pH 7.4 of 8 was 2.29, over two units below the prediction."
+AC045-F,AC045,reported,ACR03,property,"Table 1, 2 vs 9, and Scheme 2",para-Aminophenylpropionic acid series. 9 had a phenolic pKa of 9.51 and measured logD at pH 7.4 of 2.72.
+AC045-R,AC045,inferred_reverse,ACR03,property,"Table 1, 2 vs 9, and Scheme 2",para-Aminophenylpropionic acid series. 9 had a phenolic pKa of 9.51 and measured logD at pH 7.4 of 2.72.
+AC046-F,AC046,reported,ACR03,property,"Table 1, 2 vs 10, and Scheme 2","para-Aminophenylpropionic acid series. The phenol in 10 had pKa 7.93, below the 9.51 measured for sulfide 9."
+AC046-R,AC046,inferred_reverse,ACR03,property,"Table 1, 2 vs 10, and Scheme 2","para-Aminophenylpropionic acid series. The phenol in 10 had pKa 7.93, below the 9.51 measured for sulfide 9."
+AC047-F,AC047,reported,ACR04,property,"Table 1 and Figure 3, 12 vs 13",In the sulfonamide series the measured pKa of 13 was 10.45 compared with 4.91 for control 12.
+AC047-R,AC047,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 12 vs 13",In the sulfonamide series the measured pKa of 13 was 10.45 compared with 4.91 for control 12.
+AC048-F,AC048,reported,ACR04,property,"Table 1 and Figure 3, 12 vs 14",In the sulfonamide series the measured pKa of 14 was above 12 compared with 4.91 for control 12.
+AC048-R,AC048,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 12 vs 14",In the sulfonamide series the measured pKa of 14 was above 12 compared with 4.91 for control 12.
+AC049-F,AC049,reported,ACR04,property,"Table 1 and Figure 3, 9 vs 15",In the sulfonamide series the measured pKa of 15 was 10.05 compared with 4.75 for control 9.
+AC049-R,AC049,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 9 vs 15",In the sulfonamide series the measured pKa of 15 was 10.05 compared with 4.75 for control 9.
+AC050-F,AC050,reported,ACR04,property,"Table 1 and Figure 3, 11 vs 16",In the sulfonamide series the measured pKa of 16 was 10.29 compared with 4.49 for control 11.
+AC050-R,AC050,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 11 vs 16",In the sulfonamide series the measured pKa of 16 was 10.29 compared with 4.49 for control 11.
+AC051-F,AC051,reported,ACR04,property,"Table 1 and Figure 3, 10 vs 17",In the sulfonamide series the measured pKa of 17 was 11.02 compared with 5.79 for control 10.
+AC051-R,AC051,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 10 vs 17",In the sulfonamide series the measured pKa of 17 was 11.02 compared with 5.79 for control 10.
+AC052-F,AC052,reported,ACR04,property,"Table 1 and Figure 3, 9 vs 18",In the sulfonamide series the measured pKa of 18 was 10.45 compared with 4.75 for control 9.
+AC052-R,AC052,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 9 vs 18",In the sulfonamide series the measured pKa of 18 was 10.45 compared with 4.75 for control 9.
+AC053-F,AC053,reported,ACR04,property,"Table 1 and Figure 3, 11 vs 19",In the sulfonamide series the measured pKa of 19 was above 12 compared with 4.49 for control 11.
+AC053-R,AC053,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 11 vs 19",In the sulfonamide series the measured pKa of 19 was above 12 compared with 4.49 for control 11.
+AC054-F,AC054,reported,ACR04,property,"Table 1 and Figure 3, 10 vs 20",In the sulfonamide series the measured pKa of 20 was 11.93 compared with 5.79 for control 10.
+AC054-R,AC054,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 10 vs 20",In the sulfonamide series the measured pKa of 20 was 11.93 compared with 5.79 for control 10.
+AC055-F,AC055,reported,ACR04,property,"Table 1 and Figure 3, 9 vs 24",In the sulfonamide series the measured pKa of 24 was 9.44 compared with 4.75 for control 9.
+AC055-R,AC055,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 9 vs 24",In the sulfonamide series the measured pKa of 24 was 9.44 compared with 4.75 for control 9.
+AC056-F,AC056,reported,ACR04,property,"Table 1 and Figure 3, 11 vs 25",In the sulfonamide series the measured pKa of 25 was 10.22 compared with 4.49 for control 11.
+AC056-R,AC056,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 11 vs 25",In the sulfonamide series the measured pKa of 25 was 10.22 compared with 4.49 for control 11.
+AC057-F,AC057,reported,ACR04,property,"Table 1 and Figure 3, 10 vs 26",In the sulfonamide series the measured pKa of 26 was 9.58 compared with 5.79 for control 10.
+AC057-R,AC057,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 10 vs 26",In the sulfonamide series the measured pKa of 26 was 9.58 compared with 5.79 for control 10.
+AC058-F,AC058,reported,ACR04,property,"Table 1 and Figure 3, 9 vs 27",In the sulfonamide series the measured pKa of 27 was 5.22 compared with 4.75 for control 9.
+AC058-R,AC058,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 9 vs 27",In the sulfonamide series the measured pKa of 27 was 5.22 compared with 4.75 for control 9.
+AC059-F,AC059,reported,ACR04,property,"Table 1 and Figure 3, 11 vs 28",In the sulfonamide series the measured pKa of 28 was 6.62 compared with 4.49 for control 11.
+AC059-R,AC059,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 11 vs 28",In the sulfonamide series the measured pKa of 28 was 6.62 compared with 4.49 for control 11.
+AC060-F,AC060,reported,ACR04,property,"Table 1 and Figure 3, 10 vs 29",In the sulfonamide series the measured pKa of 29 was 5.62 compared with 5.79 for control 10.
+AC060-R,AC060,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 10 vs 29",In the sulfonamide series the measured pKa of 29 was 5.62 compared with 5.79 for control 10.
+AC061-F,AC061,reported,ACR04,property,"Table 1 and Figure 3, 9 vs 30",In the sulfonamide series the measured pKa of 30 was 6.34 compared with 4.75 for control 9.
+AC061-R,AC061,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 9 vs 30",In the sulfonamide series the measured pKa of 30 was 6.34 compared with 4.75 for control 9.
+AC062-F,AC062,reported,ACR04,property,"Table 1 and Figure 3, 11 vs 31",In the sulfonamide series the measured pKa of 31 was 5.93 compared with 4.49 for control 11.
+AC062-R,AC062,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 11 vs 31",In the sulfonamide series the measured pKa of 31 was 5.93 compared with 4.49 for control 11.
+AC063-F,AC063,reported,ACR04,property,"Table 1 and Figure 3, 10 vs 32",In the sulfonamide series the measured pKa of 32 was 6.42 compared with 5.79 for control 10.
+AC063-R,AC063,inferred_reverse,ACR04,property,"Table 1 and Figure 3, 10 vs 32",In the sulfonamide series the measured pKa of 32 was 6.42 compared with 5.79 for control 10.
+AC064-F,AC064,reported,ACR05,activity,"Abstract, GXVPML series, Pmp","In the PI3K C-terminal SH2 binding assay, the Pmp peptide was weaker than the pTyr peptide."
+AC064-R,AC064,inferred_reverse,ACR05,activity,"Abstract, GXVPML series, Pmp","In the PI3K C-terminal SH2 binding assay, the Pmp peptide was weaker than the pTyr peptide."
+AC065-F,AC065,reported,ACR05,activity,"Abstract, GXVPML series, HPmp",HPmp had the lowest binding potency in the PI3K C-terminal SH2 peptide series.
+AC065-R,AC065,inferred_reverse,ACR05,activity,"Abstract, GXVPML series, HPmp",HPmp had the lowest binding potency in the PI3K C-terminal SH2 peptide series.
+AC066-F,AC066,reported,ACR05,activity,"Abstract, GXVPML series, FPmp",FPmp ranked above Pmp and below pTyr in the PI3K C-terminal SH2 binding assay.
+AC066-R,AC066,inferred_reverse,ACR05,activity,"Abstract, GXVPML series, FPmp",FPmp ranked above Pmp and below pTyr in the PI3K C-terminal SH2 binding assay.
+AC067-F,AC067,reported,ACR05,activity,"Abstract, GXVPML series, F2Pmp",F2Pmp and pTyr ranked equally in the PI3K C-terminal SH2 assay with this peptide scaffold.
+AC067-R,AC067,inferred_reverse,ACR05,activity,"Abstract, GXVPML series, F2Pmp",F2Pmp and pTyr ranked equally in the PI3K C-terminal SH2 assay with this peptide scaffold.
+AC068-F,AC068,reported,ACR06,activity,"Abstract, cmT (5), initial series",The cmT analogue gave IC50 2.5 µM in the reported Grb2 SH2 Biacore series.
+AC068-R,AC068,inferred_reverse,ACR06,activity,"Abstract, cmT (5), initial series",The cmT analogue gave IC50 2.5 µM in the reported Grb2 SH2 Biacore series.
+AC069-F,AC069,reported,ACR06,activity,"Abstract, cmF (6), initial series",The cmF analogue gave IC50 65 µM in the reported Grb2 SH2 Biacore series.
+AC069-R,AC069,inferred_reverse,ACR06,activity,"Abstract, cmF (6), initial series",The cmF analogue gave IC50 65 µM in the reported Grb2 SH2 Biacore series.
+AC070-F,AC070,reported,ACR06,activity,"Abstract, F2cmF (7), initial series",The F2cmF analogue gave IC50 28 µM in the reported Grb2 SH2 Biacore series.
+AC070-R,AC070,inferred_reverse,ACR06,activity,"Abstract, F2cmF (7), initial series",The F2cmF analogue gave IC50 28 µM in the reported Grb2 SH2 Biacore series.
+AC071-F,AC071,reported,ACR07,activity,"Abstract, OMT (5) and peptide 13",The SH-PTP2 SH2 inhibitor bearing OMT showed potency similar to its F2Pmp counterpart.
+AC071-R,AC071,inferred_reverse,ACR07,activity,"Abstract, OMT (5) and peptide 13",The SH-PTP2 SH2 inhibitor bearing OMT showed potency similar to its F2Pmp counterpart.
+AC072-F,AC072,reported,ACR08,activity,"Abstract, FOMT (6) in peptides 21 and 22","In PI3K SH2 competition, FOMT gave IC50 18 µM versus 14 µM for OMT."
+AC072-R,AC072,inferred_reverse,ACR08,activity,"Abstract, FOMT (6) in peptides 21 and 22","In PI3K SH2 competition, FOMT gave IC50 18 µM versus 14 µM for OMT."
+AC073-F,AC073,reported,ACR09,activity,"Abstract, Pmf in Grb2 SH2 ligands",The reported Pmf inhibitors reached 8 nM in extracellular Grb2 binding assays.
+AC073-R,AC073,inferred_reverse,ACR09,activity,"Abstract, Pmf in Grb2 SH2 ligands",The reported Pmf inhibitors reached 8 nM in extracellular Grb2 binding assays.
+AC074-F,AC074,reported,ACR10,literature,"Abstract, 4-(alpha-hydroxymalonyl)phenylalanine",The free headgroup was incorporated into a Grb2-binding tripeptide. The whole-cell comparison used ester prodrugs.
+AC074-R,AC074,inferred_reverse,ACR10,literature,"Abstract, 4-(alpha-hydroxymalonyl)phenylalanine",The free headgroup was incorporated into a Grb2-binding tripeptide. The whole-cell comparison used ester prodrugs.
+AC075-F,AC075,reported,ACR11,literature,"Abstract, Cpp",The Cpp residue was incorporated into nonpeptide Src SH2 ligands.
+AC075-R,AC075,inferred_reverse,ACR11,literature,"Abstract, Cpp",The Cpp residue was incorporated into nonpeptide Src SH2 ligands.
+AC076-F,AC076,reported,ACR12,activity,"Abstract, 3-carboxy-4-carboxymethyloxyphenylalanine",The EGFR-derived peptide comparison reported a PTP1B Ki of 3.6 µM for this dicarboxylic motif.
+AC076-R,AC076,inferred_reverse,ACR12,activity,"Abstract, 3-carboxy-4-carboxymethyloxyphenylalanine",The EGFR-derived peptide comparison reported a PTP1B Ki of 3.6 µM for this dicarboxylic motif.
+AC077-F,AC077,reported,ACR13,activity,"Abstract, 3-(2-carboxyethyl)tyrosine",The sulfoxide-cyclized peptide with this side chain gave Grb2 SH2 IC50 1.1 µM.
+AC077-R,AC077,inferred_reverse,ACR13,activity,"Abstract, 3-(2-carboxyethyl)tyrosine",The sulfoxide-cyclized peptide with this side chain gave Grb2 SH2 IC50 1.1 µM.
+AC078-F,AC078,reported,ACR14,activity,"Abstract, compounds 4 and 7",The boronic acid 7 bound STAT3 SH2 more strongly than acid 4. The authors report evidence for a covalent component.
+AC078-R,AC078,inferred_reverse,ACR14,activity,"Abstract, compounds 4 and 7",The boronic acid 7 bound STAT3 SH2 more strongly than acid 4. The authors report evidence for a covalent component.
+AC079-F,AC079,reported,ACR15,activity,"Abstract, telmisartan 6 and analogue 7. Connectivity in ACR16, ESI p. 41 (6T).",The telmisartan tetrazolone showed AT1 antagonism with Kb 0.14 nM versus 0.44 nM for the parent.
+AC079-R,AC079,inferred_reverse,ACR15,activity,"Abstract, telmisartan 6 and analogue 7. Connectivity in ACR16, ESI p. 41 (6T).",The telmisartan tetrazolone showed AT1 antagonism with Kb 0.14 nM versus 0.44 nM for the parent.
+FG001-F,FG001,reported,FG01,literature,Monovalent groups and Table 10,The 8-substituted purines differ in assay response.
+FG001-R,FG001,inferred_reverse,FG01,literature,Monovalent groups and Table 10,The 8-substituted purines differ in assay response.
+FG002-F,FG002,reported,FG01,literature,Table 15,C8 guanosine analogues differ in immune response.
+FG002-R,FG002,inferred_reverse,FG01,literature,Table 15,C8 guanosine analogues differ in immune response.
+FG003-F,FG003,reported,FG02,literature,Table 2 and hydroxyl discussion,Listed as an OH surrogate in glycomimetics.
+FG003-R,FG003,inferred_reverse,FG02,literature,Table 2 and hydroxyl discussion,Listed as an OH surrogate in glycomimetics.
+FG004-F,FG004,reported,FG02,literature,Hydroxyl discussion,SeH is cited as a possible OH surrogate.
+FG004-R,FG004,inferred_reverse,FG02,literature,Hydroxyl discussion,SeH is cited as a possible OH surrogate.
+FG005-F,FG005,reported,FG03,literature,Fig. 30 compounds 83a/b and 84a/b,Hydroxymethyl derivatives were compared in a GluN2B series.
+FG005-R,FG005,inferred_reverse,FG03,literature,Fig. 30 compounds 83a/b and 84a/b,Hydroxymethyl derivatives were compared in a GluN2B series.
+FG006-F,FG006,reported,FG01,literature,Fig. 61,Catechol meta OH surrogates were studied in an adrenergic series.
+FG006-R,FG006,inferred_reverse,FG01,literature,Fig. 61,Catechol meta OH surrogates were studied in an adrenergic series.
+FG007-F,FG007,reported,FG01,literature,Fig. 61,The ureido group is included among meta OH surrogates.
+FG007-R,FG007,inferred_reverse,FG01,literature,Fig. 61,The ureido group is included among meta OH surrogates.
+FG008-F,FG008,reported,FG03,literature,Discussion of 1-OH and 1-CF2H,The review considers weak hydrogen bonding by CF2H.
+FG008-R,FG008,inferred_reverse,FG03,literature,Discussion of 1-OH and 1-CF2H,The review considers weak hydrogen bonding by CF2H.
+FG009-F,FG009,reported,FG01,literature,Table 11,Pyridyl thioureas tolerated both groups in the reported series.
+FG009-R,FG009,inferred_reverse,FG01,literature,Table 11,Pyridyl thioureas tolerated both groups in the reported series.
+FG010-F,FG010,reported,FG01,literature,Table 11,Methyl showed a weaker response in the thiourea series.
+FG010-R,FG010,inferred_reverse,FG01,literature,Table 11,Methyl showed a weaker response in the thiourea series.
+FG011-F,FG011,reported,FG01,literature,Table 15,Hydroxyl and bromine were compared at C8.
+FG011-R,FG011,inferred_reverse,FG01,literature,Table 15,Hydroxyl and bromine were compared at C8.
+FG012-F,FG012,reported,FG01,literature,Table 15,The thiol analogue was more potent in this series.
+FG012-R,FG012,inferred_reverse,FG01,literature,Table 15,The thiol analogue was more potent in this series.
+FG013-F,FG013,reported,FG08,mmp,Matched pair analysis of F and Cl substituted analogues,Small aggregate differences in potency coexist with substantial individual differences.
+FG013-R,FG013,inferred_reverse,FG08,mmp,Matched pair analysis of F and Cl substituted analogues,Small aggregate differences in potency coexist with substantial individual differences.
+FG014-F,FG014,reported,FG01,literature,Discussion of muscarinic binding ratios before Fig. 16,An amino analogue had a higher binding ratio.
+FG014-R,FG014,inferred_reverse,FG01,literature,Discussion of muscarinic binding ratios before Fig. 16,An amino analogue had a higher binding ratio.
+FG015-F,FG015,reported,FG01,literature,Discussion preceding Table 10,CF3 is discussed as an electronic variation of methyl.
+FG015-R,FG015,inferred_reverse,FG01,literature,Discussion preceding Table 10,CF3 is discussed as an electronic variation of methyl.
+FG016-F,FG016,reported,FG04,property,Abstract comparative series,Bosentan and vercirnon analogues were used for substituent comparisons.
+FG016-R,FG016,inferred_reverse,FG04,property,Abstract comparative series,Bosentan and vercirnon analogues were used for substituent comparisons.
+FG017-F,FG017,reported,FG04,property,Abstract comparative series,A bridged substituent was compared with tert-butyl.
+FG017-R,FG017,inferred_reverse,FG04,property,Abstract comparative series,A bridged substituent was compared with tert-butyl.
+FG018-F,FG018,reported,FG12,literature,Abstract on geminal substitution,The paper describes geminal TFCP analogues as tert-butyl surrogates.
+FG018-R,FG018,inferred_reverse,FG12,literature,Abstract on geminal substitution,The paper describes geminal TFCP analogues as tert-butyl surrogates.
+FG019-F,FG019,reported,FG05,property,Abstract on the GSM analogue,The oxetane analogue had lower lipophilicity in the reported comparison.
+FG019-R,FG019,inferred_reverse,FG05,property,Abstract on the GSM analogue,The oxetane analogue had lower lipophilicity in the reported comparison.
+FG020-F,FG020,reported,FG07,activity,Abstract 2a vs 2c,The oxygen analogue showed lower H2 antagonist potency.
+FG021-F,FG021,reported,FG07,activity,Abstract 2a vs 2d,The guanidine showed lower antagonist potency.
+FG021-R,FG021,inferred_reverse,FG07,activity,Abstract 2a vs 2d,The guanidine showed lower antagonist potency.
+FG022-F,FG022,reported,FG07,activity,Abstract 2a vs 2b,Cimetidine and metiamide were compared as H2 antagonists.
+FG022-F,LK043,reported,LKR07,literature,"Fig. 8, metiamide 25 and cimetidine 26",The review traces the change from a thiourea to a cyanoguanidine during the development of histamine H2 antagonists.
+FG022-R,FG022,inferred_reverse,FG07,activity,Abstract 2a vs 2b,Cimetidine and metiamide were compared as H2 antagonists.
+FG022-R,LK043,inferred_reverse,LKR07,literature,"Fig. 8, metiamide 25 and cimetidine 26",The review traces the change from a thiourea to a cyanoguanidine during the development of histamine H2 antagonists.
+FG023-F,FG023,reported,FG07,activity,Abstract 2d and 2e,The nitro derivative is reported as a potent antagonist.
+FG023-R,FG023,inferred_reverse,FG07,activity,Abstract 2d and 2e,The nitro derivative is reported as a potent antagonist.
+FG024-F,FG024,reported,FG09,activity,Compound 30 and discussion of 30 and 32,Cyano analogues retained modest activity.
+FG024-R,FG024,inferred_reverse,FG09,activity,Compound 30 and discussion of 30 and 32,Cyano analogues retained modest activity.
+FG025-F,FG025,reported,FG09,activity,Discussion of compounds 30 and 32,The geminal dinitrile was among analogues with modest effects.
+FG025-R,FG025,inferred_reverse,FG09,activity,Discussion of compounds 30 and 32,The geminal dinitrile was among analogues with modest effects.
+FG026-F,FG026,reported,FG09,activity,Title and discussion of aliphatic nitro replacement,CF3 was examined as an alternative to an aliphatic nitro group.
+FG026-R,FG026,inferred_reverse,FG09,activity,Title and discussion of aliphatic nitro replacement,CF3 was examined as an alternative to an aliphatic nitro group.
+LK001-F,LK001,reported,LKR01,mmp,Fig. 2,Amide to ester matched pairs in the Merck collection showed lower mean chromatographic exposed polarity.
+LK001-R,LK001,inferred_reverse,LKR01,mmp,Fig. 2,Amide to ester matched pairs in the Merck collection showed lower mean chromatographic exposed polarity.
+LK002-F,LK002,reported,LKR01,mmp,Fig. 2,N-methylation lowered mean EPSA in the sampled amide pairs.
+LK002-R,LK002,inferred_reverse,LKR01,mmp,Fig. 2,N-methylation lowered mean EPSA in the sampled amide pairs.
+LK003-F,LK003,reported,LKR01,mmp,Fig. 2,The sulfonamide series gave a modest increase in mean EPSA relative to the amides.
+LK003-R,LK003,inferred_reverse,LKR01,mmp,Fig. 2,The sulfonamide series gave a modest increase in mean EPSA relative to the amides.
+LK004-F,LK004,reported,LKR01,mmp,Fig. 2,Thioamide pairs had slightly higher mean EPSA in the chromatographic assay.
+LK004-R,LK004,inferred_reverse,LKR01,mmp,Fig. 2,Thioamide pairs had slightly higher mean EPSA in the chromatographic assay.
+LK005-F,LK005,reported,LKR01,mmp,Fig. 2 and discussion of amidine basicity,The extent of the EPSA increase depended on amidine basicity in the matched series.
+LK005-R,LK005,inferred_reverse,LKR01,mmp,Fig. 2 and discussion of amidine basicity,The extent of the EPSA increase depended on amidine basicity in the matched series.
+LK006-F,LK006,reported,LKR01,mmp,Fig. 2 and matched pair 1 to 2,The reduction in EPSA was particularly marked in the subset with an adjacent free carboxyl group.
+LK006-R,LK006,inferred_reverse,LKR01,mmp,Fig. 2 and matched pair 1 to 2,The reduction in EPSA was particularly marked in the subset with an adjacent free carboxyl group.
+LK007-F,LK007,reported,LKR01,mmp,Fig. 4A,Mean EPSA fell for linear amide to carbamate pairs and rose for cyclic pairs.
+LK007-R,LK007,inferred_reverse,LKR01,mmp,Fig. 4A,Mean EPSA fell for linear amide to carbamate pairs and rose for cyclic pairs.
+LK008-F,LK008,reported,LKR04,mmp,"Abstract, 12 benzamide pairs",Benzamides and aryl aminooxetanes exhibited broadly similar property profiles. Crystallography showed distinct exit vectors.
+LK008-R,LK008,inferred_reverse,LKR04,mmp,"Abstract, 12 benzamide pairs",Benzamides and aryl aminooxetanes exhibited broadly similar property profiles. Crystallography showed distinct exit vectors.
+LK009-F,LK009,reported,LKR02,literature,Fig. 40 and accompanying western amide discussion,Reversing the western amide in an immunosuppressive series gave active analogues. This rule only reverses the bond orientation.
+LK009-R,LK009,inferred_reverse,LKR02,literature,Fig. 40 and accompanying western amide discussion,Reversing the western amide in an immunosuppressive series gave active analogues. This rule only reverses the bond orientation.
+LK010-F,LK010,reported,LKR02,literature,"Fig. 42, 163 and 164",In a ceramide series the cellular response to the urea analogue differed across the cell lines tested.
+LK010-R,LK010,inferred_reverse,LKR02,literature,"Fig. 42, 163 and 164",In a ceramide series the cellular response to the urea analogue differed across the cell lines tested.
+LK011-F,LK011,reported,LKR02,literature,"Fig. 40, two-methylene replacement",The two-methylene replacement of the western amide gave inactive analogues in this series.
+LK011-R,LK011,inferred_reverse,LKR02,literature,"Fig. 40, two-methylene replacement",The two-methylene replacement of the western amide gave inactive analogues in this series.
+LK012-F,LK012,reported,LKR02,literature,"Fig. 71, compounds 272 and 273",An E-alkene substitution at the Leu-Gly bond of a CCK peptide retained similar activity in this example.
+LK012-R,LK012,inferred_reverse,LKR02,literature,"Fig. 71, compounds 272 and 273",An E-alkene substitution at the Leu-Gly bond of a CCK peptide retained similar activity in this example.
+LK013-F,LK013,reported,LKR03,literature,"Alkenes and fluoroalkenes, olefinic peptide nucleic acid example",The review compares both geometric alkene isomers in peptide nucleic acid backbones.
+LK013-R,LK013,inferred_reverse,LKR03,literature,"Alkenes and fluoroalkenes, olefinic peptide nucleic acid example",The review compares both geometric alkene isomers in peptide nucleic acid backbones.
+LK014-F,LK014,reported,LKR03,literature,Scheme 2 and fluoroalkene section,The Z-fluoroalkene is discussed as a trans peptide bond mimic with limited hydrogen bonding.
+LK014-R,LK014,inferred_reverse,LKR03,literature,Scheme 2 and fluoroalkene section,The Z-fluoroalkene is discussed as a trans peptide bond mimic with limited hydrogen bonding.
+LK015-F,LK015,reported,LKR03,literature,"Fluoroalkene section, geometric mimics",The E-fluoroalkene is discussed as a mimic of a cis peptide bond.
+LK015-R,LK015,inferred_reverse,LKR03,literature,"Fluoroalkene section, geometric mimics",The E-fluoroalkene is discussed as a mimic of a cis peptide bond.
+LK016-F,LK016,reported,LKR06,activity,"Abstract, four backbone substitutions",All four [Y]6-angiotensin II analogues showed improved plasma stability but only two improved subtype selectivity.
+LK016-R,LK016,inferred_reverse,LKR06,activity,"Abstract, four backbone substitutions",All four [Y]6-angiotensin II analogues showed improved plasma stability but only two improved subtype selectivity.
+LK017-F,LK017,reported,LKR05,literature,"Abstract, apicidin conformational probes","The cyclic peptide study used the 1,5-regioisomer to constrain an amide site to a cis-like arrangement."
+LK017-R,LK017,inferred_reverse,LKR05,literature,"Abstract, apicidin conformational probes","The cyclic peptide study used the 1,5-regioisomer to constrain an amide site to a cis-like arrangement."
+LK018-F,LK018,reported,LKR09,literature,"Chapter title and abstract, cis amide surrogate",The chapter describes peptide design with an N-substituted tetrazole for a cis amide.
+LK018-R,LK018,inferred_reverse,LKR09,literature,"Chapter title and abstract, cis amide surrogate",The chapter describes peptide design with an N-substituted tetrazole for a cis amide.
+LK019-F,LK019,reported,LKR10,activity,"Abstract, analogue 6",The neurokinin A series showed that receptor affinity depended on the position of the reduced bond. Analogue 6 retained appreciable affinity.
+LK019-R,LK019,inferred_reverse,LKR10,activity,"Abstract, analogue 6",The neurokinin A series showed that receptor affinity depended on the position of the reduced bond. Analogue 6 retained appreciable affinity.
+LK020-F,LK020,reported,LKR11,activity,"Abstract, compounds 7, 11 and 17",The two enkephalin analogues differed in activity depending on which bond was replaced.
+LK020-R,LK020,inferred_reverse,LKR11,activity,"Abstract, compounds 7, 11 and 17",The two enkephalin analogues differed in activity depending on which bond was replaced.
+LK021-F,LK021,reported,LKR12,property,"Abstract, Pro to Gly junction of the cyclic pentapeptide",NMR showed an all-trans conformation in chloroform and two conformers in DMSO after the substitution.
+LK021-R,LK021,inferred_reverse,LKR12,property,"Abstract, Pro to Gly junction of the cyclic pentapeptide",NMR showed an all-trans conformation in chloroform and two conformers in DMSO after the substitution.
+LK022-F,LK022,reported,LKR13,activity,"Abstract, Cbz-Val-Phe-H and Cbz-Val-Ala-H series",The ketomethylene analogues showed lower potency against calpain than their corresponding dipeptide aldehydes.
+LK022-R,LK022,inferred_reverse,LKR13,activity,"Abstract, Cbz-Val-Phe-H and Cbz-Val-Ala-H series",The ketomethylene analogues showed lower potency against calpain than their corresponding dipeptide aldehydes.
+LK023-F,LK023,reported,LKR14,activity,"Abstract, P2 and P3 substitutions",The studied renin inhibitors retained activity and gained stability after the hydroxyethylene substitution.
+LK023-R,LK023,inferred_reverse,LKR14,activity,"Abstract, P2 and P3 substitutions",The studied renin inhibitors retained activity and gained stability after the hydroxyethylene substitution.
+LK024-F,LK024,reported,LKR15,literature,"Fig. 4, structure 3 and page 5",The review discusses an intervening methylene as a way to retain an alcohol and an amine in a stable analogue.
+LK024-R,LK024,inferred_reverse,LKR15,literature,"Fig. 4, structure 3 and page 5",The review discusses an intervening methylene as a way to retain an alcohol and an amine in a stable analogue.
+LK025-F,LK025,reported,LKR15,literature,"Fig. 4, structure 5 and page 6",The review describes a diol analogue that preserves the number of backbone atoms between residues.
+LK025-R,LK025,inferred_reverse,LKR15,literature,"Fig. 4, structure 5 and page 6",The review describes a diol analogue that preserves the number of backbone atoms between residues.
+LK026-F,LK026,reported,LKR15,literature,"Fig. 4, structure 6 and page 6",The alpha-hydroxy amide is discussed in connection with the renin inhibitor KRI-1314.
+LK026-R,LK026,inferred_reverse,LKR15,literature,"Fig. 4, structure 6 and page 6",The alpha-hydroxy amide is discussed in connection with the renin inhibitor KRI-1314.
+LK027-F,LK027,reported,LKR15,literature,"Fig. 4, structure 7 and page 6",The review places the hydroxyl beta to the carbonyl in this statine-inspired backbone replacement.
+LK027-R,LK027,inferred_reverse,LKR15,literature,"Fig. 4, structure 7 and page 6",The review places the hydroxyl beta to the carbonyl in this statine-inspired backbone replacement.
+LK028-F,LK028,reported,LKR15,literature,"Fig. 4, structure 11 and page 6",A sulfonate is included among tetrahedral replacements of the planar peptide link.
+LK028-R,LK028,inferred_reverse,LKR15,literature,"Fig. 4, structure 11 and page 6",A sulfonate is included among tetrahedral replacements of the planar peptide link.
+LK029-F,LK029,reported,LKR15,literature,"Fig. 4, structure 14 and page 7",The phosphorus series includes a tetrahedral phosphorus center linked to NH.
+LK029-R,LK029,inferred_reverse,LKR15,literature,"Fig. 4, structure 14 and page 7",The phosphorus series includes a tetrahedral phosphorus center linked to NH.
+LK030-F,LK030,reported,LKR15,literature,"Fig. 4, structure 15 and page 7",The review includes phosphonate linkages as peptide bond surrogates.
+LK030-R,LK030,inferred_reverse,LKR15,literature,"Fig. 4, structure 15 and page 7",The review includes phosphonate linkages as peptide bond surrogates.
+LK031-F,LK031,reported,LKR17,literature,"Abstract, phosphinic pseudopeptide linkages",The review describes a phosphinate followed by methylene as a peptide bond replacement in transition-state analogues.
+LK031-R,LK031,inferred_reverse,LKR17,literature,"Abstract, phosphinic pseudopeptide linkages",The review describes a phosphinate followed by methylene as a peptide bond replacement in transition-state analogues.
+LK032-F,LK032,reported,LKR17,literature,"Abstract, direct phosphinate linkage",The authors also describe a direct phosphinate between the retained groups without an intervening methylene.
+LK032-R,LK032,inferred_reverse,LKR17,literature,"Abstract, direct phosphinate linkage",The authors also describe a direct phosphinate between the retained groups without an intervening methylene.
+LK033-F,LK033,reported,LKR15,literature,"Fig. 4, structure 21 and page 7",An alkyne appears in the review as a hydrocarbon peptide-bond surrogate.
+LK033-R,LK033,inferred_reverse,LKR15,literature,"Fig. 4, structure 21 and page 7",An alkyne appears in the review as a hydrocarbon peptide-bond surrogate.
+LK034-F,LK034,reported,LKR16,property,"Abstract, L-Xaa-D-Yaa turn mimics",Spectroscopy and crystallography contributed to the analysis of beta-turn stabilization in the chloroalkene series.
+LK034-R,LK034,inferred_reverse,LKR16,property,"Abstract, L-Xaa-D-Yaa turn mimics",Spectroscopy and crystallography contributed to the analysis of beta-turn stabilization in the chloroalkene series.
+LK035-F,LK035,reported,LKR18,literature,"Abstract, tetrahedral dipeptide analogues",The authors used the sulfonimidamide group as a transition-state analogue in a protease study. The rule represents the NH parent motif.
+LK035-R,LK035,inferred_reverse,LKR18,literature,"Abstract, tetrahedral dipeptide analogues",The authors used the sulfonimidamide group as a transition-state analogue in a protease study. The rule represents the NH parent motif.
+LK036-F,LK036,reported,LKR07,literature,"Fig. 14, compounds 47 and 48",The study reviewed urea and thiourea counterparts as anion transporters alongside a squaramide.
+LK037-F,LK037,reported,LKR07,literature,"Fig. 10, 33 and 34",The BMS series showed improved Caco-2 permeability for cyanoguanidine 34 in the reported context.
+LK037-R,LK037,inferred_reverse,LKR07,literature,"Fig. 10, 33 and 34",The BMS series showed improved Caco-2 permeability for cyanoguanidine 34 in the reported context.
+LK038-F,LK038,reported,LKR07,literature,"Fig. 10, 33 and 35",The review identifies 35 as an aminooxadiazole alternative to the urea in a neuropeptide Y1 antagonist series.
+LK038-R,LK038,inferred_reverse,LKR07,literature,"Fig. 10, 33 and 35",The review identifies 35 as an aminooxadiazole alternative to the urea in a neuropeptide Y1 antagonist series.
+LK039-F,LK039,reported,LKR07,literature,"Fig. 14, 47 and 46",The reported squaramide transported anions at lower carrier loading than its urea counterpart.
+LK039-R,LK039,inferred_reverse,LKR07,literature,"Fig. 14, 47 and 46",The reported squaramide transported anions at lower carrier loading than its urea counterpart.
+LK040-F,LK040,reported,LKR07,literature,"Fig. 14, 48 and 46",The thiourea required a higher carrier loading for the same transport endpoint than the squaramide in this series.
+LK040-R,LK040,inferred_reverse,LKR07,literature,"Fig. 14, 48 and 46",The thiourea required a higher carrier loading for the same transport endpoint than the squaramide in this series.
+LK041-F,LK041,reported,LKR08,literature,"Abstract, functional groups mimicked by squaramides",The review includes guanidines among groups replaced by squaramides to explore organized hydrogen bonding.
+LK041-R,LK041,inferred_reverse,LKR08,literature,"Abstract, functional groups mimicked by squaramides",The review includes guanidines among groups replaced by squaramides to explore organized hydrogen bonding.
+LK042-F,LK042,reported,LKR08,literature,"Abstract, cyanoguanidines",The review includes cyanoguanidines among precedents for the use of squaramides.
+LK042-R,LK042,inferred_reverse,LKR08,literature,"Abstract, cyanoguanidines",The review includes cyanoguanidines among precedents for the use of squaramides.
+LK044-F,LK044,reported,LKR07,literature,"Fig. 15, 49 and 50",The nitroethene analogue of the thiourea in the factor Xa series was less active in the reported assay.
+LK044-R,LK044,inferred_reverse,LKR07,literature,"Fig. 15, 49 and 50",The nitroethene analogue of the thiourea in the factor Xa series was less active in the reported assay.
+LK045-F,LK045,reported,LKR07,literature,"Fig. 15, 49 and 51",The authors describe the cyanoacrylate derivative 51 as a further modification of this thiourea series.
+LK045-R,LK045,inferred_reverse,LKR07,literature,"Fig. 15, 49 and 51",The authors describe the cyanoacrylate derivative 51 as a further modification of this thiourea series.
+LK046-F,LK046,reported,LKR19,literature,"Tables 1 and 4, 11c and 11g","After varying amide orientation, the authors compared multiple oxadiazole linkers. The 3-aryl analogues were the more potent of the two 1,2,4-regioisomer series in that study."
+LK046-R,LK046,inferred_reverse,LKR19,literature,"Tables 1 and 4, 11c and 11g","After varying amide orientation, the authors compared multiple oxadiazole linkers. The 3-aryl analogues were the more potent of the two 1,2,4-regioisomer series in that study."
+LK047-F,LK047,reported,LKR19,literature,"Tables 1 and 4, 21a and 21b",The 5-aryl series showed lower potency and selectivity for SphK1 than the corresponding 3-aryl analogues.
+LK047-R,LK047,inferred_reverse,LKR19,literature,"Tables 1 and 4, 21a and 21b",The 5-aryl series showed lower potency and selectivity for SphK1 than the corresponding 3-aryl analogues.
+LK048-F,LK048,reported,LKR20,literature,"Abstract, glycine sulfonamide lead","The EP1 antagonist study used replacement of the amide by a 1,3,4-oxadiazole as the starting point for further substitution."
+LK048-R,LK048,inferred_reverse,LKR20,literature,"Abstract, glycine sulfonamide lead","The EP1 antagonist study used replacement of the amide by a 1,3,4-oxadiazole as the starting point for further substitution."
+LK049-F,LK049,reported,LKR21,property,"Abstract, psi CH2SO",Collisionally activated linear peptides with this modification yielded prominent ions from both ends of the sequence.
+LK049-R,LK049,inferred_reverse,LKR21,property,"Abstract, psi CH2SO",Collisionally activated linear peptides with this modification yielded prominent ions from both ends of the sequence.
+LK050-F,LK050,reported,LKR22,literature,"Abstract, modified C-terminal peptides",The peptide series included a methylenesulfonyl linkage in place of the amide.
+LK050-R,LK050,inferred_reverse,LKR22,literature,"Abstract, modified C-terminal peptides",The peptide series included a methylenesulfonyl linkage in place of the amide.
+LK051-F,LK051,reported,LKR23,literature,"Abstract, bovine pancreatic polypeptide",An amide was replaced by a thioester to study exchange and folding in a polypeptide.
+LK051-R,LK051,inferred_reverse,LKR23,literature,"Abstract, bovine pancreatic polypeptide",An amide was replaced by a thioester to study exchange and folding in a polypeptide.
+LK052-F,LK052,reported,LKR24,literature,"Scheme 3, Z series and section 4.6.1",The Tyr-Gly mimic study isolated the Z-configured trifluoromethylalkene intermediate in the series.
+LK052-R,LK052,inferred_reverse,LKR24,literature,"Scheme 3, Z series and section 4.6.1",The Tyr-Gly mimic study isolated the Z-configured trifluoromethylalkene intermediate in the series.
+LK053-F,LK053,reported,LKR24,literature,"Scheme 3, E series of 9",The same Tyr-Gly study separated both geometric isomers before further transformations. This record represents the E branch of the model.
+LK053-R,LK053,inferred_reverse,LKR24,literature,"Scheme 3, E series of 9",The same Tyr-Gly study separated both geometric isomers before further transformations. This record represents the E branch of the model.
+LK054-F,LK054,reported,LKR25,property,"Abstract, 3-aryl oxetane ethers",The authors found improved stability relative to esters under the basic and reducing conditions they examined.
+LK054-R,LK054,inferred_reverse,LKR25,property,"Abstract, 3-aryl oxetane ethers",The authors found improved stability relative to esters under the basic and reducing conditions they examined.
+LK055-F,LK055,reported,LKR26,literature,"Abstract, caffeic acid phenethyl ester series","The authors used 1,3,4-oxadiazoles to replace the ester group of the caffeic acid derivative."
+LK055-R,LK055,inferred_reverse,LKR26,literature,"Abstract, caffeic acid phenethyl ester series","The authors used 1,3,4-oxadiazoles to replace the ester group of the caffeic acid derivative."
+LK056-F,LK056,reported,LKR27,activity,"Abstract, azabicyclic methyl esters and compound 7b","The study replaced methyl esters by 3-methyl-1,2,4-oxadiazoles. Muscarinic receptor affinity generally increased within the series."
+LK056-R,LK056,inferred_reverse,LKR27,activity,"Abstract, azabicyclic methyl esters and compound 7b","The study replaced methyl esters by 3-methyl-1,2,4-oxadiazoles. Muscarinic receptor affinity generally increased within the series."
+LK057-F,LK057,reported,LKR28,literature,"Abstract, Z isomer 5g",The muscarinic study identified a Z-configured N-methoxy imidoyl nitrile as a stable surrogate for a methyl ester.
+LK057-R,LK057,inferred_reverse,LKR28,literature,"Abstract, Z isomer 5g",The muscarinic study identified a Z-configured N-methoxy imidoyl nitrile as a stable surrogate for a methyl ester.
+LK058-F,LK058,reported,LKR29,property,"Abstract, compounds 3 and 14",The ethyl oxime ether had better oral availability than the ethyl ester in this matched scaffold.
+LK058-R,LK058,inferred_reverse,LKR29,property,"Abstract, compounds 3 and 14",The ethyl oxime ether had better oral availability than the ethyl ester in this matched scaffold.
+LK059-F,LK059,reported,LKR30,mmp,"Table 1 and Fig. 6, diaryl ketone comparisons","In the diaryl pairs, clearance was similar where measured and the effect on permeability varied with scaffold."
+LK059-R,LK059,inferred_reverse,LKR30,mmp,"Table 1 and Fig. 6, diaryl ketone comparisons","In the diaryl pairs, clearance was similar where measured and the effect on permeability varied with scaffold."
+LK060-F,LK060,reported,LKR30,mmp,"Fig. 6, methylene comparison",In these diaryl comparisons the oxetanes were more permeable than the corresponding methylene analogues.
+LK060-R,LK060,inferred_reverse,LKR30,mmp,"Fig. 6, methylene comparison",In these diaryl comparisons the oxetanes were more permeable than the corresponding methylene analogues.
+LK061-F,LK061,reported,LKR30,mmp,"Fig. 6, gem-dimethyl comparison",The diaryloxetanes had improved permeability relative to the gem-dimethyl analogues in the assayed series.
+LK061-R,LK061,inferred_reverse,LKR30,mmp,"Fig. 6, gem-dimethyl comparison",The diaryloxetanes had improved permeability relative to the gem-dimethyl analogues in the assayed series.
+LK062-F,LK062,reported,LKR30,mmp,"Fig. 6, cyclobutane comparison",Replacing cyclobutane with oxetane improved measured permeability in the reported diaryl comparisons.
+LK062-R,LK062,inferred_reverse,LKR30,mmp,"Fig. 6, cyclobutane comparison",Replacing cyclobutane with oxetane improved measured permeability in the reported diaryl comparisons.
+LK063-F,LK063,reported,LKR31,literature,"Abstract, thioester comparison",The authors proposed sulfanyloxetanes as alternatives to thioesters and examined properties against selected carbonyl analogues.
+LK063-R,LK063,inferred_reverse,LKR31,literature,"Abstract, thioester comparison",The authors proposed sulfanyloxetanes as alternatives to thioesters and examined properties against selected carbonyl analogues.
+LK064-F,LK064,reported,LKR31,literature,"Abstract, benzyl sulfides",The study also proposes this motif for benzyl sulfides and compares selected methylene analogues.
+LK064-R,LK064,inferred_reverse,LKR31,literature,"Abstract, benzyl sulfides",The study also proposes this motif for benzyl sulfides and compares selected methylene analogues.
+LK065-F,LK065,reported,LKR32,literature,"Abstract, sulfone variants and comparative properties","The authors describe sulfoximines as polar, weakly basic sulfur motifs in a study of physicochemical and in vitro properties."
+LK065-R,LK065,inferred_reverse,LKR32,literature,"Abstract, sulfone variants and comparative properties","The authors describe sulfoximines as polar, weakly basic sulfur motifs in a study of physicochemical and in vitro properties."
+LK066-F,LK066,reported,LKR32,literature,"Abstract, sulfondiimide variants",The paper lists sulfondiimides among variants of sulfur(VI) groups. This rule encodes the unsubstituted imino parent.
+LK066-R,LK066,inferred_reverse,LKR32,literature,"Abstract, sulfondiimide variants",The paper lists sulfondiimides among variants of sulfur(VI) groups. This rule encodes the unsubstituted imino parent.
+LK067-F,LK067,reported,LKR32,literature,"Abstract, sulfonimidamide variants",The study recognizes sulfonimidamides as variants of sulfonamides. The encoded structure is the unsubstituted imino parent.
+LK067-R,LK067,inferred_reverse,LKR32,literature,"Abstract, sulfonimidamide variants",The study recognizes sulfonimidamides as variants of sulfonamides. The encoded structure is the unsubstituted imino parent.
+LK068-F,LK068,reported,LKR33,literature,"Abstract, sulfonamide replacements in patents",The authors note patent examples in which a sulfamide was introduced as a sulfonamide replacement.
+LK068-R,LK068,inferred_reverse,LKR33,literature,"Abstract, sulfonamide replacements in patents",The authors note patent examples in which a sulfamide was introduced as a sulfonamide replacement.
+RG001-F,RG001,reported,RGR01,activity,"Fig. 10, 43 and 45",Roecker series. The three-membered analogue inhibited NaV1.7 less potently than the phenyl parent.
+RG001-R,RG001,inferred_reverse,RGR01,activity,"Fig. 10, 43 and 45",Roecker series. The three-membered analogue inhibited NaV1.7 less potently than the phenyl parent.
+RG002-F,RG002,reported,RGR01,activity,"Fig. 10, 43 and 44",The four-membered analogue lost NaV1.7 potency relative to the phenyl compound.
+RG002-R,RG002,inferred_reverse,RGR01,activity,"Fig. 10, 43 and 44",The four-membered analogue lost NaV1.7 potency relative to the phenyl compound.
+RG003-F,RG003,reported,RGR01,mmp,"Fig. 3A, rows 9–12",The ChEMBL 35 analysis found a small aggregate potency change with substantial target-family dependence.
+RG003-R,RG003,inferred_reverse,RGR01,mmp,"Fig. 3A, rows 9–12",The ChEMBL 35 analysis found a small aggregate potency change with substantial target-family dependence.
+RG004-F,RG004,reported,RGR01,mmp,Fig. 3A and 6,This was the most frequent terminal-ring exchange in the study. Potency changes differed across target families.
+RG004-R,RG004,inferred_reverse,RGR01,mmp,Fig. 3A and 6,This was the most frequent terminal-ring exchange in the study. Potency changes differed across target families.
+RG005-F,RG005,reported,RGR01,mmp,"Fig. 3A, row 13",The analysis found a modest aggregate change in bioactivity for the terminal 1-cyclohexene substitution.
+RG005-R,RG005,inferred_reverse,RGR01,mmp,"Fig. 3A, row 13",The analysis found a modest aggregate change in bioactivity for the terminal 1-cyclohexene substitution.
+RG006-F,RG006,reported,RGR01,activity,"Fig. 10, 43 and 46",In this NaV1.7 series the cage improved inhibitory potency and lowered clearance while permeability was similar.
+RG006-R,RG006,inferred_reverse,RGR01,activity,"Fig. 10, 43 and 46",In this NaV1.7 series the cage improved inhibitory potency and lowered clearance while permeability was similar.
+RG007-F,RG007,reported,RGR01,activity,"Fig. 12, 51 and 53",In a triazolopyrazine series the cubane analogue retained antimalarial activity.
+RG007-R,RG007,inferred_reverse,RGR01,activity,"Fig. 12, 51 and 53",In a triazolopyrazine series the cubane analogue retained antimalarial activity.
+RG008-F,RG008,reported,RGR01,property,"Fig. 13, 57 and 58",The 4-tetrahydropyran analogue was more soluble and slightly less potent in the pyrazolopyrimidine series.
+RG008-R,RG008,inferred_reverse,RGR01,property,"Fig. 13, 57 and 58",The 4-tetrahydropyran analogue was more soluble and slightly less potent in the pyrazolopyrimidine series.
+RG009-F,RG009,reported,RGR01,activity,"Fig. 14, 59–61",The trans ring aligned well with the aryl core in TNKS1 complexes. The cis analogue performed worse. Configuration matters.
+RG009-R,RG009,inferred_reverse,RGR01,activity,"Fig. 14, 59–61",The trans ring aligned well with the aryl core in TNKS1 complexes. The cis analogue performed worse. Configuration matters.
+RG010-F,RG010,reported,RGR01,activity,"Fig. 15, 62 and 63",The IDO1 analogue retained near-collinear exits but had a shorter span and slightly lower potency.
+RG010-R,RG010,inferred_reverse,RGR01,activity,"Fig. 15, 62 and 63",The IDO1 analogue retained near-collinear exits but had a shorter span and slightly lower potency.
+RG011-F,RG011,reported,RGR01,activity,"Fig. 16, 65 and 69","In the MDM2 series, analogue 69 kept similar affinity and had lower microsomal clearance."
+RG011-R,RG011,inferred_reverse,RGR01,activity,"Fig. 16, 65 and 69","In the MDM2 series, analogue 69 kept similar affinity and had lower microsomal clearance."
+RG012-F,RG012,reported,RGR01,mmp,"Fig. 3B, rows 4–7",The ChEMBL analysis grouped this exchange among those with smaller shifts in activity for para-disubstitution.
+RG012-R,RG012,inferred_reverse,RGR01,mmp,"Fig. 3B, rows 4–7",The ChEMBL analysis grouped this exchange among those with smaller shifts in activity for para-disubstitution.
+RG013-F,RG013,reported,RGR01,mmp,"Fig. 3B, rows 4–7",The study found no statistically significant target-family dependence for this particular para-ring replacement.
+RG013-R,RG013,inferred_reverse,RGR01,mmp,"Fig. 3B, rows 4–7",The study found no statistically significant target-family dependence for this particular para-ring replacement.
+RG014-F,RG014,reported,RGR01,mmp,"Fig. 3B, discussion of context dependence",Pairs involved just two target families. The paper could not establish transferability across contexts.
+RG014-R,RG014,inferred_reverse,RGR01,mmp,"Fig. 3B, discussion of context dependence",Pairs involved just two target families. The paper could not establish transferability across contexts.
+RG015-F,RG015,reported,RGR01,activity,"Fig. 19, 77–81",The selected cis analogue in the SETD2 series had comparable biochemical potency. The stereoisomers differed substantially.
+RG015-R,RG015,inferred_reverse,RGR01,activity,"Fig. 19, 77–81",The selected cis analogue in the SETD2 series had comparable biochemical potency. The stereoisomers differed substantially.
+RG016-F,RG016,reported,RGR01,mmp,"Fig. 3C, rows 4–5",One of the meta-ring replacements with small aggregate effects in the homogeneous pair analysis.
+RG016-R,RG016,inferred_reverse,RGR01,mmp,"Fig. 3C, rows 4–5",One of the meta-ring replacements with small aggregate effects in the homogeneous pair analysis.
+RG017-F,RG017,reported,RGR01,mmp,"Fig. 3C, row 6",This less common replacement had no significant aggregate effect on activity across the target families examined.
+RG017-R,RG017,inferred_reverse,RGR01,mmp,"Fig. 3C, row 6",This less common replacement had no significant aggregate effect on activity across the target families examined.
+RG018-F,RG018,reported,RGR01,activity,"Fig. 23, 92 and 96","For the bradykinin B1 receptor, the trans analogue improved affinity but increased in vivo clearance."
+RG018-R,RG018,inferred_reverse,RGR01,activity,"Fig. 23, 92 and 96","For the bradykinin B1 receptor, the trans analogue improved affinity but increased in vivo clearance."
+RG019-F,RG019,reported,RGR01,activity,"Fig. 23, 92 and 93",The analogue substituted at both alkene carbons lost potency in the bradykinin B1 series.
+RG019-R,RG019,inferred_reverse,RGR01,activity,"Fig. 23, 92 and 93",The analogue substituted at both alkene carbons lost potency in the bradykinin B1 series.
+RG020-F,RG020,reported,RGR01,activity,"Fig. 23, 92 and 94–95",The isomers bearing exits away from the alkene gained affinity in this B1 series but clearance rose.
+RG020-R,RG020,inferred_reverse,RGR01,activity,"Fig. 23, 92 and 94–95",The isomers bearing exits away from the alkene gained affinity in this B1 series but clearance rose.
+RG021-F,RG021,reported,RGR01,activity,"Fig. 24, 98–100",The trans cyclopropane was more active than the cis analogue in this enzyme inhibition series.
+RG021-R,RG021,inferred_reverse,RGR01,activity,"Fig. 24, 98–100",The trans cyclopropane was more active than the cis analogue in this enzyme inhibition series.
+RG022-F,RG022,reported,RGR02,property,"Fig. 2–3, compounds 21 and 22",The solubility benefit seen in telmisartan analogues did not hold for both stereoisomers of the lomitapide analogue.
+RG022-R,RG022,inferred_reverse,RGR02,property,"Fig. 2–3, compounds 21 and 22",The solubility benefit seen in telmisartan analogues did not hold for both stereoisomers of the lomitapide analogue.
+RG023-F,RG023,reported,RGR02,literature,"Fig. 4, compound 23",The telmisartan comparison found similar substituent spacing but a substantially twisted disposition.
+RG023-R,RG023,inferred_reverse,RGR02,literature,"Fig. 4, compound 23",The telmisartan comparison found similar substituent spacing but a substantially twisted disposition.
+RG024-F,RG024,reported,RGR02,literature,"Fig. 7, compounds 57a,b",The valsartan geometry study found slightly wider spacing and a larger dihedral for the cage.
+RG024-R,RG024,inferred_reverse,RGR02,literature,"Fig. 7, compounds 57a,b",The valsartan geometry study found slightly wider spacing and a larger dihedral for the cage.
+RG025-F,RG025,reported,RGR02,literature,"Fig. 10, compound 72a",The oxa cage reproduced some of the angles in the reference ortho substitution but had a large torsional deviation.
+RG025-R,RG025,inferred_reverse,RGR02,literature,"Fig. 10, compound 72a",The oxa cage reproduced some of the angles in the reference ortho substitution but had a large torsional deviation.
+RG026-F,RG026,reported,RGR02,literature,Fig. 13,The review records a proposed ortho replacement and notes the lack of comparative exit measurements at publication.
+RG026-R,RG026,inferred_reverse,RGR02,literature,Fig. 13,The review records a proposed ortho replacement and notes the lack of comparative exit measurements at publication.
+RG027-F,RG027,reported,RGR02,literature,Fig. 15,Reported distances and angles for an edge of cubane were close to ortho substitution. The complete geometry was unavailable.
+RG027-R,RG027,inferred_reverse,RGR02,literature,Fig. 15,Reported distances and angles for an edge of cubane were close to ortho substitution. The complete geometry was unavailable.
+RG028-F,RG028,reported,RGR02,literature,Fig. 2,"The measured spacing and angle were intermediate between ortho and meta benzene, with a large dihedral deviation."
+RG028-R,RG028,inferred_reverse,RGR02,literature,Fig. 2,"The measured spacing and angle were intermediate between ortho and meta benzene, with a large dihedral deviation."
+RG029-F,RG029,reported,RGR02,literature,"Fig. 16, compound 96a",The crystal comparison supported similar spacing but a large torsional offset in the saturated analogue.
+RG029-R,RG029,inferred_reverse,RGR02,literature,"Fig. 16, compound 96a",The crystal comparison supported similar spacing but a large torsional offset in the saturated analogue.
+RG030-F,RG030,reported,RGR02,literature,"Fig. 17, compound 98",The comparison with meta-terphenyl found closely matched substituent spacing despite shorter internal distances.
+RG030-R,RG030,inferred_reverse,RGR02,literature,"Fig. 17, compound 98",The comparison with meta-terphenyl found closely matched substituent spacing despite shorter internal distances.
+RG031-F,RG031,reported,RGR02,literature,Fig. 18,This proposed meta mimic showed a wider exit angle than the aromatic comparator.
+RG031-R,RG031,inferred_reverse,RGR02,literature,Fig. 18,This proposed meta mimic showed a wider exit angle than the aromatic comparator.
+RG032-F,RG032,reported,RGR02,property,"Fig. 20–21, analogue 146",The URB597 analogue showed similar kinetic solubility and better stability in human liver microsomes.
+RG032-R,RG032,inferred_reverse,RGR02,property,"Fig. 20–21, analogue 146",The URB597 analogue showed similar kinetic solubility and better stability in human liver microsomes.
+RG033-F,RG033,reported,RGR02,activity,"Fig. 24–25, analogue 183",The cubane analogue of lumacaftor improved solubility but required a higher concentration in the CFTR rescue assay.
+RG033-R,RG033,inferred_reverse,RGR02,activity,"Fig. 24–25, analogue 183",The cubane analogue of lumacaftor improved solubility but required a higher concentration in the CFTR rescue assay.
+RG034-F,RG034,reported,RGR02,literature,"Fig. 1 and introduction, refs 16–17",The review identifies cubane as a mimic for opposed para substituents.
+RG034-R,RG034,inferred_reverse,RGR02,literature,"Fig. 1 and introduction, refs 16–17",The review identifies cubane as a mimic for opposed para substituents.
+RG035-F,RG035,reported,RGR02,property,"Fig. 19, 121–123",In this para comparator series the oxa cages lowered logD and increased kinetic solubility. The authors also discuss meta geometry.
+RG035-R,RG035,inferred_reverse,RGR02,property,"Fig. 19, 121–123",In this para comparator series the oxa cages lowered logD and increased kinetic solubility. The authors also discuss meta geometry.
+RG036-F,RG036,reported,RGR02,literature,"Fig. 1 and introduction, ref 18",The authors cite an alkyne as a linear surrogate for the para ring.
+RG036-R,RG036,inferred_reverse,RGR02,literature,"Fig. 1 and introduction, ref 18",The authors cite an alkyne as a linear surrogate for the para ring.
+RG037-F,RG037,reported,RGR03,literature,"Abstract, BCH-Olaparib and BCH-Fluzoparib","The paper proposes a 1,2,4 topology and distinguishes the activity of individual enantiomers. This rule encodes only the three connection positions."
+RG037-R,RG037,inferred_reverse,RGR03,literature,"Abstract, BCH-Olaparib and BCH-Fluzoparib","The paper proposes a 1,2,4 topology and distinguishes the activity of individual enantiomers. This rule encodes only the three connection positions."
+RG038-F,RG038,reported,RGR04,activity,"Site C SAR, 9d and 9q",The ortho nitrogen reduced RXFP3 agonist potency relative to the phenyl comparator.
+RG038-R,RG038,inferred_reverse,RGR04,activity,"Site C SAR, 9d and 9q",The ortho nitrogen reduced RXFP3 agonist potency relative to the phenyl comparator.
+RG039-F,RG039,reported,RGR04,activity,"Site C SAR, 9d and 9r",This regioisomer was more potent in the RXFP3 assay than the phenyl and 2-pyridyl analogues.
+RG039-R,RG039,inferred_reverse,RGR04,activity,"Site C SAR, 9d and 9r",This regioisomer was more potent in the RXFP3 assay than the phenyl and 2-pyridyl analogues.
+RG040-F,RG040,reported,RGR04,activity,"Site C SAR, 9d and 9s",Distal nitrogen substitution improved RXFP3 potency relative to phenyl in this series.
+RG040-R,RG040,inferred_reverse,RGR04,activity,"Site C SAR, 9d and 9s",Distal nitrogen substitution improved RXFP3 potency relative to phenyl in this series.
+RG041-F,RG041,reported,RGR04,activity,"Site C SAR, 9d and 9t",The 2-thienyl analogue showed stronger RXFP3 agonism than the phenyl comparator.
+RG041-R,RG041,inferred_reverse,RGR04,activity,"Site C SAR, 9d and 9t",The 2-thienyl analogue showed stronger RXFP3 agonism than the phenyl comparator.
+RG042-F,RG042,reported,RGR04,activity,"Site C SAR, 9d and 9u",The 3-thienyl analogue retained RXFP3 agonism with a lower EC50 than the phenyl comparator.
+RG042-R,RG042,inferred_reverse,RGR04,activity,"Site C SAR, 9d and 9u",The 3-thienyl analogue retained RXFP3 agonism with a lower EC50 than the phenyl comparator.
+RG043-F,RG043,reported,RGR05,activity,"Scheme 4 and Fig. 6, 5 and 27b",The distal heteroaryl ether in 27b supported M5 positive allosteric modulation in the ether series.
+RG043-R,RG043,inferred_reverse,RGR05,activity,"Scheme 4 and Fig. 6, 5 and 27b",The distal heteroaryl ether in 27b supported M5 positive allosteric modulation in the ether series.
+RG044-F,RG044,reported,RGR05,activity,"Scheme 4 and Fig. 6, 5 and 27c",The distal heteroaryl ether in 27c supported M5 positive allosteric modulation in the ether series.
+RG044-R,RG044,inferred_reverse,RGR05,activity,"Scheme 4 and Fig. 6, 5 and 27c",The distal heteroaryl ether in 27c supported M5 positive allosteric modulation in the ether series.
+RG045-F,RG045,reported,RGR05,activity,"Scheme 4 and Fig. 6, 5 and 27d",The distal heteroaryl ether in 27d supported M5 positive allosteric modulation in the ether series.
+RG045-R,RG045,inferred_reverse,RGR05,activity,"Scheme 4 and Fig. 6, 5 and 27d",The distal heteroaryl ether in 27d supported M5 positive allosteric modulation in the ether series.
+RG046-F,RG046,reported,RGR06,property,"Table 1, 5a–b and 6a–b",The spiro analogues increased basicity and decreased logD in both examples. Compound 5b also lost some cellular potency.
+RG046-R,RG046,inferred_reverse,RGR06,property,"Table 1, 5a–b and 6a–b",The spiro analogues increased basicity and decreased logD in both examples. Compound 5b also lost some cellular potency.
+RG047-F,RG047,reported,RGR06,property,"Fig. 8A, N-linked series","The N-linked spiro replacements showed higher logD, unlike several other amine replacements in this study."
+RG047-R,RG047,inferred_reverse,RGR06,property,"Fig. 8A, N-linked series","The N-linked spiro replacements showed higher logD, unlike several other amine replacements in this study."
+RG048-F,RG048,reported,RGR06,literature,Fig. 7 and conclusions on C-linked piperidines,The authors discuss C-linked 4-piperidine replacements and potential effects of altered basicity. This rule uses the free amine topology.
+RG048-R,RG048,inferred_reverse,RGR06,literature,Fig. 7 and conclusions on C-linked piperidines,The authors discuss C-linked 4-piperidine replacements and potential effects of altered basicity. This rule uses the free amine topology.
+RG049-F,RG049,reported,RGR06,mmp,"Fig. 8B, NH end group",Only a few matched pairs bearing an NH terminus were available. Their spiro versions had lower logD.
+RG049-R,RG049,inferred_reverse,RGR06,mmp,"Fig. 8B, NH end group",Only a few matched pairs bearing an NH terminus were available. Their spiro versions had lower logD.
+RG050-F,RG050,reported,RGR06,property,"Fig. 5, GPR119 series 21a–b",Replacing central piperazine lowered logD in the 21 series. The authors caution about substantial changes of geometry for central uses.
+RG050-R,RG050,inferred_reverse,RGR06,property,"Fig. 5, GPR119 series 21a–b",Replacing central piperazine lowered logD in the 21 series. The authors caution about substantial changes of geometry for central uses.
+RG051-F,RG051,reported,RGR09,activity,"Table 1, 2 and 11",The pyrazine analogue showed weaker hCCR2 antagonism than the pyridyl series and weak hERG inhibition.
+RG051-R,RG051,inferred_reverse,RGR09,activity,"Table 1, 2 and 11",The pyrazine analogue showed weaker hCCR2 antagonism than the pyridyl series and weak hERG inhibition.
+RG052-F,RG052,reported,RGR08,literature,"Table 1, 2 and 4g",The thiuram disulfide series compared the para-fluorobenzyl parent with two heteroarylmethyl groups in 4g. A one-site edit is a partial analogue.
+RG052-R,RG052,inferred_reverse,RGR08,literature,"Table 1, 2 and 4g",The thiuram disulfide series compared the para-fluorobenzyl parent with two heteroarylmethyl groups in 4g. A one-site edit is a partial analogue.
+RG053-F,RG053,reported,RGR08,literature,"Table 1, 2 and 4h",The thiuram disulfide series compared the para-fluorobenzyl parent with two heteroarylmethyl groups in 4h. A one-site edit is a partial analogue.
+RG053-R,RG053,inferred_reverse,RGR08,literature,"Table 1, 2 and 4h",The thiuram disulfide series compared the para-fluorobenzyl parent with two heteroarylmethyl groups in 4h. A one-site edit is a partial analogue.
+RG054-F,RG054,reported,RGR08,literature,"Table 1, 2 and 4i",The thiuram disulfide series compared the para-fluorobenzyl parent with two heteroarylmethyl groups in 4i. A one-site edit is a partial analogue.
+RG054-R,RG054,inferred_reverse,RGR08,literature,"Table 1, 2 and 4i",The thiuram disulfide series compared the para-fluorobenzyl parent with two heteroarylmethyl groups in 4i. A one-site edit is a partial analogue.
+RG055-F,RG055,reported,RGR09,activity,"Table 1, 2 and 6",The study selected this diazine for further profiling after testing hCCR2 binding and chemotaxis.
+RG055-R,RG055,inferred_reverse,RGR09,activity,"Table 1, 2 and 6",The study selected this diazine for further profiling after testing hCCR2 binding and chemotaxis.
+RG056-F,RG056,reported,RGR09,activity,"Table 1, 2 and 7",This isomer combined hCCR2 antagonism with weak hERG inhibition in the reported patch-clamp assay.
+RG056-R,RG056,inferred_reverse,RGR09,activity,"Table 1, 2 and 7",This isomer combined hCCR2 antagonism with weak hERG inhibition in the reported patch-clamp assay.
+RG057-F,RG057,reported,RGR09,activity,"Table 1, 2 and 8",The authors judged this regioisomer insufficiently active in their CCR2 assays.
+RG057-R,RG057,inferred_reverse,RGR09,activity,"Table 1, 2 and 8",The authors judged this regioisomer insufficiently active in their CCR2 assays.
+RG058-F,RG058,reported,RGR09,activity,"Table 1, 2 and 9",This diazine showed hCCR2 activity but low absorption in mice in this series.
+RG058-R,RG058,inferred_reverse,RGR09,activity,"Table 1, 2 and 9",This diazine showed hCCR2 activity but low absorption in mice in this series.
+RG059-F,RG059,reported,RGR09,activity,"Table 1, 2 and 10",Compound 10 retained hCCR2 antagonism but was poorly absorbed in the mouse study.
+RG059-R,RG059,inferred_reverse,RGR09,activity,"Table 1, 2 and 10",Compound 10 retained hCCR2 antagonism but was poorly absorbed in the mouse study.
+RG060-F,RG060,reported,RGR09,activity,"Table 1, 2 and 12",The methyl-substituted pyridine was tested in both hCCR2 assays and retained low nanomolar activity.
+RG060-R,RG060,inferred_reverse,RGR09,activity,"Table 1, 2 and 12",The methyl-substituted pyridine was tested in both hCCR2 assays and retained low nanomolar activity.
+RG061-F,RG061,reported,RGR09,activity,"Table 1, 2 and 13",This methoxy analogue showed low nanomolar activity in the chemotaxis and binding assays.
+RG061-R,RG061,inferred_reverse,RGR09,activity,"Table 1, 2 and 13",This methoxy analogue showed low nanomolar activity in the chemotaxis and binding assays.
+RG062-F,RG062,reported,RGR09,activity,"Table 1, 2 and 14",The ethoxy analogue retained hCCR2 activity in both assays. The results are specific to its cyclohexyl attachment.
+RG062-R,RG062,inferred_reverse,RGR09,activity,"Table 1, 2 and 14",The ethoxy analogue retained hCCR2 activity in both assays. The results are specific to its cyclohexyl attachment.
+RG063-F,RG063,reported,RGR10,activity,"Table 1 and SAR, TG6-268","In the phenyl benzamide series, replacing piperidine with morpholine abolished detectable EP2 potentiation."
+RG063-R,RG063,inferred_reverse,RGR10,activity,"Table 1 and SAR, TG6-268","In the phenyl benzamide series, replacing piperidine with morpholine abolished detectable EP2 potentiation."
+RG064-F,RG064,reported,RGR10,literature,"Table 1, trisubstituted pyrimidines",The authors compared several cyclic amines at the pyrimidine position. The morpholine series had stronger EP2 potentiation.
+RG064-R,RG064,inferred_reverse,RGR10,literature,"Table 1, trisubstituted pyrimidines",The authors compared several cyclic amines at the pyrimidine position. The morpholine series had stronger EP2 potentiation.
+RG065-F,RG065,reported,RGR11,property,"Figs. 5 and 7, imatinib analogue 85",The imatinib oxa analogue had lower lipophilicity and greater solubility than its all-carbon cage counterpart.
+RG065-R,RG065,inferred_reverse,RGR11,property,"Figs. 5 and 7, imatinib analogue 85",The imatinib oxa analogue had lower lipophilicity and greater solubility than its all-carbon cage counterpart.
+RG066-F,RG066,reported,RGR11,literature,"Fig. 8b, vorinostat analogue 89",The study prepared 89 as an all-carbon reference for the saturated vorinostat analogues.
+RG066-R,RG066,inferred_reverse,RGR11,literature,"Fig. 8b, vorinostat analogue 89",The study prepared 89 as an all-carbon reference for the saturated vorinostat analogues.
+RG067-F,RG067,reported,RGR12,property,"Abstract, rupatadine analogue. Substitution pattern also shown in RGR13 Fig. 1a, A.2",Replacing the antihistamine pyridine with a 3-aza cage improved physicochemical properties in the reported example.
+RG067-R,RG067,inferred_reverse,RGR12,property,"Abstract, rupatadine analogue. Substitution pattern also shown in RGR13 Fig. 1a, A.2",Replacing the antihistamine pyridine with a 3-aza cage improved physicochemical properties in the reported example.
+RG068-F,RG068,reported,RGR14,literature,"Fig. 1, series A",The authors identify 2-furyl as a phenyl replacement on the quinoxaline core and compare the resulting series with sulfur analogues.
+RG068-R,RG068,inferred_reverse,RGR14,literature,"Fig. 1, series A",The authors identify 2-furyl as a phenyl replacement on the quinoxaline core and compare the resulting series with sulfur analogues.
+RG069-F,RG069,reported,RGR14,literature,"Results and discussion, previous chlorophenyl lead and series A",The 4-chlorophenyl lead motivated the 2-furyl analogues. The study also varied substituents on the core.
+RG069-R,RG069,inferred_reverse,RGR14,literature,"Results and discussion, previous chlorophenyl lead and series A",The 4-chlorophenyl lead motivated the 2-furyl analogues. The study also varied substituents on the core.
+RG070-F,RG070,reported,RGR14,literature,"Results and discussion, previous chlorophenyl lead and series B","The 4-chlorophenyl lead was the comparison point for the 2-thienyl series, which showed variable activity."
+RG070-R,RG070,inferred_reverse,RGR14,literature,"Results and discussion, previous chlorophenyl lead and series B","The 4-chlorophenyl lead was the comparison point for the 2-thienyl series, which showed variable activity."
+RG071-F,RG071,reported,RGR15,literature,"Supporting information, Fig. S1",The scheme proposes three sequential substituted cage positions for adjacent triple substitution on benzene. Only the topology is mapped.
+RG071-R,RG071,inferred_reverse,RGR15,literature,"Supporting information, Fig. S1",The scheme proposes three sequential substituted cage positions for adjacent triple substitution on benzene. Only the topology is mapped.

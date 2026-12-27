@@ -9,8 +9,8 @@ pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 ## Current Status
 
 The discovery snapshot covers 26 Europe PMC topics plus PubMed, Crossref and
-OpenAlex. The first functional group pairs have been screened. Template and
-pharmacophore verification are pending. See Draft PR #2.
+OpenAlex. An initial build reproduced 242 unique pairs and computed 2,077
+comparisons on capped examples. Curation and review continue in Draft PR #2.
 
 The progress check and five unit tests passed locally with Python 3.9.6.
 The SessionStart command was tested in a shell outside Claude Code.
@@ -18,6 +18,12 @@ The SessionStart command was tested in a shell outside Claude Code.
 and pushes to main.
 
 ## Change Log
+
+### 2026-12-27 — Test mapped substitutions and compare local features
+
+The build checks both directions against independently assembled structures.
+The 3D fit uses the common caps to measure movement of the local features.
+See `research/templates.py` and `research/pharmacophores.py`.
 
 ### 2026-12-27 — Start the literature and database work
 

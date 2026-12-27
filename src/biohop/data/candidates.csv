@@ -1,0 +1,278 @@
+candidate,reference_id,reason,decision
+AC001,ACR01,carboxylic acid to hydroxamic acid,accepted
+AC002,ACR01,carboxylic acid to N-substituted acetohydroxamic acid,accepted
+AC003,ACR01,carboxylic acid to O-methyl hydroxamate,accepted
+AC004,ACR01,carboxylic acid to O-substituted acetohydroxamate,accepted
+AC005,ACR01,carboxylic acid to phosphonic acid,accepted
+AC006,ACR01,carboxylic acid to phosphinic acid,accepted
+AC007,ACR01,carboxylic acid to sulfonate,accepted
+AC008,ACR01,carboxylic acid to sulfinate,accepted
+AC009,ACR01,carboxylic acid to primary sulfonamide,accepted
+AC010,ACR01,carboxylic acid to methanesulfonamidomethyl,accepted
+AC011,ACR01,carboxylic acid to N-methanesulfonyl carboxamide,accepted
+AC012,ACR01,carboxylic acid to N-dimethylsulfamoyl carboxamide,accepted
+AC013,ACR01,carboxymethyl to N-methanesulfonyl urea,accepted
+AC014,ACR01,carboxymethyl to N-acetylurea,accepted
+AC015,ACR01,carboxylic acid to 1H-tetrazol-5-yl,accepted
+AC016,ACR01,"carboxymethyl to thiazolidine-2,4-dion-5-yl",accepted
+AC017,ACR01,"carboxymethyl to oxazolidine-2,4-dion-5-yl",accepted
+AC018,ACR01,"carboxylic acid to 1,2,4-oxadiazol-5(4H)-on-3-yl",accepted
+AC019,ACR01,"carboxylic acid to 1,2,4-thiadiazol-5(4H)-on-3-yl",accepted
+AC020,ACR01,"carboxylic acid to 3H-1,2,3,5-oxathiadiazol-4-yl 2-oxide",accepted
+AC021,ACR01,"carboxylic acid to 1,2,4-oxadiazol-5(4H)-thion-3-yl",accepted
+AC022,ACR01,carboxymethyl to 3-hydroxyisoxazol-5-yl,accepted
+AC023,ACR01,"carboxymethyl to pyrrolidine-2,4-dion-5-yl",accepted
+AC024,ACR01,carboxymethyl to 3-hydroxycyclopent-2-en-1-on-5-yl,accepted
+AC025,ACR01,carboxymethyl to 3-hydroxy-2-methylcyclopent-2-en-1-on-5-yl,accepted
+AC026,ACR01,carboxymethyl to 3-hydroxycyclopent-2-en-1-on-2-yl,accepted
+AC027,ACR01,carboxymethyl to 2-hydroxycyclopent-2-en-1-on-3-yl,accepted
+AC028,ACR01,2-carboxyethyl to 2-hydroxycyclopent-2-en-1-on-4-yl,accepted
+AC029,ACR01,carboxymethyl to hydroxycyclobutenedione,accepted
+AC030,ACR01,carboxymethyl to squaric acid monoamide,accepted
+AC031,ACR01,"carboxymethyl to 3,5-difluoro-4-hydroxyphenyl",accepted
+AC032,ACR01,"carboxymethyl to 2,4-difluoro-3-hydroxyphenyl",accepted
+AC033,ACR01,carboxymethyl to 2-hydroxyphenylsulfanyl,accepted
+AC034,ACR01,carboxymethyl to 2-hydroxyphenylsulfinyl,accepted
+AC035,ACR01,carboxymethyl to 2-hydroxyphenylsulfonyl,accepted
+AC036,ACR02,carboxylic acid to 3-hydroxyoxetan-3-yl,accepted
+AC037,ACR02,carboxylic acid to 3-hydroxythietan-3-yl,accepted
+AC038,ACR02,"carboxylic acid to 3-hydroxythietan-3-yl 1,1-dioxide",accepted
+AC039,ACR03,carboxylic acid to bis(trifluoromethyl)carbinol,accepted
+AC040,ACR03,carboxylic acid to bis(difluoromethyl)carbinol,accepted
+AC041,ACR03,"carboxylic acid to 2,2,2-trifluoro-1-hydroxyethyl",accepted
+AC042,ACR03,"carboxylic acid to 2,2-difluoro-1-hydroxyethyl",accepted
+AC043,ACR03,carboxymethyl to 3-hydroxy-2-(trifluoromethyl)phenyl,accepted
+AC044,ACR03,carboxymethyl to 3-hydroxy-2-(trifluoromethoxy)phenyl,accepted
+AC045,ACR03,carboxymethyl to 3-hydroxy-2-(trifluoromethylsulfanyl)phenyl,accepted
+AC046,ACR03,carboxymethyl to 3-hydroxy-2-(trifluoromethylsulfinyl)phenyl,accepted
+AC047,ACR04,N-acetylsulfonamide to N-(3-methyloxetan-3-yl)sulfonamide,accepted
+AC048,ACR04,"N-acetylsulfonamide to 3-acetamidothietan-3-yl 1,1-dioxide",accepted
+AC049,ACR04,N-acyl derivative of methanesulfonamide to oxetan-3-yl methanesulfonamide,accepted
+AC050,ACR04,N-acyl derivative of benzenesulfonamide to oxetan-3-yl benzenesulfonamide,accepted
+AC051,ACR04,"N-acyl derivative of N,N-dimethylsulfamide to oxetan-3-yl N,N-dimethylsulfamide",accepted
+AC052,ACR04,N-acyl derivative of methanesulfonamide to thietan-3-yl methanesulfonamide,accepted
+AC053,ACR04,N-acyl derivative of benzenesulfonamide to thietan-3-yl benzenesulfonamide,accepted
+AC054,ACR04,"N-acyl derivative of N,N-dimethylsulfamide to thietan-3-yl N,N-dimethylsulfamide",accepted
+AC055,ACR04,"N-acyl derivative of methanesulfonamide to 1,1-dioxidothietan-3-yl methanesulfonamide",accepted
+AC056,ACR04,"N-acyl derivative of benzenesulfonamide to 1,1-dioxidothietan-3-yl benzenesulfonamide",accepted
+AC057,ACR04,"N-acyl derivative of N,N-dimethylsulfamide to 1,1-dioxidothietan-3-yl N,N-dimethylsulfamide",accepted
+AC058,ACR04,"3-oxo-3-(sulfonamido)propyl, methanesulfonamide to isoxazol-3-yl (C5 attachment) methanesulfonamide",accepted
+AC059,ACR04,"3-oxo-3-(sulfonamido)propyl, benzenesulfonamide to isoxazol-3-yl (C5 attachment) benzenesulfonamide",accepted
+AC060,ACR04,"3-oxo-3-(sulfonamido)propyl, N,N-dimethylsulfamide to isoxazol-3-yl (C5 attachment) N,N-dimethylsulfamide",accepted
+AC061,ACR04,"3-oxo-3-(sulfonamido)propyl, methanesulfonamide to 1,2,3-triazol-4-yl (N1 attachment) methanesulfonamide",accepted
+AC062,ACR04,"3-oxo-3-(sulfonamido)propyl, benzenesulfonamide to 1,2,3-triazol-4-yl (N1 attachment) benzenesulfonamide",accepted
+AC063,ACR04,"3-oxo-3-(sulfonamido)propyl, N,N-dimethylsulfamide to 1,2,3-triazol-4-yl (N1 attachment) N,N-dimethylsulfamide",accepted
+AC064,ACR05,4-phosphonooxyphenyl to 4-phosphonomethylphenyl,accepted
+AC065,ACR05,4-phosphonooxyphenyl to 4-[hydroxy(phosphono)methyl]phenyl,accepted
+AC066,ACR05,4-phosphonooxyphenyl to 4-[fluoro(phosphono)methyl]phenyl,accepted
+AC067,ACR05,4-phosphonooxyphenyl to 4-[difluoro(phosphono)methyl]phenyl,accepted
+AC068,ACR06,4-phosphonooxyphenyl to 4-carboxymethoxyphenyl,accepted
+AC069,ACR06,4-phosphonooxyphenyl to 4-carboxymethylphenyl,accepted
+AC070,ACR06,4-phosphonooxyphenyl to 4-(carboxydifluoromethyl)phenyl,accepted
+AC071,ACR07,4-phosphonooxyphenyl to 4-(dicarboxymethoxy)phenyl,accepted
+AC072,ACR08,4-phosphonooxyphenyl to 4-(dicarboxyfluoromethoxy)phenyl,accepted
+AC073,ACR09,4-phosphonooxyphenyl to 4-(dicarboxymethyl)phenyl,accepted
+AC074,ACR10,4-phosphonooxyphenyl to 4-[dicarboxy(hydroxy)methyl]phenyl,accepted
+AC075,ACR11,4-phosphonooxyphenyl to 4-carboxymethoxy-3-phosphonophenyl,accepted
+AC076,ACR12,4-phosphonooxyphenyl to 3-carboxy-4-carboxymethoxyphenyl,accepted
+AC077,ACR13,4-phosphonooxyphenyl to 3-(2-carboxyethyl)-4-hydroxyphenyl,accepted
+AC078,ACR14,carboxylic acid to boronic acid,accepted
+AC079,ACR15,"carboxylic acid to 5-oxo-4,5-dihydrotetrazol-1-yl",accepted
+FG001,FG01,hydroxyl to amino,accepted
+FG002,FG01,hydroxyl to thiol,accepted
+FG003,FG02,hydroxyl to fluoro,accepted
+FG004,FG02,hydroxyl to selenol,accepted
+FG005,FG03,phenolic OH to hydroxymethyl,accepted
+FG006,FG01,phenolic OH to methanesulfonamido,accepted
+FG007,FG01,phenolic OH to ureido,accepted
+FG008,FG03,phenolic OH to difluoromethyl,accepted
+FG009,FG01,aryl chlorine to amino,accepted
+FG010,FG01,aryl chlorine to methyl,accepted
+FG011,FG01,aryl bromine to hydroxyl,accepted
+FG012,FG01,aryl bromine to thiol,accepted
+FG013,FG08,aryl fluorine to chlorine,accepted
+FG014,FG01,aryl methyl to amino,accepted
+FG015,FG01,aryl methyl to trifluoromethyl,accepted
+FG016,FG04,aryl tert-butyl to trifluoromethyl,accepted
+FG017,FG04,aryl tert-butyl to bicyclo[1.1.1]pentyl,accepted
+FG018,FG12,aryl tert-butyl to 1-trifluoromethylcyclopropyl,accepted
+FG019,FG05,aryl tert-butyl to 3-trifluoromethyloxetan-3-yl,accepted
+FG020,FG07,thiourea to urea,accepted
+FG021,FG07,thiourea to guanidine,accepted
+FG022,FG07,thiourea to cyanoguanidine,accepted
+FG023,FG07,guanidine to nitroguanidine,accepted
+FG024,FG09,nitromethyl to cyanomethyl,accepted
+FG025,FG09,nitromethyl to dicyanomethyl,accepted
+FG026,FG09,nitromethyl to trifluoroethyl,accepted
+LK001,LKR01,secondary amide to ester,accepted
+LK002,LKR01,secondary amide to N-methyl amide,accepted
+LK003,LKR01,secondary amide to sulfonamide,accepted
+LK004,LKR01,secondary amide to thioamide,accepted
+LK005,LKR01,secondary amide to amidine,accepted
+LK006,LKR01,secondary amide to trifluoroethylamine,accepted
+LK007,LKR01,secondary amide to carbamate,accepted
+LK008,LKR04,secondary amide to 3-aminooxetane,accepted
+LK009,LKR02,secondary amide to reverse amide,accepted
+LK010,LKR02,secondary amide to urea,accepted
+LK011,LKR02,secondary amide to ethylene,accepted
+LK012,LKR02,secondary amide to E-alkene,accepted
+LK013,LKR03,secondary amide to Z-alkene,accepted
+LK014,LKR03,secondary amide to Z-fluoroalkene,accepted
+LK015,LKR03,secondary amide to E-fluoroalkene,accepted
+LK016,LKR06,"secondary amide to 1,4-disubstituted 1,2,3-triazole",accepted
+LK017,LKR05,"secondary amide to 1,5-disubstituted 1,2,3-triazole",accepted
+LK018,LKR09,"secondary amide to 1,5-disubstituted tetrazole",accepted
+LK019,LKR10,secondary amide to reduced amide,accepted
+LK020,LKR11,secondary amide to methyleneoxy,accepted
+LK021,LKR12,secondary amide to methylenethio,accepted
+LK022,LKR13,secondary amide to ketomethylene,accepted
+LK023,LKR14,secondary amide to hydroxyethylene,accepted
+LK024,LKR15,secondary amide to hydroxyethylamine,accepted
+LK025,LKR15,secondary amide to dihydroxyethylene,accepted
+LK026,LKR15,secondary amide to hydroxymethylcarbonyl,accepted
+LK027,LKR15,secondary amide to hydroxyethylcarbonyl,accepted
+LK028,LKR15,secondary amide to sulfonate ester,accepted
+LK029,LKR15,secondary amide to phosphonamidic acid,accepted
+LK030,LKR15,secondary amide to phosphonic acid monoester,accepted
+LK031,LKR17,secondary amide to phosphinic acid with methylene,accepted
+LK032,LKR17,secondary amide to phosphinic acid,accepted
+LK033,LKR15,secondary amide to alkyne,accepted
+LK034,LKR16,secondary amide to Z-chloroalkene,accepted
+LK035,LKR18,secondary amide to sulfonimidamide,accepted
+LK036,LKR07,urea to thiourea,accepted
+LK037,LKR07,urea to N-cyanoguanidine,accepted
+LK038,LKR07,"urea to 2-amino-1,3,4-oxadiazole",accepted
+LK039,LKR07,urea to squaramide,accepted
+LK040,LKR07,thiourea to squaramide,accepted
+LK041,LKR08,guanidine to squaramide,accepted
+LK042,LKR08,N-cyanoguanidine to squaramide,accepted
+LK043,LKR07,thiourea to N-cyanoguanidine,accepted
+LK044,LKR07,"thiourea to 2,2-diamino-1-nitroethene",accepted
+LK045,LKR07,"thiourea to methyl 3,3-diamino-2-cyanoacrylate",accepted
+LK046,LKR19,"secondary amide to 1,2,4-oxadiazole with C3 at exit 1",accepted
+LK047,LKR19,"secondary amide to 1,2,4-oxadiazole with C5 at exit 1",accepted
+LK048,LKR20,"secondary amide to 1,3,4-oxadiazole",accepted
+LK049,LKR21,secondary amide to methylene sulfoxide,accepted
+LK050,LKR22,secondary amide to methylene sulfone,accepted
+LK051,LKR23,secondary amide to thioester,accepted
+LK052,LKR24,secondary amide to trifluoromethylalkene with trans carbon exits,accepted
+LK053,LKR24,secondary amide to trifluoromethylalkene with cis carbon exits,accepted
+LK054,LKR25,ester to oxetane ether,accepted
+LK055,LKR26,"ester to 1,3,4-oxadiazole",accepted
+LK056,LKR27,"ester to 1,2,4-oxadiazole with C5 at exit 1",accepted
+LK057,LKR28,ester to alkoxyimidoyl nitrile with trans carbon and oxygen exits,accepted
+LK058,LKR29,ester to aldoxime ether,accepted
+LK059,LKR30,"ketone to 3,3-disubstituted oxetane",accepted
+LK060,LKR30,"methylene to 3,3-disubstituted oxetane",accepted
+LK061,LKR30,"gem-dimethyl linker to 3,3-disubstituted oxetane",accepted
+LK062,LKR30,"1,1-disubstituted cyclobutane to 3,3-disubstituted oxetane",accepted
+LK063,LKR31,thioester to 3-sulfanyloxetane,accepted
+LK064,LKR31,methylene sulfide to 3-sulfanyloxetane,accepted
+LK065,LKR32,sulfone to NH-sulfoximine,accepted
+LK066,LKR32,sulfone to NH-sulfondiimine,accepted
+LK067,LKR32,secondary sulfonamide to NH-sulfonimidamide,accepted
+LK068,LKR33,secondary sulfonamide to sulfamide,accepted
+RG001,RGR01,phenyl to cyclopropyl,accepted
+RG002,RGR01,phenyl to cyclobutyl,accepted
+RG003,RGR01,phenyl to cyclopentyl,accepted
+RG004,RGR01,phenyl to cyclohexyl,accepted
+RG005,RGR01,phenyl to cyclohex-1-en-1-yl,accepted
+RG006,RGR01,phenyl to bicyclo[1.1.1]pentan-1-yl,accepted
+RG007,RGR01,phenyl to cuban-1-yl,accepted
+RG008,RGR01,phenyl to oxan-4-yl,accepted
+RG009,RGR01,"1,4-phenylene to cyclohexane-1,4-diyl",accepted
+RG010,RGR01,"1,4-phenylene to bicyclo[1.1.1]pentane-1,3-diyl",accepted
+RG011,RGR01,"1,4-phenylene to bicyclo[2.2.2]octane-1,4-diyl",accepted
+RG012,RGR01,"1,4-phenylene to cyclobutane-1,3-diyl",accepted
+RG013,RGR01,"1,4-phenylene to cyclopentane-1,3-diyl",accepted
+RG014,RGR01,"1,4-phenylene to cyclopentane-1,2-diyl",accepted
+RG015,RGR01,"1,3-phenylene to cyclohexane-1,3-diyl",accepted
+RG016,RGR01,"1,3-phenylene to cyclobutane-1,3-diyl",accepted
+RG017,RGR01,"1,3-phenylene to cyclopentane-1,3-diyl",accepted
+RG018,RGR01,"1,2-phenylene to cyclohexane-1,2-diyl",accepted
+RG019,RGR01,"1,2-phenylene to cyclohex-1-ene-1,2-diyl",accepted
+RG020,RGR01,"1,2-phenylene to cyclohex-1-ene-4,5-diyl",accepted
+RG021,RGR01,"1,2-phenylene to cyclopropane-1,2-diyl",accepted
+RG022,RGR02,"1,2-phenylene to bicyclo[1.1.1]pentane-1,2-diyl",accepted
+RG023,RGR02,"1,2-phenylene to bicyclo[2.1.1]hexane-1,2-diyl",accepted
+RG024,RGR02,"1,2-phenylene to bicyclo[2.1.1]hexane-1,5-diyl",accepted
+RG025,RGR02,"1,2-phenylene to 3-oxabicyclo[2.1.1]hexane-1,5-diyl",accepted
+RG026,RGR02,"1,2-phenylene to bicyclo[3.1.1]heptane-1,2-diyl",accepted
+RG027,RGR02,"1,2-phenylene to cubane-1,2-diyl",accepted
+RG028,RGR02,"1,3-phenylene to bicyclo[1.1.1]pentane-1,2-diyl",accepted
+RG029,RGR02,"1,3-phenylene to bicyclo[2.1.1]hexane-1,3-diyl",accepted
+RG030,RGR02,"1,3-phenylene to bicyclo[2.1.1]hexane-1,4-diyl",accepted
+RG031,RGR02,"1,3-phenylene to 2-oxabicyclo[2.1.1]hexane-1,4-diyl",accepted
+RG032,RGR02,"1,3-phenylene to bicyclo[3.1.1]heptane-1,5-diyl",accepted
+RG033,RGR02,"1,3-phenylene to cubane-1,3-diyl",accepted
+RG034,RGR02,"1,4-phenylene to cubane-1,4-diyl",accepted
+RG035,RGR02,"1,4-phenylene to 2-oxabicyclo[2.1.1]hexane-1,4-diyl",accepted
+RG036,RGR02,"1,4-phenylene to ethynylene",accepted
+RG037,RGR03,"benzene-1,2,4-triyl to bicyclo[2.1.1]hexane-1,2,4-triyl",accepted
+RG038,RGR04,phenyl to pyridin-2-yl,accepted
+RG039,RGR04,phenyl to pyridin-3-yl,accepted
+RG040,RGR04,phenyl to pyridin-4-yl,accepted
+RG041,RGR04,phenyl to thiophen-2-yl,accepted
+RG042,RGR04,phenyl to thiophen-3-yl,accepted
+RG043,RGR05,phenoxy to 6-fluoropyridin-2-yloxy,accepted
+RG044,RGR05,phenoxy to 6-methoxypyridin-2-yloxy,accepted
+RG045,RGR05,phenoxy to thiazol-2-yloxy,accepted
+RG046,RGR06,morpholin-4-yl to 2-oxa-6-azaspiro[3.3]heptan-6-yl,accepted
+RG047,RGR06,piperidin-1-yl to 2-azaspiro[3.3]heptan-2-yl,accepted
+RG048,RGR06,piperidin-4-yl to 2-azaspiro[3.3]heptan-6-yl,accepted
+RG049,RGR06,"piperazin-1-yl to 2,6-diazaspiro[3.3]heptan-2-yl",accepted
+RG050,RGR06,"piperazine-1,4-diyl to 2,6-diazaspiro[3.3]heptane-2,6-diyl",accepted
+RG051,RGR09,phenyl to pyrazin-2-yl,accepted
+RG052,RGR08,4-fluorophenyl to furan-2-yl,accepted
+RG053,RGR08,4-fluorophenyl to thiophen-2-yl,accepted
+RG054,RGR08,4-fluorophenyl to thiophen-3-yl,accepted
+RG055,RGR09,phenyl to pyrimidin-2-yl,accepted
+RG056,RGR09,phenyl to pyrimidin-4-yl,accepted
+RG057,RGR09,phenyl to pyrimidin-5-yl,accepted
+RG058,RGR09,phenyl to pyridazin-3-yl,accepted
+RG059,RGR09,phenyl to pyridazin-4-yl,accepted
+RG060,RGR09,phenyl to 6-methylpyridin-3-yl,accepted
+RG061,RGR09,phenyl to 6-methoxypyridin-3-yl,accepted
+RG062,RGR09,phenyl to 6-ethoxypyridin-3-yl,accepted
+RG063,RGR10,piperidin-1-yl to morpholin-4-yl,accepted
+RG064,RGR10,morpholin-4-yl to pyrrolidin-1-yl,accepted
+RG065,RGR11,"1,4-phenylene to 2-oxabicyclo[2.2.2]octane-1,4-diyl",accepted
+RG066,RGR11,N-phenylcarboxamide to N-(bicyclo[2.2.2]octan-1-yl)carboxamide,accepted
+RG067,RGR12,"pyridine-3,5-diyl to 3-azabicyclo[3.1.1]heptane-1,5-diyl",accepted
+RG068,RGR14,phenyl to furan-2-yl,accepted
+RG069,RGR14,4-chlorophenyl to furan-2-yl,accepted
+RG070,RGR14,4-chlorophenyl to thiophen-2-yl,accepted
+RG071,RGR15,"benzene-1,2,3-triyl to bicyclo[2.1.1]hexane-1,2,3-triyl",accepted
+cis-3-hydroxythietan-3-yl 1-oxide (5),ACR02,Scheme 1 distinguishes cis and trans sulfoxides. The connectivity alone does not specify that face relationship.,pending
+"Ibuprofen analogues 7, 8 and 10",ACR02,"The same three headgroup substitutions are represented by 3, 4 and 6. The ibuprofen series is a separate application in Table 2.",excluded
+Fluorinated phenol 32,ACR03,The same replacement as 7 was measured on a second scaffold. Count the two observations once.,excluded
+Trifluoromethylsulfonyl phenol,ACR03,The authors report unsuccessful conversion to the sulfone following Scheme 2. No measured pair.,excluded
+cis-thietane 1-oxides 21–23,ACR04,Scheme 1 used cis amine 45. Ring stereochemistry needs a specifically validated representation.,pending
+Phosphinate pTyr mimetics,ACR21,The abstract does not resolve the substituents at phosphorus well enough to encode the reported ligands.,pending
+Monosquarate-amide series,ACR22,The survey found physicochemical measurements for squarate amides. A matched parent carboxylic acid for each example has not been verified.,pending
+2-Furyl as a replacement for COOH,ACR23,Figure 1 presents a computational hypothesis derived from SwissBioisostere. An experimental matched pair needs verification.,pending
+"Cyclopentane-1,2-dione TP receptor study",ACR19,Two distinct cyclic enol connectivities already occur in ACR01. A new attachment mode could not be established from this abstract.,excluded
+Amino acid to 3-oxetanol,ACR20,The oxetanol replacement already appears in ACR02. This study expands synthetic scope.,excluded
+H to F,FG01,An implicit hydrogen requires a separate site representation,pending
+H to D,FG11,Isotope editing needs a dedicated atom conservation test,pending
+SF5 for tert-butyl or trifluoromethyl or nitro,FG06,Octahedral sulfur needs dedicated geometry checks beyond generic embedding,pending
+Tropane head to substituted amidines,FG10,Abstract does not establish the exact attachment and stereochemical map,pending
+Fused phenol replacements,FG03,Individual fused ring positions require structure review,pending
+Fused lactam to triazole,LKR02,Fig. 9 changes a fused ring system. Isolating a two-point acyclic linker would remove important context.,excluded
+Urea to 2-aminopyrimidin-4-one,LKR07,Fig. 12 does not establish the second exit position in the accessible text.,pending
+Thiourea to 2-methylacrylamide,LKR07,Fig. 17 requires a check of which side was retained and of the alkene geometry.,pending
+Amide to hemiaminal,LKR15,The text following Fig. 4 describes the direct carbonyl reduction product as unstable.,excluded
+Hydrazine and amideoxy series,LKR15,Fig. 4 structures 22 and 23 also modify an adjacent residue. A generic two-point amide edit is insufficient.,excluded
+Ester to azetidine ether,LKR25,The nitrogen substituent of the azetidine must be specified before defining a transferable rule.,pending
+Ester to oxazolidinedione,LKR34,The tryptophan derivative changes the backbone context. The abstract does not resolve the attachment mapping.,pending
+Methyl ester to N-methoxyimidoyl halide,LKR35,The abstract omits the identity and orientation of individual halides for each replacement.,pending
+Glycosidic oxygen to difluoromethylene,LKR36,Anomeric context at both ends is essential to this example and absent from a generic carbon-capped ether rule.,excluded
+Terminal phenyl to carborane,RGR01,The source distinguishes multiple cage isomers. A neutral single-bond RDKit ring cannot model their skeletal bonding reliably.,excluded
+Terminal phenyl to adamantyl,RGR01,The accessible text of Figures 11 and 12 did not resolve the adamantyl attachment position for both examples.,pending
+"meta-phenylene to cis-2,6-disubstituted [2]-ladderane",RGR02,The comparison in Figure 22 requires an explicit cis configuration with a defined ring junction.,pending
+"meta-phenylene to 1,3-cuneane",RGR02,The cage numbering and correspondence to the two exits in Figure 26 require structure-level verification.,pending
+"ortho-phenylene to 1,2-stellane",RGR02,The fused cage and stereochemistry of Figure 14 require a verified structural mapping.,pending
+"Thiophene to furan, unspecified attachment positions",RGR07,The aggregate ChemBang result does not resolve the matching regioisomers.,pending
+Phenyl to pyrazin-2-yl from the catalogue analysis,RGR07,INCB3284 Table 1 compound 11 supplies assay evidence for the same ring exchange. Keep one pair.,excluded
+"Benzene-1,2,3-triyl to bicyclo[2.1.1]hexane-1,2,4-triyl",RGR15,An alternative topology appears in Fig. S1. Confirmation of the correspondence to the middle substituent is needed.,pending
+Piperazine to 6-aza bridged scaffold,RGR13,"The abstract describes the drug analogue, but the correspondence of its ring exits requires checking the full structures.",pending
