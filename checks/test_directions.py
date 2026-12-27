@@ -51,3 +51,39 @@ def test_direction_uses_the_same_attachment_permutation_on_both_sides():
     left, right = "[*:1]C([*:2])O[*:3]", "[*:1]N([*:2])C[*:3]"
     assert key(left, right) == key("[*:3]C([*:1])O[*:2]", "[*:3]N([*:1])C[*:2]")
     assert key(left, right) != key(left, "[*:3]N([*:1])C[*:2]")
+
+
+def test_independent_reverse_report_can_number_anchors_from_the_other_end(tmp_path, monkeypatch):
+    from research import build
+
+    original = build.read
+    rows = [r for r in original("pairs") if r["pair_id"] in ("LK001", "LK009", "LK010")]
+    # An independent report describes ester to amide with exchanged cap labels.
+    rows.append(
+        dict(
+            rows[0],
+            pair_id="ZZ001",
+            left="[*:2]C(=O)O[*:1]",
+            right="[*:2]C(=O)N[*:1]",
+            source_name="ester",
+            target_name="secondary amide",
+            negative_smiles="CC(=O)NC",
+        )
+    )
+    monkeypatch.setattr(build, "read", lambda name: rows if name == "pairs" else original(name))
+    build.build(tmp_path)
+    db = Catalog(tmp_path)
+    assert {rid for rid, r in db.rules.items() if r["pair_id"] == "LK001"} == {"LK001-F", "ZZ001-F"}
+    assert db.validate()["pairs"] == 3
+
+
+def test_self_inverse_only_catalog_has_no_reverse_or_alternatives(tmp_path, monkeypatch):
+    from research import build
+
+    original = build.read
+    source = next(r for r in original("pairs") if r["pair_id"] == "LK009")
+    monkeypatch.setattr(build, "read", lambda name: [source] if name == "pairs" else original(name))
+    build.build(tmp_path)
+    db = Catalog(tmp_path)
+    assert list(db.rules) == ["LK009-F"]
+    assert db.validate()["comparisons"] == 0

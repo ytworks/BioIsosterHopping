@@ -149,27 +149,19 @@ class Catalog:
             groups[r["example_input"], r["attachment_count"]].append(rid)
             targets[rid] = self.check_rule(rid, r)
         for key, block in pairs.items():
-            first = block[0]
-            inverse = direction_key(
-                first["target_fragment"], first["source_fragment"], first["context"]
-            )
-            other_id = directions.get(inverse)
-            if other_id == first["rule_id"]:
-                # Only a self-inverse reported template may form a singleton.
-                back = transformations(parse(first["example_output"]), first["reaction_smarts"])
-                if (
-                    len(block) != 1
-                    or first["direction"] != "reported"
-                    or first["example_input"] not in {s for s, _ in back}
-                ):
-                    raise ValueError(f"{key}: invalid self-inverse rule")
-            elif (
-                len(block) != 2
-                or other_id != block[1]["rule_id"]
-                or first["example_input"] != block[1]["example_output"]
-                or first["example_output"] != block[1]["example_input"]
-            ):
+            if len(block) > 2 or not any(r["direction"] == "reported" for r in block):
                 raise ValueError(f"{key}: inconsistent pair")
+            # A singleton must invert itself. Two independent reports can assign
+            # different cap labels, so replay each inverse on its partner's product.
+            for rule, back in zip(block, reversed(block), strict=True):
+                inverse = direction_key(
+                    rule["target_fragment"], rule["source_fragment"], rule["context"]
+                )
+                if directions.get(inverse) != back["rule_id"]:
+                    raise ValueError(f"{key}: inconsistent pair")
+                restored = transformations(parse(rule["example_output"]), back["reaction_smarts"])
+                if rule["example_input"] not in {s for s, _ in restored}:
+                    raise ValueError(f"{key}: failed inverse structural control")
         seen = set()
         for entry in records("comparisons", self.directory):
             a, b = entry["rule_a"], entry["rule_b"]

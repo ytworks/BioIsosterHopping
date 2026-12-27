@@ -28,9 +28,9 @@ def read(name):
                 yield row
 
 
-def write(directory, name, rows):
+def write(directory, name, rows, fields=None):
     with (directory / (name + ".csv")).open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
+        writer = csv.DictWriter(stream, fieldnames=fields or list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -105,6 +105,8 @@ def key(text):
 
 def build(directory):
     rows = sorted(read("pairs"), key=lambda r: r["pair_id"])
+    if not rows:
+        raise ValueError("at least one source pair is required")
     references = sorted(read("references"), key=lambda r: r["reference_id"])
     ref_ids = {row["reference_id"] for row in references}
     if len(ref_ids) != len(references) or len(rows) != len({r["pair_id"] for r in rows}):
@@ -180,10 +182,13 @@ def build(directory):
     write(directory, "references", references)
     write(directory, "candidates", candidates)
     write(directory, "evidence", evidence)
-    write(directory, "rules", [r for r in rules if r["evidence_type"] != "mmp"])
-    write(directory, "extended_rules", [r for r in rules if r["evidence_type"] == "mmp"])
+    fields = list(rules[0])
+    write(directory, "rules", [r for r in rules if r["evidence_type"] != "mmp"], fields)
+    write(directory, "extended_rules", [r for r in rules if r["evidence_type"] == "mmp"], fields)
     write(directory, "pharmacophores", profiles)
-    write(directory, "comparisons", comparisons)
+    write(
+        directory, "comparisons", comparisons, ["example_input", "rule_a", "rule_b", "comparison"]
+    )
     write(
         directory,
         "method",
