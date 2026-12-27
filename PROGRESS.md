@@ -8,8 +8,9 @@ pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 
 ## Current Status
 
-The literature survey and rule database are the first milestones. Application
-development follows database validation.
+The discovery snapshot covers 26 Europe PMC topics plus PubMed, Crossref and
+OpenAlex. The first functional group pairs have been screened. Template and
+pharmacophore verification are pending. See Draft PR #2.
 
 The progress check and five unit tests passed locally with Python 3.9.6.
 The SessionStart command was tested in a shell outside Claude Code.
