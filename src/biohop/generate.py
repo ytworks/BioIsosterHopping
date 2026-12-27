@@ -21,19 +21,22 @@ COLUMNS = (
 
 
 def select(db, *, extended=False, reverse=False, category=None, evidence=None):
-    if category and category not in {r["category"] for r in db.rules.values()}:
+    if category and category not in {
+        e["category"] for sources in db.evidence.values() for e in sources
+    }:
         raise ValueError(f"unknown category: {category}")
     for key in sorted(db.rules):
         rule = db.rules[key]
         if rule["direction"] == "inferred_reverse" and not reverse:
             continue
-        if rule["evidence_type"] == "mmp" and not extended:
-            continue
-        if category and rule["category"] != category:
-            continue
-        if evidence and not any(e["evidence_type"] == evidence for e in db.evidence[key]):
-            continue
-        yield rule
+        # Both filters must refer to the same observation in a merged direction.
+        if any(
+            (extended or e["evidence_type"] != "mmp")
+            and (not category or e["category"] == category)
+            and (not evidence or e["evidence_type"] == evidence)
+            for e in db.evidence[key]
+        ):
+            yield rule
 
 
 def enumerate_products(mol, rules):

@@ -134,12 +134,26 @@ def main(argv=None):
                 "direction",
                 "evidence_type",
                 "validation_status",
+                "categories",
+                "evidence_types",
             )
             out = csv.DictWriter(
                 sys.stdout, fieldnames=keys, extrasaction="ignore", lineterminator="\n"
             )
             out.writeheader()
-            out.writerows(chosen)
+            for rule in chosen:
+                sources = db.evidence[rule["rule_id"]]
+                out.writerow(
+                    {
+                        **rule,
+                        "categories": json.dumps(
+                            list(dict.fromkeys(e["category"] for e in sources))
+                        ),
+                        "evidence_types": json.dumps(
+                            list(dict.fromkeys(e["evidence_type"] for e in sources))
+                        ),
+                    }
+                )
     except (OSError, ValueError, RuntimeError, KeyError, csv.Error) as exc:
         print(f"biohop: {exc}", file=sys.stderr)
         return 2

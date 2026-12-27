@@ -49,7 +49,7 @@ docker run --rm --network none biohop:dev generate --smiles 'CC(=O)O' > products
 ### ルールの選択
 
 独立した構造対は **265 組**です。同じ対の逆向きと重複報告は 1 組にまとめました。
-両方向の報告がある対が 1 組あります。標準の 239 方向は活性比較 61、物性比較 87、
+両方向の報告がある対が 1 組あります。標準の 239 方向を主根拠で分類すると活性比較 61、物性比較 87、
 文献での提案・類例 91 です。活性が下がった例や直接の対照がない例も含みます。
 
 | `generate` と `rules list` のオプション |適用方向数|対象|
@@ -63,6 +63,14 @@ docker run --rm --network none biohop:dev generate --smiles 'CC(=O)O' > products
 `--evidence` は `activity`、`property`、`literature`、`mmp` のいずれかで絞り込みます。
 MMP だけを選ぶには `--extended --evidence mmp` を併用します。
 推定逆方向には元の出典と `inferred_reverse` を記録します。
+
+`rules list` の `category` と `evidence_type` は主根拠を表し、全出典の分類は
+`categories` と `evidence_types` の JSON 配列で確認できます。主根拠は
+activity、property、literature、mmp の優先順、同順位は記録 ID 順で決めます。
+複数の条件を指定すると同じ出典で両方を満たすものを検索します。
+`FG022-F` には basic の活性比較と thiourea の文献例があるため、
+`--evidence literature` は主根拠が文献の 91 件にこの 1 件を加えた 92 件を返します。
+`rules show` で出典ごとの解釈も確認できます。
 
 `LK009-F` と `LK075-F` は二つの接続点を交換すると同じルールで逆変換できます。
 旧 ID の `LK009-R`、`LK075-R` を `rules show` に渡すと、指定した ID を

@@ -16,6 +16,7 @@ from .fragments import direction_key
 
 DATA = files("biohop").joinpath("data")
 LEGACY_IDS = {"LK009-R": "LK009-F", "LK075-R": "LK075-F"}
+EVIDENCE_PRIORITY = ("activity", "property", "literature", "mmp")
 
 
 def records(name, directory=DATA):
@@ -71,13 +72,21 @@ class Catalog:
         status = "verified_with_changes" if changed else "verified"
         if not profile["interpretation"].strip() or r["validation_status"] != status:
             raise ValueError(f"{rid}: unreviewed profile")
-        for e in self.evidence[rid]:
+        sources = self.evidence[rid]
+        primary = min(
+            sources, key=lambda e: (EVIDENCE_PRIORITY.index(e["evidence_type"]), e["record_id"])
+        )
+        if any(r[field] != primary[field] for field in ("category", "evidence_type")):
+            raise ValueError(f"{rid}: inconsistent primary source")
+        for e in sources:
             ref = self.refs.get(e["reference_id"])
             if (
                 not ref
                 or not ref["url"]
                 or not e["locator"]
                 or not e["observation"]
+                or not e["category"]
+                or not e["rationale"]
                 or e["relation"] != r["direction"]
             ):
                 raise ValueError(f"{rid}: incomplete citation")

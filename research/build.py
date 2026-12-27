@@ -9,6 +9,7 @@ from pathlib import Path
 
 from rdkit import Chem, rdBase
 
+from biohop.catalog import EVIDENCE_PRIORITY
 from biohop.chemistry import parse, smiles, transformations
 from biohop.fragments import direction_key, fragment
 from research.pharmacophores import DEFINITION, MAX_CONFS, SEED, compare, describe, packed
@@ -50,7 +51,7 @@ def context(row):
     return "aromatic carbon" if row["category"] in ARYL else "neutral carbon"
 
 
-def direction(row, reverse, pair_id):
+def direction(row, reverse, pair_id, record_id):
     left, right = row["left"], row["right"]
     source, target = row["source_name"], row["target_name"]
     if reverse:
@@ -65,7 +66,7 @@ def direction(row, reverse, pair_id):
     diff = compare(a, b)
     if not row["rationale"].strip() or diff["geometry"] != "aligned":
         raise ValueError(f"Unreviewed change in {pair_id}")
-    rule_id = row["pair_id"] + ("-R" if reverse else "-F")
+    rule_id = record_id + ("-R" if reverse else "-F")
     profile = {
         "rule_id": rule_id,
         "before": packed(a.profile),
@@ -103,8 +104,8 @@ def key(text):
 
 
 def build(directory):
-    rows = list(read("pairs"))
-    references = list(read("references"))
+    rows = sorted(read("pairs"), key=lambda r: r["pair_id"])
+    references = sorted(read("references"), key=lambda r: r["reference_id"])
     ref_ids = {row["reference_id"] for row in references}
     if len(ref_ids) != len(references) or len(rows) != len({r["pair_id"] for r in rows}):
         raise ValueError("duplicate source ID")
@@ -126,6 +127,9 @@ def build(directory):
     rules, profiles, evidence = [], [], []
     by_source = defaultdict(list)
     for sources in groups.values():
+        # The smallest source ID names the direction independently of evidence rank.
+        record_id = min(r["pair_id"] for r in sources)
+        sources.sort(key=lambda r: (EVIDENCE_PRIORITY.index(r["evidence_type"]), r["pair_id"]))
         row = sources[0]
         inverse = direction_key(row["right"], row["left"], context(row))
         # Different citations and directions of the same pair retain a shared ID.
@@ -133,7 +137,7 @@ def build(directory):
         for reverse in (False, True):
             if reverse and inverse in groups:
                 continue
-            rule, profile = direction(row, reverse, pair)
+            rule, profile = direction(row, reverse, pair, record_id)
             rules.append(rule)
             profiles.append(profile)
             by_source[rule["example_input"]].append(rule)
@@ -145,7 +149,14 @@ def build(directory):
                         "relation": "inferred_reverse" if reverse else "reported",
                         **{
                             k: source[k]
-                            for k in ("reference_id", "evidence_type", "locator", "observation")
+                            for k in (
+                                "reference_id",
+                                "evidence_type",
+                                "locator",
+                                "observation",
+                                "category",
+                                "rationale",
+                            )
                         },
                     }
                 )

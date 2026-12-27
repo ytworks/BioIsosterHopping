@@ -43,8 +43,8 @@ docker run --rm --network none biohop:dev generate --smiles 'CC(=O)O' > products
 
 ## Choose a rule set
 
-There are **265 distinct pairs**. The default set includes 239 reported
-directions supported by 61 activity comparisons, 87 property comparisons and
+There are **265 distinct pairs**. Grouped by primary evidence, the 239 default
+directions comprise 61 activity comparisons, 87 property comparisons and
 91 literature proposals or precedents. Reported comparisons include losses of
 activity and indirect evidence. One pair was reported in both directions.
 
@@ -59,6 +59,14 @@ Use `--category` for one category, such as `acid`, `amide`, `arene` or
 `saturated_ring`. Use `--evidence` for `activity`, `property`, `literature` or
 `mmp`. Filters narrow the selected set, so use `--extended` with `--evidence mmp`.
 Reverse rules retain the original evidence and mark the inferred direction.
+
+`rules list` keeps the primary `category` and `evidence_type` alongside JSON
+arrays of all `categories` and `evidence_types`. Primary evidence is chosen in
+the order activity, property, literature, MMP, then by source record ID.
+Filters match individual sources, so both criteria must hold in one record.
+`FG022-F` has both a basic/activity source and a thiourea/literature source.
+Thus `--evidence literature` returns 92 rules, including one whose primary
+evidence is activity. `rules show` preserves both sources and their rationales.
 
 Two transformations are their own inverse. `LK009-F` and `LK075-F` each work
 in both directions by swapping the two attachment labels. For older results,
