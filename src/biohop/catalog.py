@@ -147,6 +147,7 @@ def validate_geometry(diff, n):
     if (
         diff["geometry"] != "aligned"
         or diff["conformer_pairs"] <= 0
+        or diff["alignment_count"] != diff["conformer_pairs"] * (2 if n == 1 else 1)
         or len(diff["exit_angles_deg"]) != n
         or diff["feature_rmsd_A"].keys() != diff["shared"].keys()
     ):

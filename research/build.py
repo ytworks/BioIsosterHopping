@@ -33,7 +33,7 @@ def write(directory, name, rows):
         writer.writerows(rows)
 
 
-def negative(text, pattern):
+def negative(text):
     """Use the same motif on non-carbon caps to challenge reverse context checks."""
     mol, _ = fragment(text)
     for atom in mol.GetAtoms():
@@ -53,7 +53,7 @@ def direction(row, reverse, pair_id):
         source, target = target, source
     aryl = row["category"] in ARYL
     pattern, parent, expected, n = template(left, right, aryl)
-    negative_smiles = negative(left, pattern) if reverse else row["negative_smiles"]
+    negative_smiles = negative(left) if reverse else row["negative_smiles"]
     if list(transformations(parse(negative_smiles), pattern)):
         raise ValueError(f"{pair_id}: negative control matched: {negative_smiles}")
     a, b = describe(left), describe(right)
@@ -177,6 +177,7 @@ def build(directory):
                 "features_sha256": hashlib.sha256(DEFINITION.read_bytes()).hexdigest(),
                 "seed": SEED,
                 "max_conformers": MAX_CONFS,
+                "fit": "proper rotations, both phenyl mappings for one cap, best cap fit otherwise",
                 "distance_summary": "minimum,median",
             }
         ],

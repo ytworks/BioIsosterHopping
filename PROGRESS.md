@@ -20,6 +20,11 @@ and pushes to main.
 
 ## Change Log
 
+### 2026-12-27 — Account for phenyl symmetry during alignment
+
+Changing the cap atom order affected the apparent movement of donors. The fit
+now considers both equivalent orientations. See `checks/test_pharmacophores.py`.
+
 ### 2026-12-27 — Add CLI and keep edit failures local
 
 An edit beside an alkene could erase E/Z geometry and prevent further matches.

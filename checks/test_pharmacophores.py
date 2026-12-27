@@ -36,3 +36,10 @@ def test_three_exit_conformer_alignment_is_rigid_and_local():
     # Move only the local points. A shape fit to the whole molecule would hide this shift.
     moved = compare(a, replace(a, points=a.points + np.array([2, 0, 0])))
     assert moved["feature_rmsd_A"]["Aromatic"][0] > 1
+
+
+def test_equivalent_phenyl_numbering_does_not_change_geometry():
+    a = describe("[*:1]C(=O)O")
+    b = describe("[*:1]C(=O)NO")
+    flipped = replace(b, frame=b.frame[:, [0, 5, 4, 3, 2, 1]])
+    assert compare(a, b) == compare(a, flipped)

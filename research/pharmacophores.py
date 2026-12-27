@@ -97,6 +97,15 @@ def statistics(values):
     return [round(float(f(values)), 4) for f in (np.min, np.median)]
 
 
+def fit(x, y):
+    """Proper least-squares rotations of row vectors for every conformer pair."""
+    u, _, vt = np.linalg.svd(x[:, None].transpose(0, 1, 3, 2) @ y[None, :])
+    u[:, :, :, -1] *= np.sign(np.linalg.det(u @ vt))[..., None]
+    rot = u @ vt
+    error = (x[:, None] @ rot) - y[None, :]
+    return rot, np.sqrt(np.sum(error**2, axis=-1).mean(axis=-1))
+
+
 def compare(a, b):
     """Per-conformer pair rigid alignment without reflection. No target-specific cutoffs."""
     original, product = Counter(a.families), Counter(b.families)
@@ -113,26 +122,34 @@ def compare(a, b):
     x, y = a.frame - ca, b.frame - cb
     if (np.linalg.matrix_rank(x) < 2).any() or (np.linalg.matrix_rank(y) < 2).any():
         return result | {"geometry": "underdetermined", "conformer_pairs": 0}
-    # For all pairs at once, solve the proper-rotation least-squares problem for row vectors.
-    u, _, vt = np.linalg.svd(x[:, None].transpose(0, 1, 3, 2) @ y[None, :])
-    u[:, :, :, -1] *= np.sign(np.linalg.det(u @ vt))[..., None]
-    rot = u @ vt
-    aligned = x[:, None] @ rot
-    angles = np.sum((a.exits[:, None] @ rot) * b.exits[None, :], axis=-1)
+    # The first cap is phenyl, with two equivalent paths from the ipso carbon.
+    # A lone cap cannot distinguish them. Additional anchors constrain orientation.
+    rot, rmsd = fit(x, y)
+    flipped, other = fit(x, y[:, [0, 5, 4, 3, 2, 1, *range(6, y.shape[1])]])
+    exits, targets = b.exits, b.points - cb
+    if y.shape[1] == 6:
+        rot = np.concatenate((rot, flipped), axis=1)
+        rmsd = np.concatenate((rmsd, other), axis=1)
+        exits = np.tile(exits, (2, 1, 1))
+        targets = np.tile(targets, (2, 1, 1))
+    else:
+        rot = np.where((other < rmsd)[..., None, None], flipped, rot)
+        rmsd = np.minimum(rmsd, other)
+    angles = np.sum((a.exits[:, None] @ rot) * exits[None, :], axis=-1)
     result.update(
         geometry="aligned",
         conformer_pairs=len(x) * len(y),
-        cap_rmsd_A=statistics(np.sqrt(np.sum((aligned - y[None, :]) ** 2, axis=-1).mean(axis=-1))),
+        alignment_count=rmsd.size,
+        cap_rmsd_A=statistics(rmsd),
         exit_angles_deg=[
             statistics(np.degrees(np.arccos(np.clip(v, -1, 1)))) for v in np.moveaxis(angles, 2, 0)
         ],
     )
     points = (a.points - ca)[:, None] @ rot
-    targets = (b.points - cb)[None, :]
     by_family = {}
     for family in result["shared"]:
         left = points[:, :, np.array(a.families) == family]
-        right = targets[:, :, np.array(b.families) == family]
+        right = targets[None, :, np.array(b.families) == family]
         costs = np.sum((left[..., None, :] - right[..., None, :, :]) ** 2, axis=-1)
         # Match the smaller set once. Missing or excess points remain in lost/gained.
         if min(costs.shape[-2:]) == 1:
