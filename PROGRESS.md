@@ -8,18 +8,28 @@ pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 
 ## Current Status
 
-The discovery snapshot covers 26 Europe PMC topics plus PubMed, Crossref and
-OpenAlex. Draft PR #2 has an offline catalog, single-site enumeration and
-a CLI. The 265-pair build passed the structural controls and 2,232 comparisons.
-External examples matched in 8/12 cases by default and 10/12 with optional
-observations. Distribution checks are in progress.
+The first release is implemented in [draft PR #2](https://github.com/ytworks/BioIsosterHopping/pull/2).
+The [survey](research/README.md) covers 26 Europe PMC topics plus PubMed,
+Crossref, OpenAlex and targeted citation follow-up. The catalog draws on
+78 publications for 265 distinct pairs. It includes 239 default directions,
+27 optional MMP directions and 264 inferred reverses. The review is bounded.
+There are 26 pending candidates and 14 explicit exclusions.
 
-The progress check and five unit tests passed locally with Python 3.9.6.
-The SessionStart command was tested in a shell outside Claude Code.
-[CI](.github/workflows/ci.yml) runs the checker and tests on pull requests
-and pushes to main.
+Structural controls, 530 before/after profiles and 2,232 comparisons passed.
+External examples matched in 8/12 cases by default and 10/12 with optional
+observations. See the [benchmark limitations](benchmarks/README.md).
+The harness, lint, pytest, a scratch rebuild, a wheel in a clean Python 3.12
+environment and offline Docker runs passed locally. [CI](.github/workflows/ci.yml)
+also checks a Linux rebuild and an installed wheel. Activity and synthetic
+feasibility have not been assessed.
 
 ## Change Log
+
+### 2026-12-27 — Complete the CLI and catalog release checks
+
+Rebuilt all CSVs, validated the packaged CLI outside the checkout and tested
+Docker with networking disabled. Documented usage and the limits of the
+comparisons in `README.ja.md` and `docs/pharmacophores.md`.
 
 ### 2026-12-27 — Record and reproduce literature examples
 
