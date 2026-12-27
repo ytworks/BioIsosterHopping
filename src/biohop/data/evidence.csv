@@ -240,8 +240,8 @@ LK006-F,LK006,reported,LKR01,mmp,Fig. 2 and matched pair 1 to 2,The reduction in
 LK006-R,LK006,inferred_reverse,LKR01,mmp,Fig. 2 and matched pair 1 to 2,The reduction in EPSA was particularly marked in the subset with an adjacent free carboxyl group.
 LK007-F,LK007,reported,LKR01,mmp,Fig. 4A,Mean EPSA fell for linear amide to carbamate pairs and rose for cyclic pairs.
 LK007-R,LK007,inferred_reverse,LKR01,mmp,Fig. 4A,Mean EPSA fell for linear amide to carbamate pairs and rose for cyclic pairs.
-LK008-F,LK008,reported,LKR04,mmp,"Abstract, 12 benzamide pairs",Benzamides and aryl aminooxetanes exhibited broadly similar property profiles. Crystallography showed distinct exit vectors.
-LK008-R,LK008,inferred_reverse,LKR04,mmp,"Abstract, 12 benzamide pairs",Benzamides and aryl aminooxetanes exhibited broadly similar property profiles. Crystallography showed distinct exit vectors.
+LK008-F,LK008,reported,LKR04,mmp,Figure 2 and crystal structures of 2b and 2a,Benzamides and aryl aminooxetanes exhibited broadly similar property profiles. Crystallography showed distinct exit vectors.
+LK008-R,LK008,inferred_reverse,LKR04,mmp,Figure 2 and crystal structures of 2b and 2a,Benzamides and aryl aminooxetanes exhibited broadly similar property profiles. Crystallography showed distinct exit vectors.
 LK009-F,LK009,reported,LKR02,literature,Fig. 40 and accompanying western amide discussion,Reversing the western amide in an immunosuppressive series gave active analogues. This rule only reverses the bond orientation.
 LK009-R,LK009,inferred_reverse,LKR02,literature,Fig. 40 and accompanying western amide discussion,Reversing the western amide in an immunosuppressive series gave active analogues. This rule only reverses the bond orientation.
 LK010-F,LK010,reported,LKR02,literature,"Fig. 42, 163 and 164",In a ceramide series the cellular response to the urea analogue differed across the cell lines tested.
@@ -381,6 +381,8 @@ LK078-F,LK078,reported,LKR07,literature,"Fig. 9, 29 and 31",The review describes
 LK078-R,LK078,inferred_reverse,LKR07,literature,"Fig. 9, 29 and 31",The review describes cyanoguanidine substitution in the sulfonylurea series derived from torsemide.
 LK079-F,LK079,reported,LKR07,literature,"Fig. 9, 29 and 32",The torsemide series also included replacement of its urea portion by a diaminonitroethene.
 LK079-R,LK079,inferred_reverse,LKR07,literature,"Fig. 9, 29 and 32",The torsemide series also included replacement of its urea portion by a diaminonitroethene.
+LK080-F,LK080,reported,LKR04,mmp,"Figure 2 and Scheme 1B, 9b-12b vs 9a-12a, and logD comparison of 10b and 10a",The morpholine analogue 10a showed a 0.44 unit increase in measured logD compared with benzamide 10b.
+LK080-R,LK080,inferred_reverse,LKR04,mmp,"Figure 2 and Scheme 1B, 9b-12b vs 9a-12a, and logD comparison of 10b and 10a",The morpholine analogue 10a showed a 0.44 unit increase in measured logD compared with benzamide 10b.
 RG001-F,RG001,reported,RGR01,activity,"Fig. 10, 43 and 45",Roecker series. The three-membered analogue inhibited NaV1.7 less potently than the phenyl parent.
 RG001-R,RG001,inferred_reverse,RGR01,activity,"Fig. 10, 43 and 45",Roecker series. The three-membered analogue inhibited NaV1.7 less potently than the phenyl parent.
 RG002-F,RG002,reported,RGR01,activity,"Fig. 10, 43 and 44",The four-membered analogue lost NaV1.7 potency relative to the phenyl compound.

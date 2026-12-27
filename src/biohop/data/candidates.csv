@@ -191,6 +191,7 @@ LK076,LKR41,urea to carbamate,accepted
 LK077,LKR42,sulfonylurea to sulfonylthiourea,accepted
 LK078,LKR07,sulfonylurea to sulfonylcyanoguanidine,accepted
 LK079,LKR07,"sulfonylurea to sulfonylated 2,2-diamino-1-nitroethene",accepted
+LK080,LKR04,N-acylmorpholine to 3-morpholinooxetane,accepted
 RG001,RGR01,phenyl to cyclopropyl,accepted
 RG002,RGR01,phenyl to cyclobutyl,accepted
 RG003,RGR01,phenyl to cyclopentyl,accepted
