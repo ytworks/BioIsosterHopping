@@ -56,13 +56,17 @@ docker run --rm --network none biohop:dev generate --smiles 'CC(=O)O' > products
 |---|---:|---|
 |指定なし|239|標準表の報告方向|
 |`--extended`|266|観測された分子ペア（MMP）の 27 方向を追加|
-|`--reverse`|476|標準表の推定逆方向を追加|
-|`--extended --reverse`|530|全ペアの両方向|
+|`--reverse`|474|標準表の推定逆方向を追加|
+|`--extended --reverse`|528|重複を除いた全方向|
 
 `--category` は `acid`、`amide`、`arene`、`saturated_ring` などの分類を一つ指定します。
 `--evidence` は `activity`、`property`、`literature`、`mmp` のいずれかで絞り込みます。
 MMP だけを選ぶには `--extended --evidence mmp` を併用します。
 推定逆方向には元の出典と `inferred_reverse` を記録します。
+
+`LK009-F` と `LK075-F` は二つの接続点を交換すると同じルールで逆変換できます。
+旧 ID の `LK009-R`、`LK075-R` を `rules show` に渡すと、指定した ID を
+`requested_rule_id` に表示し、対応する `-F` の内容を返します。
 
 ### 入出力と制約
 

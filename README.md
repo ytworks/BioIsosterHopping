@@ -52,13 +52,18 @@ activity and indirect evidence. One pair was reported in both directions.
 | --- | ---: | --- |
 | Default | 239 | Reported directions in the main table |
 | `--extended` | 266 | Includes 27 matched molecular pair observations |
-| `--reverse` | 476 | Adds inferred reverses of the main table |
-| `--extended --reverse` | 530 | Both directions of all pairs |
+| `--reverse` | 474 | Adds inferred reverses of the main table |
+| `--extended --reverse` | 528 | All distinct directions |
 
 Use `--category` for one category, such as `acid`, `amide`, `arene` or
 `saturated_ring`. Use `--evidence` for `activity`, `property`, `literature` or
 `mmp`. Filters narrow the selected set, so use `--extended` with `--evidence mmp`.
 Reverse rules retain the original evidence and mark the inferred direction.
+
+Two transformations are their own inverse. `LK009-F` and `LK075-F` each work
+in both directions by swapping the two attachment labels. For older results,
+`rules show LK009-R` and `rules show LK075-R` return the corresponding `-F`
+record and preserve the requested ID in `requested_rule_id`.
 
 ## Read the output
 

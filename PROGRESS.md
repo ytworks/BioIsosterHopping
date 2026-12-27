@@ -8,16 +8,17 @@ pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 
 ## Current Status
 
-The [review fixes](docs/plans/2026-12-27-review.md) are in progress. Baseline results follow.
+The [review fixes](docs/plans/2026-12-27-review.md) are in progress. Two self-inverse
+templates now each have one ID for enumeration.
 
 The first release is implemented in [draft PR #2](https://github.com/ytworks/BioIsosterHopping/pull/2).
 The [survey](research/README.md) covers 26 Europe PMC topics plus PubMed,
 Crossref, OpenAlex and targeted citation follow-up. The catalog draws on
 78 publications for 265 distinct pairs. It includes 239 default directions,
-27 optional MMP directions and 264 inferred reverses. The review is bounded.
+27 optional MMP directions and 262 inferred reverses. The review is bounded.
 There are 26 pending candidates and 14 explicit exclusions.
 
-Structural controls, 530 before/after profiles and 2,232 comparisons passed.
+Structural controls, 528 before/after profiles and 2,232 comparisons passed.
 External examples matched in 8/12 cases by default and 10/12 with optional
 observations. See the [benchmark limitations](benchmarks/README.md).
 The harness, lint, pytest, a scratch rebuild, a wheel in a clean Python 3.12

@@ -12,8 +12,10 @@ from pathlib import Path
 from rdkit import RDConfig, rdBase
 
 from .chemistry import parse, transformations
+from .fragments import direction_key
 
 DATA = files("biohop").joinpath("data")
+LEGACY_IDS = {"LK009-R": "LK009-F", "LK075-R": "LK075-F"}
 
 
 def records(name, directory=DATA):
@@ -44,14 +46,17 @@ class Catalog:
         self.profiles = index(records("pharmacophores", directory), "rule_id")
 
     def details(self, rule_id):
-        citations = [{**e, "paper": self.refs[e["reference_id"]]} for e in self.evidence[rule_id]]
+        requested = rule_id
+        rule_id = LEGACY_IDS.get(requested, requested)
         profile = self.profiles[rule_id]
+        citations = [{**e, "paper": self.refs[e["reference_id"]]} for e in self.evidence[rule_id]]
         comparisons = [
             {**c, "comparison": json.loads(c["comparison"])}
             for c in records("comparisons", self.directory)
             if rule_id in (c["rule_a"], c["rule_b"])
         ]
         return {
+            **({"requested_rule_id": requested} if requested != rule_id else {}),
             "rule": self.rules[rule_id],
             "evidence": citations,
             "interpretation": profile["interpretation"],
@@ -112,16 +117,36 @@ class Catalog:
             raise ValueError("missing or orphaned profile or evidence")
         groups = defaultdict(list)
         pairs = defaultdict(list)
+        directions = {}
         targets = {}
         for rid, r in self.rules.items():
+            key = direction_key(r["source_fragment"], r["target_fragment"], r["context"])
+            if key in directions:
+                raise ValueError(f"{rid}: duplicate direction of {directions[key]}")
+            directions[key] = rid
             pairs[r["pair_id"]].append(r)
             groups[r["example_input"], r["attachment_count"]].append(rid)
             targets[rid] = self.check_rule(rid, r)
         for key, block in pairs.items():
-            if (
+            first = block[0]
+            inverse = direction_key(
+                first["target_fragment"], first["source_fragment"], first["context"]
+            )
+            other_id = directions.get(inverse)
+            if other_id == first["rule_id"]:
+                # Only a self-inverse reported template may form a singleton.
+                back = transformations(parse(first["example_output"]), first["reaction_smarts"])
+                if (
+                    len(block) != 1
+                    or first["direction"] != "reported"
+                    or first["example_input"] not in {s for s, _ in back}
+                ):
+                    raise ValueError(f"{key}: invalid self-inverse rule")
+            elif (
                 len(block) != 2
-                or block[0]["example_input"] != block[1]["example_output"]
-                or block[0]["example_output"] != block[1]["example_input"]
+                or other_id != block[1]["rule_id"]
+                or first["example_input"] != block[1]["example_output"]
+                or first["example_output"] != block[1]["example_input"]
             ):
                 raise ValueError(f"{key}: inconsistent pair")
         seen = set()

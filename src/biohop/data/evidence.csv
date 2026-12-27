@@ -243,7 +243,6 @@ LK007-R,LK007,inferred_reverse,LKR01,mmp,Fig. 4A,Mean EPSA fell for linear amide
 LK008-F,LK008,reported,LKR04,mmp,Figure 2 and crystal structures of 2b and 2a,Benzamides and aryl aminooxetanes exhibited broadly similar property profiles. Crystallography showed distinct exit vectors.
 LK008-R,LK008,inferred_reverse,LKR04,mmp,Figure 2 and crystal structures of 2b and 2a,Benzamides and aryl aminooxetanes exhibited broadly similar property profiles. Crystallography showed distinct exit vectors.
 LK009-F,LK009,reported,LKR02,literature,Fig. 40 and accompanying western amide discussion,Reversing the western amide in an immunosuppressive series gave active analogues. This rule only reverses the bond orientation.
-LK009-R,LK009,inferred_reverse,LKR02,literature,Fig. 40 and accompanying western amide discussion,Reversing the western amide in an immunosuppressive series gave active analogues. This rule only reverses the bond orientation.
 LK010-F,LK010,reported,LKR02,literature,"Fig. 42, 163 and 164",In a ceramide series the cellular response to the urea analogue differed across the cell lines tested.
 LK010-R,LK010,inferred_reverse,LKR02,literature,"Fig. 42, 163 and 164",In a ceramide series the cellular response to the urea analogue differed across the cell lines tested.
 LK011-F,LK011,reported,LKR02,literature,"Fig. 40, two-methylene replacement",The two-methylene replacement of the western amide gave inactive analogues in this series.
@@ -372,7 +371,6 @@ LK073-R,LK073,inferred_reverse,LKR39,literature,"Abstract, soluble epoxide hydro
 LK074-F,LK074,reported,LKR39,literature,"Abstract, soluble epoxide hydrolase inhibitor series",The study included sulfonylureas in its examination of alternative central pharmacophores.
 LK074-R,LK074,inferred_reverse,LKR39,literature,"Abstract, soluble epoxide hydrolase inhibitor series",The study included sulfonylureas in its examination of alternative central pharmacophores.
 LK075-F,LK075,reported,LKR40,property,"Tables 1 and 2, 9 and 12",The positional isomers showed similar acidity but different solvent partitioning and evidence of a permeability difference.
-LK075-R,LK075,inferred_reverse,LKR40,property,"Tables 1 and 2, 9 and 12",The positional isomers showed similar acidity but different solvent partitioning and evidence of a permeability difference.
 LK076-F,LK076,reported,LKR41,activity,"Abstract, urea and carbamate PSMA ligands",The effect of the carbamate on PSMA binding depended on side-chain length and configuration in the peptidomimetics tested.
 LK076-R,LK076,inferred_reverse,LKR41,activity,"Abstract, urea and carbamate PSMA ligands",The effect of the carbamate on PSMA binding depended on side-chain length and configuration in the peptidomimetics tested.
 LK077-F,LK077,reported,LKR42,literature,"Abstract, torasemide and BM 20 series",The study assessed torasemide-related sulfonylthioureas and found distinct profiles in vitro and in rats.

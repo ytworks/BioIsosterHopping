@@ -10,8 +10,9 @@ from pathlib import Path
 from rdkit import Chem, rdBase
 
 from biohop.chemistry import parse, smiles, transformations
+from biohop.fragments import direction_key, fragment
 from research.pharmacophores import DEFINITION, MAX_CONFS, SEED, compare, describe, packed
-from research.templates import ARYL, fragment, template
+from research.templates import ARYL, template
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT.parent / "src/biohop/data"
@@ -43,6 +44,10 @@ def negative(text):
             atom.SetNumExplicitHs(2)
     Chem.SanitizeMol(mol)
     return smiles(mol)
+
+
+def context(row):
+    return "aromatic carbon" if row["category"] in ARYL else "neutral carbon"
 
 
 def direction(row, reverse, pair_id):
@@ -81,7 +86,7 @@ def direction(row, reverse, pair_id):
         "source_smarts": pattern.split(">>")[0],
         "reaction_smarts": pattern,
         "attachment_count": n,
-        "context": "aromatic carbon" if aryl else "neutral carbon",
+        "context": context(row),
         "exclusions": "ring cuts, acyl/imine anchors, extra branches on replaced atoms",
         "direction": "inferred_reverse" if reverse else "reported",
         "evidence_type": row["evidence_type"],
@@ -108,7 +113,7 @@ def build(directory):
     for row in rows:
         if row["reference_id"] not in ref_ids or not all(row.values()):
             raise ValueError(row)
-        groups[key(row["left"]), key(row["right"])].append(row)
+        groups[direction_key(row["left"], row["right"], context(row))].append(row)
         candidates.append(
             {
                 "candidate": row["pair_id"],
@@ -120,12 +125,13 @@ def build(directory):
     candidates.extend(read("pending"))
     rules, profiles, evidence = [], [], []
     by_source = defaultdict(list)
-    for (a, b), sources in groups.items():
+    for sources in groups.values():
         row = sources[0]
+        inverse = direction_key(row["right"], row["left"], context(row))
         # Different citations and directions of the same pair retain a shared ID.
-        pair = min(x["pair_id"] for x in sources + groups.get((b, a), []))
+        pair = min(x["pair_id"] for x in sources + groups.get(inverse, []))
         for reverse in (False, True):
-            if reverse and (b, a) in groups:
+            if reverse and inverse in groups:
                 continue
             rule, profile = direction(row, reverse, pair)
             rules.append(rule)

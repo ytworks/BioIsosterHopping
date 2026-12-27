@@ -6,26 +6,10 @@ from functools import lru_cache
 from rdkit import Chem
 
 from biohop.chemistry import compile_reaction, parse, smiles, transformations
+from biohop.fragments import fragment
 
 CAPS = ["[*:1]c1ccccc1", "[*:2]C", "[*:3]CC"]
 ARYL = {"phenol", "halogen", "alkyl"}
-
-
-def fragment(text):
-    mol = Chem.MolFromSmiles(text)
-    if not mol or len(Chem.GetMolFrags(mol)) != 1:
-        raise ValueError(text)
-    labels = []
-    for atom in mol.GetAtoms():
-        if not atom.GetAtomicNum():
-            if atom.GetDegree() != 1 or atom.GetBonds()[0].GetBondType() != Chem.BondType.SINGLE:
-                raise ValueError(text)
-            labels.append(atom.GetAtomMapNum())
-        elif atom.GetAtomMapNum():
-            raise ValueError(text)
-    if not 1 <= len(labels) <= 3 or sorted(labels) != list(range(1, len(labels) + 1)):
-        raise ValueError(text)
-    return mol, len(labels)
 
 
 @lru_cache(None)
