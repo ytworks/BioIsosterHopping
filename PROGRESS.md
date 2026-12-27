@@ -8,6 +8,8 @@ pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 
 ## Current Status
 
+The [review fixes](docs/plans/2026-12-27-review.md) are in progress. Baseline results follow.
+
 The first release is implemented in [draft PR #2](https://github.com/ytworks/BioIsosterHopping/pull/2).
 The [survey](research/README.md) covers 26 Europe PMC topics plus PubMed,
 Crossref, OpenAlex and targeted citation follow-up. The catalog draws on
@@ -24,6 +26,11 @@ also checks a Linux rebuild and an installed wheel. Activity and synthetic
 feasibility have not been assessed.
 
 ## Change Log
+
+### 2026-12-27 — Reproduce eight review findings
+
+Confirmed duplicate reverse routes, rejected symmetric products and lost
+source categories in PR #2. See `docs/plans/2026-12-27-review.md`.
 
 ### 2026-12-27 — Complete the CLI and catalog release checks
 
