@@ -28,3 +28,18 @@ python3 -m unittest discover -s tests -v
 Keep commits small. Describe the change in the pull request, including what you
 verified, how you verified it and any checks you skipped. Check CI and review
 comments after each push.
+
+## Chemistry and release checks
+
+Run `uv sync --locked` for the Python 3.12 environment. Keep the standard-library
+harness in `tests/` independent of the application tests in `checks/`.
+
+```sh
+uv run --locked ruff check src research benchmarks checks
+uv run --locked python -m pytest -q
+uv run --locked python -m research.check_release
+```
+
+Change the reviewed inputs in `research/*/*.csv`, then regenerate with
+`uv run --locked python -m research.build`. Review changed comparisons, evidence
+and benchmark outcomes together. See [the catalog guide](README.md).
