@@ -343,6 +343,28 @@ LK067-F,LK067,reported,LKR32,literature,"Abstract, sulfonimidamide variants",The
 LK067-R,LK067,inferred_reverse,LKR32,literature,"Abstract, sulfonimidamide variants",The study recognizes sulfonimidamides as variants of sulfonamides. The encoded structure is the unsubstituted imino parent.
 LK068-F,LK068,reported,LKR33,literature,"Abstract, sulfonamide replacements in patents",The authors note patent examples in which a sulfamide was introduced as a sulfonamide replacement.
 LK068-R,LK068,inferred_reverse,LKR33,literature,"Abstract, sulfonamide replacements in patents",The authors note patent examples in which a sulfamide was introduced as a sulfonamide replacement.
+LK069-F,LK069,reported,LKR37,activity,"Abstract, 7 and 19",Sulfur substitution in a phenoxyalkyl triazine series improved 5-HT6 receptor affinity and antagonist activity.
+LK069-R,LK069,inferred_reverse,LKR37,activity,"Abstract, 7 and 19",Sulfur substitution in a phenoxyalkyl triazine series improved 5-HT6 receptor affinity and antagonist activity.
+LK070-F,LK070,reported,LKR37,activity,"Abstract, 7 and 22",The selenium analogue showed higher 5-HT6 affinity and antagonist activity than the oxygen analogue in this series.
+LK070-R,LK070,inferred_reverse,LKR37,activity,"Abstract, 7 and 22",The selenium analogue showed higher 5-HT6 affinity and antagonist activity than the oxygen analogue in this series.
+LK071-F,LK071,reported,LKR37,activity,"Abstract, sulfonyl analogue in series 7 to 24",The sulfonyl substitution caused a pronounced drop in 5-HT6 affinity in the phenoxyalkyl series.
+LK071-R,LK071,inferred_reverse,LKR37,activity,"Abstract, sulfonyl analogue in series 7 to 24",The sulfonyl substitution caused a pronounced drop in 5-HT6 affinity in the phenoxyalkyl series.
+LK072-F,LK072,reported,LKR38,literature,"Article title, metiamide design",The report identifies a sulfur for methylene substitution in the development of metiamide.
+LK072-R,LK072,inferred_reverse,LKR38,literature,"Article title, metiamide design",The report identifies a sulfur for methylene substitution in the development of metiamide.
+LK073-F,LK073,reported,LKR39,literature,"Abstract, soluble epoxide hydrolase inhibitor series",Sulfonamides were among the functional alternatives evaluated for the central urea of these inhibitors.
+LK073-R,LK073,inferred_reverse,LKR39,literature,"Abstract, soluble epoxide hydrolase inhibitor series",Sulfonamides were among the functional alternatives evaluated for the central urea of these inhibitors.
+LK074-F,LK074,reported,LKR39,literature,"Abstract, soluble epoxide hydrolase inhibitor series",The study included sulfonylureas in its examination of alternative central pharmacophores.
+LK074-R,LK074,inferred_reverse,LKR39,literature,"Abstract, soluble epoxide hydrolase inhibitor series",The study included sulfonylureas in its examination of alternative central pharmacophores.
+LK075-F,LK075,reported,LKR40,property,"Tables 1 and 2, 9 and 12",The positional isomers showed similar acidity but different solvent partitioning and evidence of a permeability difference.
+LK075-R,LK075,inferred_reverse,LKR40,property,"Tables 1 and 2, 9 and 12",The positional isomers showed similar acidity but different solvent partitioning and evidence of a permeability difference.
+LK076-F,LK076,reported,LKR41,activity,"Abstract, urea and carbamate PSMA ligands",The effect of the carbamate on PSMA binding depended on side-chain length and configuration in the peptidomimetics tested.
+LK076-R,LK076,inferred_reverse,LKR41,activity,"Abstract, urea and carbamate PSMA ligands",The effect of the carbamate on PSMA binding depended on side-chain length and configuration in the peptidomimetics tested.
+LK077-F,LK077,reported,LKR42,literature,"Abstract, torasemide and BM 20 series",The study assessed torasemide-related sulfonylthioureas and found distinct profiles in vitro and in rats.
+LK077-R,LK077,inferred_reverse,LKR42,literature,"Abstract, torasemide and BM 20 series",The study assessed torasemide-related sulfonylthioureas and found distinct profiles in vitro and in rats.
+LK078-F,LK078,reported,LKR07,literature,"Fig. 9, 29 and 31",The review describes cyanoguanidine substitution in the sulfonylurea series derived from torsemide.
+LK078-R,LK078,inferred_reverse,LKR07,literature,"Fig. 9, 29 and 31",The review describes cyanoguanidine substitution in the sulfonylurea series derived from torsemide.
+LK079-F,LK079,reported,LKR07,literature,"Fig. 9, 29 and 32",The torsemide series also included replacement of its urea portion by a diaminonitroethene.
+LK079-R,LK079,inferred_reverse,LKR07,literature,"Fig. 9, 29 and 32",The torsemide series also included replacement of its urea portion by a diaminonitroethene.
 RG001-F,RG001,reported,RGR01,activity,"Fig. 10, 43 and 45",Roecker series. The three-membered analogue inhibited NaV1.7 less potently than the phenyl parent.
 RG001-R,RG001,inferred_reverse,RGR01,activity,"Fig. 10, 43 and 45",Roecker series. The three-membered analogue inhibited NaV1.7 less potently than the phenyl parent.
 RG002-F,RG002,reported,RGR01,activity,"Fig. 10, 43 and 44",The four-membered analogue lost NaV1.7 potency relative to the phenyl compound.
@@ -485,3 +507,9 @@ RG070-F,RG070,reported,RGR14,literature,"Results and discussion, previous chloro
 RG070-R,RG070,inferred_reverse,RGR14,literature,"Results and discussion, previous chlorophenyl lead and series B","The 4-chlorophenyl lead was the comparison point for the 2-thienyl series, which showed variable activity."
 RG071-F,RG071,reported,RGR15,literature,"Supporting information, Fig. S1",The scheme proposes three sequential substituted cage positions for adjacent triple substitution on benzene. Only the topology is mapped.
 RG071-R,RG071,inferred_reverse,RGR15,literature,"Supporting information, Fig. S1",The scheme proposes three sequential substituted cage positions for adjacent triple substitution on benzene. Only the topology is mapped.
+RG072-F,RG072,reported,RGR16,literature,"Fig. 27, 57 and 58",An MCH receptor antagonist series used this symmetric ring contraction. Compound 58 had lower logD but hERG liability persisted.
+RG072-R,RG072,inferred_reverse,RGR16,literature,"Fig. 27, 57 and 58",An MCH receptor antagonist series used this symmetric ring contraction. Compound 58 had lower logD but hERG liability persisted.
+RG073-F,RG073,reported,RGR16,literature,"Fig. 28, 60 and 61",Ring contraction in a PI3K series improved microsomal stability. The topology does not specify the configuration of the published compound.
+RG073-R,RG073,inferred_reverse,RGR16,literature,"Fig. 28, 60 and 61",Ring contraction in a PI3K series improved microsomal stability. The topology does not specify the configuration of the published compound.
+RG074-F,RG074,reported,RGR16,property,"Fig. 27, 58 and 59",The AZD1979 study describes an improvement in hERG selectivity and a drop in pKa with this terminal amine exchange.
+RG074-R,RG074,inferred_reverse,RGR16,property,"Fig. 27, 58 and 59",The AZD1979 study describes an improvement in hERG selectivity and a drop in pKa with this terminal amine exchange.
