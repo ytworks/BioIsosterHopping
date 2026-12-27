@@ -183,16 +183,16 @@ FG012-F,FG012,reported,FG01,literature,Table 15,The thiol analogue was more pote
 FG012-R,FG012,inferred_reverse,FG01,literature,Table 15,The thiol analogue was more potent in this series.
 FG013-F,FG013,reported,FG08,mmp,Matched pair analysis of F and Cl substituted analogues,Small aggregate differences in potency coexist with substantial individual differences.
 FG013-R,FG013,inferred_reverse,FG08,mmp,Matched pair analysis of F and Cl substituted analogues,Small aggregate differences in potency coexist with substantial individual differences.
-FG014-F,FG014,reported,FG01,literature,Discussion of muscarinic binding ratios before Fig. 16,An amino analogue had a higher binding ratio.
-FG014-R,FG014,inferred_reverse,FG01,literature,Discussion of muscarinic binding ratios before Fig. 16,An amino analogue had a higher binding ratio.
+FG014-F,FG014,reported,FG01,literature,"Table 13, 21a vs 21c",An amino analogue had a higher binding ratio.
+FG014-R,FG014,inferred_reverse,FG01,literature,"Table 13, 21a vs 21c",An amino analogue had a higher binding ratio.
 FG015-F,FG015,reported,FG01,literature,Discussion preceding Table 10,CF3 is discussed as an electronic variation of methyl.
 FG015-R,FG015,inferred_reverse,FG01,literature,Discussion preceding Table 10,CF3 is discussed as an electronic variation of methyl.
 FG016-F,FG016,reported,FG04,property,Abstract comparative series,Bosentan and vercirnon analogues were used for substituent comparisons.
 FG016-R,FG016,inferred_reverse,FG04,property,Abstract comparative series,Bosentan and vercirnon analogues were used for substituent comparisons.
 FG017-F,FG017,reported,FG04,property,Abstract comparative series,A bridged substituent was compared with tert-butyl.
 FG017-R,FG017,inferred_reverse,FG04,property,Abstract comparative series,A bridged substituent was compared with tert-butyl.
-FG018-F,FG018,reported,FG12,literature,Abstract on geminal substitution,The paper describes geminal TFCP analogues as tert-butyl surrogates.
-FG018-R,FG018,inferred_reverse,FG12,literature,Abstract on geminal substitution,The paper describes geminal TFCP analogues as tert-butyl surrogates.
+FG018-F,FG018,reported,FG13,property,"Table 1, 1 vs 9, and Table 2",Analogue 9 had greater metabolic stability than 1. The trend held for six additional in vitro comparisons.
+FG018-R,FG018,inferred_reverse,FG13,property,"Table 1, 1 vs 9, and Table 2",Analogue 9 had greater metabolic stability than 1. The trend held for six additional in vitro comparisons.
 FG019-F,FG019,reported,FG05,property,Abstract on the GSM analogue,The oxetane analogue had lower lipophilicity in the reported comparison.
 FG019-R,FG019,inferred_reverse,FG05,property,Abstract on the GSM analogue,The oxetane analogue had lower lipophilicity in the reported comparison.
 FG020-F,FG020,reported,FG07,activity,Abstract 2a vs 2c,The oxygen analogue showed lower H2 antagonist potency.
@@ -204,12 +204,20 @@ FG022-R,FG022,inferred_reverse,FG07,activity,Abstract 2a vs 2b,Cimetidine and me
 FG022-R,LK043,inferred_reverse,LKR07,literature,"Fig. 8, metiamide 25 and cimetidine 26",The review traces the change from a thiourea to a cyanoguanidine during the development of histamine H2 antagonists.
 FG023-F,FG023,reported,FG07,activity,Abstract 2d and 2e,The nitro derivative is reported as a potent antagonist.
 FG023-R,FG023,inferred_reverse,FG07,activity,Abstract 2d and 2e,The nitro derivative is reported as a potent antagonist.
-FG024-F,FG024,reported,FG09,activity,Compound 30 and discussion of 30 and 32,Cyano analogues retained modest activity.
-FG024-R,FG024,inferred_reverse,FG09,activity,Compound 30 and discussion of 30 and 32,Cyano analogues retained modest activity.
-FG025-F,FG025,reported,FG09,activity,Discussion of compounds 30 and 32,The geminal dinitrile was among analogues with modest effects.
-FG025-R,FG025,inferred_reverse,FG09,activity,Discussion of compounds 30 and 32,The geminal dinitrile was among analogues with modest effects.
-FG026-F,FG026,reported,FG09,activity,Title and discussion of aliphatic nitro replacement,CF3 was examined as an alternative to an aliphatic nitro group.
-FG026-R,FG026,inferred_reverse,FG09,activity,Title and discussion of aliphatic nitro replacement,CF3 was examined as an alternative to an aliphatic nitro group.
+FG024-F,FG024,reported,FG09,literature,"Table 1, 30, and discussion of cyano analogues",The series includes the cyanomethyl group in 30 without a directly matched nitromethyl parent.
+FG024-R,FG024,inferred_reverse,FG09,literature,"Table 1, 30, and discussion of cyano analogues",The series includes the cyanomethyl group in 30 without a directly matched nitromethyl parent.
+FG025-F,FG025,reported,FG09,activity,"Table 1, 5 vs 33",The dicyanomethyl analogue was evaluated alongside the nitro series.
+FG025-R,FG025,inferred_reverse,FG09,activity,"Table 1, 5 vs 33",The dicyanomethyl analogue was evaluated alongside the nitro series.
+FG026-F,FG026,reported,FG09,activity,"Table 1, 5 vs 41 and 6 vs 44",CF3 was examined as an alternative to an aliphatic nitro group.
+FG026-R,FG026,inferred_reverse,FG09,activity,"Table 1, 5 vs 41 and 6 vs 44",CF3 was examined as an alternative to an aliphatic nitro group.
+FG027-F,FG027,reported,FG14,property,"Fig. 6, butenafine vs 46",Analogue 46 had higher logD and lower intrinsic clearance in human liver microsomes.
+FG027-R,FG027,inferred_reverse,FG14,property,"Fig. 6, butenafine vs 46",Analogue 46 had higher logD and lower intrinsic clearance in human liver microsomes.
+FG028-F,FG028,reported,FG15,property,"Fig. 4, 38 vs 37",The first fluoromethyl group lowered logP by 1.07.
+FG028-R,FG028,inferred_reverse,FG15,property,"Fig. 4, 38 vs 37",The first fluoromethyl group lowered logP by 1.07.
+FG029-F,FG029,reported,FG15,property,"Fig. 4, 38 vs 36",The second fluorination lowered logP further than in 37.
+FG029-R,FG029,inferred_reverse,FG15,property,"Fig. 4, 38 vs 36",The second fluorination lowered logP further than in 37.
+FG030-F,FG030,reported,FG15,property,"Fig. 4, 38 vs 18",The reported logP decrease was about 1.7 units.
+FG030-R,FG030,inferred_reverse,FG15,property,"Fig. 4, 38 vs 18",The reported logP decrease was about 1.7 units.
 LK001-F,LK001,reported,LKR01,mmp,Fig. 2,Amide to ester matched pairs in the Merck collection showed lower mean chromatographic exposed polarity.
 LK001-R,LK001,inferred_reverse,LKR01,mmp,Fig. 2,Amide to ester matched pairs in the Merck collection showed lower mean chromatographic exposed polarity.
 LK002-F,LK002,reported,LKR01,mmp,Fig. 2,N-methylation lowered mean EPSA in the sampled amide pairs.
@@ -497,8 +505,8 @@ RG065-F,RG065,reported,RGR11,property,"Figs. 5 and 7, imatinib analogue 85",The 
 RG065-R,RG065,inferred_reverse,RGR11,property,"Figs. 5 and 7, imatinib analogue 85",The imatinib oxa analogue had lower lipophilicity and greater solubility than its all-carbon cage counterpart.
 RG066-F,RG066,reported,RGR11,literature,"Fig. 8b, vorinostat analogue 89",The study prepared 89 as an all-carbon reference for the saturated vorinostat analogues.
 RG066-R,RG066,inferred_reverse,RGR11,literature,"Fig. 8b, vorinostat analogue 89",The study prepared 89 as an all-carbon reference for the saturated vorinostat analogues.
-RG067-F,RG067,reported,RGR12,property,"Abstract, rupatadine analogue. Substitution pattern also shown in RGR13 Fig. 1a, A.2",Replacing the antihistamine pyridine with a 3-aza cage improved physicochemical properties in the reported example.
-RG067-R,RG067,inferred_reverse,RGR12,property,"Abstract, rupatadine analogue. Substitution pattern also shown in RGR13 Fig. 1a, A.2",Replacing the antihistamine pyridine with a 3-aza cage improved physicochemical properties in the reported example.
+RG067-F,RG067,reported,RGR12,property,"Scheme 7, rupatadine vs N-methyl derivative 52",Kinetic solubility at pH 7.4 was higher for 52 (365 vs 29 micromolar).
+RG067-R,RG067,inferred_reverse,RGR12,property,"Scheme 7, rupatadine vs N-methyl derivative 52",Kinetic solubility at pH 7.4 was higher for 52 (365 vs 29 micromolar).
 RG068-F,RG068,reported,RGR14,literature,"Fig. 1, series A",The authors identify 2-furyl as a phenyl replacement on the quinoxaline core and compare the resulting series with sulfur analogues.
 RG068-R,RG068,inferred_reverse,RGR14,literature,"Fig. 1, series A",The authors identify 2-furyl as a phenyl replacement on the quinoxaline core and compare the resulting series with sulfur analogues.
 RG069-F,RG069,reported,RGR14,literature,"Results and discussion, previous chlorophenyl lead and series A",The 4-chlorophenyl lead motivated the 2-furyl analogues. The study also varied substituents on the core.

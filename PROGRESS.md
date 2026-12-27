@@ -10,7 +10,7 @@ pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 
 The discovery snapshot covers 26 Europe PMC topics plus PubMed, Crossref and
 OpenAlex. Draft PR #2 has an offline catalog, single-site enumeration and
-a CLI. The 256-pair build passed the structural controls and 2,114 comparisons.
+a CLI. The 260-pair build passed the structural controls and 2,136 comparisons.
 Independent benchmark and distribution checks are in progress.
 
 The progress check and five unit tests passed locally with Python 3.9.6.

@@ -52,3 +52,12 @@ def test_each_literature_pair():
                 negative = parse(row["negative_smiles"])
                 assert not list(transformations(negative, pattern)), row["pair_id"]
                 template(row["right"], row["left"], aryl)
+
+
+def test_rupatadine_comparison_retains_the_published_n_methyl_group():
+    from biohop.catalog import Catalog
+
+    # Scheme 7, compound 52 in RGR12. The product contains a tertiary amine.
+    rg067 = Catalog().rules["RG067-F"]
+    expected = smiles(parse("CC12CN(C)CC(c3ccccc3)(C1)C2"))
+    assert rg067["example_output"] == expected

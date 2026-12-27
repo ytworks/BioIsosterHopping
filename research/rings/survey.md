@@ -11,7 +11,7 @@
 | `trisubstituted arene bioisosteres 1,2,3 1,2,4 1,3,5` | [Ren らの要旨](https://pubmed.ncbi.nlm.nih.gov/42806469/)と [JACS 補足図 S1](https://liuxy.chem.sustech.edu.cn/wp-content/uploads/2024/12/ja4c10968_si_001.pdf#page=8) から、位置番号が対応する 1,2,4 型と 1,2,3 型を採用した。 |
 | `phenyl 2-pyridyl 3-pyridyl 4-pyridyl thienyl`、`benzene pyridazine pyrimidin-5-yl` | [RXFP3/4 論文](https://doi.org/10.1021/acs.jmedchem.1c01081) の化合物 9d、9q–u と [INCB3284 論文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4018154/) 表1で位置異性体を区別した。[ChemBang](https://doi.org/10.1002/minf.70036) と重なるピラジンは原著の比較に統合した。 |
 | `Lowering Lipophilicity by Adding Carbon azaspiro`、`Put a ring on it azetidine piperidine` | [AzaSpiroHeptanes](https://pmc.ncbi.nlm.nih.gov/articles/PMC6693472/) 図5・8で末端と中央のアミンを区別し、[小員環の総説](https://doi.org/10.1039/d0md00370k) 図27・28から環縮小例を追った。 |
-| `3-azabicyclo[3.1.1]heptane rupatidine` | [架橋複素環の論文](https://doi.org/10.1038/s44160-026-00990-0) 図1a と文献18から [3-アザ体の原著](https://doi.org/10.1002/anie.202304246) の要旨に遡った。 |
+| `3-azabicyclo[3.1.1]heptane rupatidine` | [架橋複素環の論文](https://doi.org/10.1038/s44160-026-00990-0) 図1a と文献18から [3-アザ体の原著](https://doi.org/10.1002/anie.202304246) の Scheme 7 に遡った。化合物 52 の N-メチル基を含めた。第三級アミンに付く Donor は NH の実在を示さない。 |
 
 [Diepers と Walker の総説](https://www.beilstein-journals.org/bjoc/articles/20/78) の図18・19から
 [メタ置換の検討](https://doi.org/10.1038/s41557-023-01222-0)と

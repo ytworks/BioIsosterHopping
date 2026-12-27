@@ -35,6 +35,9 @@ FG09,The Trifluoromethyl Group as a Bioisosteric Replacement of the Aliphatic Ni
 FG10,Cereda et al. Amidine basic centers (1990),10.1021/jm00170a010,https://pubmed.ncbi.nlm.nih.gov/2374141/,Citation only
 FG11,Meanwell. Synopsis of some recent tactical application of bioisosteres in drug design (2011),10.1021/jm1013693,https://pubmed.ncbi.nlm.nih.gov/21413808/,Citation only
 FG12,Cyr et al. Trifluoromethyl-cyclopropanes (2019),10.1021/acs.orglett.9b00557,https://pubmed.ncbi.nlm.nih.gov/30883143/,Independent encoding and summary from the abstract
+FG13,Barnes-Seeman et al. Metabolically Stable tert-Butyl Replacement (2013),10.1021/ml400045j,https://pmc.ncbi.nlm.nih.gov/articles/PMC4027455/,Independent encoding and summary
+FG14,Ahunovych et al. CF3-cyclobutane analogues (2024),10.1021/jacsau.4c00864,https://pmc.ncbi.nlm.nih.gov/articles/PMC11600199/,Independent encoding and summary
+FG15,Dobson et al. Fluorinated aryl tert-butyl groups (2023),10.1021/acs.orglett.3c02236,https://pmc.ncbi.nlm.nih.gov/articles/PMC10521027/,Independent encodings and summaries
 LKR01,Bioisostere Effects on the EPSA of Common Permeability-Limiting Groups. ACS Med Chem Lett (2022).,10.1021/acsmedchemlett.2c00114,https://pmc.ncbi.nlm.nih.gov/articles/PMC9190035/,Independent structural encodings and summaries. Cite the paper. No original tables or figures included.
 LKR02,Kumari et al. Amide Bond Bioisosteres. J Med Chem (2020).,10.1021/acs.jmedchem.0c00530,https://pmc.ncbi.nlm.nih.gov/articles/PMC7666045/,Independent structural encodings and summaries. Cite the paper. No original tables or figures included.
 LKR03,An Evaluation of Peptide-Bond Isosteres. ChemBioChem (2011).,10.1002/cbic.201100272,https://pmc.ncbi.nlm.nih.gov/articles/PMC3253576/,Independent structural encodings and summaries. Cite the paper. No original tables or figures included.

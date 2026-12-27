@@ -95,7 +95,7 @@ FG014,FG01,aryl methyl to amino,accepted
 FG015,FG01,aryl methyl to trifluoromethyl,accepted
 FG016,FG04,aryl tert-butyl to trifluoromethyl,accepted
 FG017,FG04,aryl tert-butyl to bicyclo[1.1.1]pentyl,accepted
-FG018,FG12,aryl tert-butyl to 1-trifluoromethylcyclopropyl,accepted
+FG018,FG13,aryl tert-butyl to 1-trifluoromethylcyclopropyl,accepted
 FG019,FG05,aryl tert-butyl to 3-trifluoromethyloxetan-3-yl,accepted
 FG020,FG07,thiourea to urea,accepted
 FG021,FG07,thiourea to guanidine,accepted
@@ -104,6 +104,10 @@ FG023,FG07,guanidine to nitroguanidine,accepted
 FG024,FG09,nitromethyl to cyanomethyl,accepted
 FG025,FG09,nitromethyl to dicyanomethyl,accepted
 FG026,FG09,nitromethyl to trifluoroethyl,accepted
+FG027,FG14,aryl tert-butyl to 1-trifluoromethylcyclobutyl,accepted
+FG028,FG15,aryl tert-butyl to 1-fluoro-2-methylpropan-2-yl,accepted
+FG029,FG15,"aryl tert-butyl to 1,3-difluoro-2-methylpropan-2-yl",accepted
+FG030,FG15,aryl tert-butyl to tris(fluoromethyl)methyl,accepted
 LK001,LKR01,secondary amide to ester,accepted
 LK002,LKR01,secondary amide to N-methyl amide,accepted
 LK003,LKR01,secondary amide to sulfonamide,accepted
@@ -249,7 +253,7 @@ RG063,RGR10,piperidin-1-yl to morpholin-4-yl,accepted
 RG064,RGR10,morpholin-4-yl to pyrrolidin-1-yl,accepted
 RG065,RGR11,"1,4-phenylene to 2-oxabicyclo[2.2.2]octane-1,4-diyl",accepted
 RG066,RGR11,N-phenylcarboxamide to N-(bicyclo[2.2.2]octan-1-yl)carboxamide,accepted
-RG067,RGR12,"pyridine-3,5-diyl to 3-azabicyclo[3.1.1]heptane-1,5-diyl",accepted
+RG067,RGR12,"pyridine-3,5-diyl to 3-methyl-3-azabicyclo[3.1.1]heptane-1,5-diyl",accepted
 RG068,RGR14,phenyl to furan-2-yl,accepted
 RG069,RGR14,4-chlorophenyl to furan-2-yl,accepted
 RG070,RGR14,4-chlorophenyl to thiophen-2-yl,accepted
