@@ -9,7 +9,7 @@ from pathlib import Path
 
 from rdkit import Chem, rdBase
 
-from biohop.catalog import EVIDENCE_PRIORITY
+from biohop.catalog import CAP_TIE_TOLERANCE_A, EVIDENCE_PRIORITY
 from biohop.chemistry import parse, smiles, transformations
 from biohop.fragments import direction_key, fragment
 from research.pharmacophores import DEFINITION, MAX_CONFS, SEED, compare, describe, packed
@@ -194,7 +194,8 @@ def build(directory):
                 "features_sha256": hashlib.sha256(DEFINITION.read_bytes()).hexdigest(),
                 "seed": SEED,
                 "max_conformers": MAX_CONFS,
-                "fit": "proper rotations, both phenyl mappings for one cap, best cap fit otherwise",
+                "fit": "proper rotations, both phenyl mappings for one cap or ties, best fit otherwise",
+                "cap_tie_tolerance_A": CAP_TIE_TOLERANCE_A,
                 "distance_summary": "minimum,median",
             }
         ],

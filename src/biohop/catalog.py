@@ -17,6 +17,7 @@ from .fragments import direction_key
 DATA = files("biohop").joinpath("data")
 LEGACY_IDS = {"LK009-R": "LK009-F", "LK075-R": "LK075-F"}
 EVIDENCE_PRIORITY = ("activity", "property", "literature", "mmp")
+CAP_TIE_TOLERANCE_A = 0.0001
 
 
 def records(name, directory=DATA):
@@ -112,6 +113,8 @@ class Catalog:
 
     def validate(self):
         (method,) = records("method", self.directory)
+        if float(method["cap_tie_tolerance_A"]) != CAP_TIE_TOLERANCE_A:
+            raise ValueError("incorrect cap alignment tolerance")
         data = (Path(RDConfig.RDDataDir) / "BaseFeatures.fdef").read_bytes()
         if (
             method["rdkit"] != rdBase.rdkitVersion
@@ -197,11 +200,15 @@ def validate_comparison(diff, before, after, n, label):
         or diff["aromatic_atom_change"] != after["aromatic_atoms"] - before["aromatic_atoms"]
     ):
         raise ValueError(f"{label}: inconsistent feature comparison")
+    pairs = diff["conformer_pairs"]
+    ties = diff["tie_count"]
     if (
         diff["geometry"] != "aligned"
-        or diff["conformer_pairs"] <= 0
-        or diff["conformer_pairs"] != before["conformers"] * after["conformers"]
-        or diff["alignment_count"] != diff["conformer_pairs"] * (2 if n == 1 else 1)
+        or pairs <= 0
+        or pairs != before["conformers"] * after["conformers"]
+        or type(ties) is not int
+        or not 0 <= ties <= (0 if n == 1 else pairs)
+        or diff["alignment_count"] != (2 * pairs if n == 1 else pairs + ties)
         or len(diff["exit_angles_deg"]) != n
         or diff["feature_rmsd_A"].keys() != diff["shared"].keys()
     ):

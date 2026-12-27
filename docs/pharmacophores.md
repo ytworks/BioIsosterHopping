@@ -38,8 +38,9 @@ uv run --locked biohop rules show AC015-F > acid.json
    スレッド数は 1、類似配座の除去閾値は 0.35 Å。水素を外して特徴の座標を取得する。
    配座はエネルギーや結合確率で重み付けしない。
 4. 全配座対について共通キャップの重原子を最小二乗で重ねる。平行移動と回転だけを許す。
-   フェニルの等価な二つの原子対応を試し、接続が 1 点なら両方、複数ならキャップの RMSD が
-   小さい方を集計する。`conformer_pairs` は配座対数、`alignment_count` は集計に使った配置数。
+   フェニルの等価な二つの原子対応を試す。接続が 1 点なら常に両方を集計する。
+   複数点では丸め前のキャップ RMSD 差が **0.0001 Å 以下**のとき両方を集計し、
+   それを超えるときは RMSD の小さい方を採用する。
    各接続先の炭素から置換部分に向けた単位ベクトルの角度差を測る。
 5. 重ねた後に同じ種類の特徴点を一対一に割り当てる。二乗距離の和を最小化し、
    少ない側の点数を分母に RMSD を求める。余りは `lost` と `gained` に含める。
@@ -49,6 +50,17 @@ uv run --locked biohop rules show AC015-F > acid.json
    と同じ置換元・接続点を持つ全[候補間比較](../src/biohop/data/comparisons.csv)を保存する。
 
 ## 検査の範囲
+
+`conformer_pairs` は配座対数、`tie_count` は複数点で両方の向きを採用した配座対数。
+`alignment_count` は実際の集計数で、1 点では配座対数の 2 倍（同点数は 0）、
+複数点では配座対数と同点数の和になる。両配置を採用した配座対は分布に 2 回寄与する。
+閾値は保存する距離の最小単位に合わせた。キャップがほぼ同一平面にある場合、
+閾値を超える僅差でも反転によって面外の特徴が大きく移動することがある。
+
+配布データの再計算で同点があったのは候補間比較 2,232 件中 11 件。
+例えば LK005-F と LK007-F では配置が 4 から 5 に増え、Donor RMSD の中央値は
+1.4233 Å から 1.3441 Å に、2 番目の接続角度差の中央値は 36.1032° から
+23.7109° に変わった。変換前後 528 件の集計値は変わらなかった。
 
 `verified` は構造検査が通り、特徴の種類と個数、形式電荷、芳香族原子数に変化がないことを示す。
 いずれかが変われば `verified_with_changes` とする。どちらも 3D 配置の一致や活性維持を保証しない。
@@ -71,7 +83,11 @@ The attachment labels select phenyl, methyl and ethyl caps, in that order.
 Cap-only features are excluded. Shortest bond counts connect features to anchors
 and other features. For each pair of ETKDGv3 conformers, a rigid fit uses only
 cap heavy atoms. Both symmetry-equivalent phenyl mappings contribute for a single
-cap. For multiple caps the better cap fit determines the mapping. Same-family
+cap. For multiple caps, retain both orientations when their unrounded cap
+RMSDs differ by at most 0.0001 Å. Otherwise use the better fit. Each tied pair
+contributes two observations. The cap fit can remain sensitive near the cutoff
+when the anchors are nearly coplanar. In this release 11 of 2,232 alternative
+comparisons changed, while all 528 before/after statistics stayed the same. Same-family
 points are assigned one-to-one by minimum total squared distance. Extra points
 are reported separately. Distances in Å and angles in degrees are summarized by
 `[minimum, median]`. Different minima can occur in different poses. The values

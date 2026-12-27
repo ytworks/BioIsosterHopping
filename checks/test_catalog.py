@@ -45,3 +45,16 @@ def test_changed_alternatives_must_reconcile_with_their_feature_profiles(tmp_pat
         writer.writerows(rows)
     with pytest.raises(ValueError, match="feature"):
         Catalog(tmp_path).validate()
+
+
+@pytest.mark.parametrize("rule_id", ["AC015-F", "LK075-F"])
+def test_tie_count_must_agree_with_number_of_alignments(rule_id):
+    import json
+
+    db = Catalog()
+    profile = db.profiles[rule_id]
+    diff = json.loads(profile["comparison"])
+    diff["tie_count"] = 1
+    profile["comparison"] = json.dumps(diff)
+    with pytest.raises(ValueError, match="3D"):
+        db.check_rule(rule_id, db.rules[rule_id])

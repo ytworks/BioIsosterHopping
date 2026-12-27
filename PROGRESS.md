@@ -11,7 +11,8 @@ pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 The [review fixes](docs/plans/2026-12-27-review.md) are in progress. Two self-inverse
 templates now each have one ID for enumeration. Edits that make substituents
 equivalent can remove redundant tetrahedral and E/Z labels. Searches now
-match each source's own category and evidence type.
+match each source's own category and evidence type. Counting both cap fits
+within 0.0001 Å changed 11 alternative comparisons and no rule profiles' statistics.
 
 The first release is implemented in [draft PR #2](https://github.com/ytworks/BioIsosterHopping/pull/2).
 The [survey](research/README.md) covers 26 Europe PMC topics plus PubMed,

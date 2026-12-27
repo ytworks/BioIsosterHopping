@@ -12,6 +12,7 @@ from rdkit import Chem, RDConfig
 from rdkit.Chem import ChemicalFeatures, rdDistGeom
 from scipy.optimize import linear_sum_assignment
 
+from biohop.catalog import CAP_TIE_TOLERANCE_A
 from research.templates import example
 
 DEFINITION = Path(RDConfig.RDDataDir) / "BaseFeatures.fdef"
@@ -126,38 +127,37 @@ def compare(a, b):
     # A lone cap cannot distinguish them. Additional anchors constrain orientation.
     rot, rmsd = fit(x, y)
     flipped, other = fit(x, y[:, [0, 5, 4, 3, 2, 1, *range(6, y.shape[1])]])
-    exits, targets = b.exits, b.points - cb
-    if y.shape[1] == 6:
-        rot = np.concatenate((rot, flipped), axis=1)
-        rmsd = np.concatenate((rmsd, other), axis=1)
-        exits = np.tile(exits, (2, 1, 1))
-        targets = np.tile(targets, (2, 1, 1))
-    else:
-        rot = np.where((other < rmsd)[..., None, None], flipped, rot)
-        rmsd = np.minimum(rmsd, other)
-    angles = np.sum((a.exits[:, None] @ rot) * exits[None, :], axis=-1)
+    # Each conformer pair contributes one or two alignments. Select by the
+    # unrounded cap error alone, retaining ties within one reporting unit.
+    errors = np.stack((rmsd, other), axis=-1)
+    if not np.isfinite(errors).all():
+        raise ValueError("non-finite geometry")
+    keep = np.ones_like(errors, dtype=bool)
+    if y.shape[1] > 6:
+        keep = errors - errors.min(axis=-1, keepdims=True) <= CAP_TIE_TOLERANCE_A
+    i, j, orientation = np.nonzero(keep)
+    rotations = np.stack((rot, flipped), axis=2)[i, j, orientation]
+    angles = np.sum((a.exits[i] @ rotations) * b.exits[j], axis=-1)
     result.update(
         geometry="aligned",
         conformer_pairs=len(x) * len(y),
-        alignment_count=rmsd.size,
-        cap_rmsd_A=statistics(rmsd),
-        exit_angles_deg=[
-            statistics(np.degrees(np.arccos(np.clip(v, -1, 1)))) for v in np.moveaxis(angles, 2, 0)
-        ],
+        alignment_count=len(i),
+        tie_count=len(i) - rmsd.size if y.shape[1] > 6 else 0,
+        cap_rmsd_A=statistics(errors[keep]),
+        exit_angles_deg=[statistics(np.degrees(np.arccos(np.clip(v, -1, 1)))) for v in angles.T],
     )
-    points = (a.points - ca)[:, None] @ rot
+    points = (a.points - ca)[i] @ rotations
+    targets = (b.points - cb)[j]
     by_family = {}
     for family in result["shared"]:
-        left = points[:, :, np.array(a.families) == family]
-        right = targets[None, :, np.array(b.families) == family]
+        left = points[:, np.array(a.families) == family]
+        right = targets[:, np.array(b.families) == family]
         costs = np.sum((left[..., None, :] - right[..., None, :, :]) ** 2, axis=-1)
         # Match the smaller set once. Missing or excess points remain in lost/gained.
         if min(costs.shape[-2:]) == 1:
             error = costs.min(axis=(-2, -1))
         else:
-            error = np.array(
-                [c[linear_sum_assignment(c)].mean() for c in costs.reshape(-1, *costs.shape[-2:])]
-            )
+            error = np.array([c[linear_sum_assignment(c)].mean() for c in costs])
         by_family[family] = statistics(np.sqrt(error))
     result["feature_rmsd_A"] = by_family
     return result
