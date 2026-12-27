@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "biohop"
+version = "0.1.0"
+description = "Literature-linked, single-site bioisosteric replacements for SMILES"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+dependencies = ["rdkit==2026.9.3", "numpy==2.5.5", "scipy==1.18.1"]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff>=0.15,<1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests", "checks"]
+
+[tool.ruff]
+line-length = 100
