@@ -36,6 +36,8 @@ jobs:
       - run: uv sync --locked
       - run: .venv/bin/ruff check src research benchmarks checks
       - run: .venv/bin/python -m pytest -q
+      - name: Rebuild the catalog and check portable data
+        run: .venv/bin/python -m research.check_release
       - name: Test installed CLI outside the checkout
         run: |
           uv build --wheel

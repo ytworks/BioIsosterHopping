@@ -61,10 +61,10 @@ class Catalog:
 
     def check_rule(self, rid, r):
         profile = self.profiles[rid]
-        if not profile["interpretation"].strip() or r["validation_status"] not in (
-            "verified",
-            "verified_with_changes",
-        ):
+        diff = json.loads(profile["comparison"])
+        changed = any(diff[k] for k in ("lost", "gained", "charge_change", "aromatic_atom_change"))
+        status = "verified_with_changes" if changed else "verified"
+        if not profile["interpretation"].strip() or r["validation_status"] != status:
             raise ValueError(f"{rid}: unreviewed profile")
         for e in self.evidence[rid]:
             ref = self.refs.get(e["reference_id"])
@@ -82,14 +82,19 @@ class Catalog:
             transformations(parse(r["negative_smiles"]), pattern)
         ):
             raise ValueError(f"{rid}: failed structural control")
-        diff = json.loads(profile["comparison"])
-        validate_geometry(diff, int(r["attachment_count"]))
         before, after = (json.loads(profile[k]) for k in ("before", "after"))
-        if diff["conformer_pairs"] != before["conformers"] * after["conformers"]:
-            raise ValueError(f"{rid}: missing conformer pairs")
-        for side, change in [(before, "lost"), (after, "gained")]:
-            if Counter(side["counts"]) != Counter(diff["shared"]) + Counter(diff[change]):
-                raise ValueError(f"{rid}: inconsistent feature counts")
+        n = int(r["attachment_count"])
+        for side in (before, after):
+            features = side["features"]
+            if (
+                Counter(f["family"] for f in features) != side["counts"]
+                or any(len(f["bonds_to_anchors"]) != n for f in features)
+                or [p[:2] for p in side["feature_pairs"]]
+                != [list(p) for p in combinations(range(len(features)), 2)]
+            ):
+                raise ValueError(f"{rid}: inconsistent 2D features")
+        validate_comparison(diff, before, after, n, rid)
+        return after
 
     def validate(self):
         (method,) = records("method", self.directory)
@@ -107,10 +112,11 @@ class Catalog:
             raise ValueError("missing or orphaned profile or evidence")
         groups = defaultdict(list)
         pairs = defaultdict(list)
+        targets = {}
         for rid, r in self.rules.items():
             pairs[r["pair_id"]].append(r)
             groups[r["example_input"], r["attachment_count"]].append(rid)
-            self.check_rule(rid, r)
+            targets[rid] = self.check_rule(rid, r)
         for key, block in pairs.items():
             if (
                 len(block) != 2
@@ -128,8 +134,12 @@ class Catalog:
                 or self.rules[b]["example_input"] != entry["example_input"]
             ):
                 raise ValueError(f"invalid comparison {pair}")
-            validate_geometry(
-                json.loads(entry["comparison"]), int(self.rules[a]["attachment_count"])
+            validate_comparison(
+                json.loads(entry["comparison"]),
+                targets[a],
+                targets[b],
+                int(self.rules[a]["attachment_count"]),
+                pair,
             )
             seen.add(pair)
         expected = {c for group in groups.values() for c in combinations(sorted(group), 2)}
@@ -143,19 +153,29 @@ class Catalog:
         }
 
 
-def validate_geometry(diff, n):
+def validate_comparison(diff, before, after, n, label):
+    left, right = Counter(before["counts"]), Counter(after["counts"])
+    if (
+        diff["shared"] != left & right
+        or diff["lost"] != left - right
+        or diff["gained"] != right - left
+        or diff["charge_change"] != after["charge"] - before["charge"]
+        or diff["aromatic_atom_change"] != after["aromatic_atoms"] - before["aromatic_atoms"]
+    ):
+        raise ValueError(f"{label}: inconsistent feature comparison")
     if (
         diff["geometry"] != "aligned"
         or diff["conformer_pairs"] <= 0
+        or diff["conformer_pairs"] != before["conformers"] * after["conformers"]
         or diff["alignment_count"] != diff["conformer_pairs"] * (2 if n == 1 else 1)
         or len(diff["exit_angles_deg"]) != n
         or diff["feature_rmsd_A"].keys() != diff["shared"].keys()
     ):
-        raise ValueError("missing 3D comparison")
+        raise ValueError(f"{label}: missing 3D comparison")
     for low, median in [
         diff["cap_rmsd_A"],
         *diff["exit_angles_deg"],
         *diff["feature_rmsd_A"].values(),
     ]:
         if not (0 <= low <= median and math.isfinite(median)):
-            raise ValueError("invalid 3D statistics")
+            raise ValueError(f"{label}: invalid 3D statistics")

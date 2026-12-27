@@ -25,3 +25,23 @@ def test_invalid_evidence_and_missing_profiles_fail_closed():
     db.evidence["AC001-F"][0]["reference_id"] = "missing"
     with pytest.raises(ValueError, match="citation"):
         db.validate()
+
+
+def test_changed_alternatives_must_reconcile_with_their_feature_profiles(tmp_path):
+    import csv
+    import json
+    from shutil import copytree
+
+    from biohop.catalog import DATA
+
+    copytree(DATA, tmp_path, dirs_exist_ok=True)
+    rows = list(records("comparisons", tmp_path))
+    diff = json.loads(rows[0]["comparison"])
+    diff["lost"]["Donor"] = 999
+    rows[0]["comparison"] = json.dumps(diff)
+    with (tmp_path / "comparisons.csv").open("w", newline="") as out:
+        writer = csv.DictWriter(out, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    with pytest.raises(ValueError, match="feature"):
+        Catalog(tmp_path).validate()
