@@ -41,3 +41,27 @@ def test_multiple_routes_and_preserved_remote_chirality(db):
     assert rows == generate(db, rules[::-1], "chiral", text)[0]
     assert len({r[2] for r in rows}) == len(rows)
     assert all(r[2] != smiles(parse(text)) for r in rows)
+
+
+def test_keep_neighbors_of_alkene_and_continue_other_sites(db):
+    for text in ["O/C=C/CCO", "OCC/C=C/O"]:
+        rows, errors = generate(db, [db.rules["FG001-F"]], "two", text)
+        assert not errors
+        assert {r[2] for r in rows} == {smiles(parse("N/C=C/CCO")), smiles(parse("O/C=C/CCN"))}
+    rows, errors = generate(db, [db.rules["AC001-F"]], "acid", "C/C=C/C(=O)O")
+    assert not errors
+    assert rows[0][2] == smiles(parse("C/C=C/C(=O)NO"))
+
+
+def test_one_rejected_site_does_not_discard_another(db):
+    rows, errors = generate(db, [db.rules["FG003-F"]], "loss", "O[C@H](F)CCO")
+    assert errors
+    assert [r[2] for r in rows] == [smiles(parse("O[C@H](F)CCF"))]
+
+
+def test_no_silent_loss_of_isotope(db):
+    rule = [db.rules["AC001-F"]]
+    rows, errors = generate(db, rule, "lost", "C[13C](=O)O")
+    assert errors and not rows
+    rows, errors = generate(db, rule, "kept", "[13CH3]C(=O)O")
+    assert not errors and rows[0][2] == smiles(parse("[13CH3]C(=O)NO"))

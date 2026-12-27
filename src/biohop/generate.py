@@ -42,11 +42,13 @@ def enumerate_products(mol, rules):
     errors = []
     for rule in rules:
         rid = rule["rule_id"]
+        failures = []
         try:
-            for result, site in transformations(mol, rule["reaction_smarts"]):
+            for result, site in transformations(mol, rule["reaction_smarts"], failures=failures):
                 routes[result].add((rid, site))
         except (ValueError, RuntimeError) as exc:
-            errors.append((rid, str(exc)))
+            failures.append(str(exc))
+        errors.extend((rid, msg) for msg in sorted(set(failures)))
     return routes, errors
 
 

@@ -40,54 +40,98 @@ def compile_reaction(pattern):
     return rxn
 
 
-def transformations(mol, pattern) -> Iterator[tuple[str, tuple[int, ...]]]:
+def restore_alkenes(mol, product, retained):
+    """Map stereo references through a replaced single-bond substituent."""
+    for bond in mol.GetBonds():
+        refs = bond.GetStereoAtoms()
+        ends = (bond.GetBeginAtomIdx(), bond.GetEndAtomIdx())
+        if len(refs) != 2 or not all(i in retained for i in ends):
+            continue
+        a, b = map(retained.get, ends)
+        other = product.GetBondBetweenAtoms(a, b)
+        if not other or other.GetBondType() != Chem.BondType.DOUBLE:
+            raise ValueError("changed stereogenic bond")
+        neighbors = []
+        for end, sub in zip((a, b), refs, strict=True):
+            if sub in retained:
+                neighbors.append(retained[sub])
+            else:
+                new = [
+                    n.GetIdx()
+                    for n in product.GetAtomWithIdx(end).GetNeighbors()
+                    if n.GetIdx() not in retained.values()
+                ]
+                if len(new) != 1:
+                    raise ValueError("ambiguous alkene substituent")
+                neighbors.extend(new)
+        if other.GetBeginAtomIdx() != a:
+            neighbors.reverse()
+        other.SetStereoAtoms(*neighbors)
+        other.SetStereo(bond.GetStereo())
+    Chem.SetDoubleBondNeighborDirections(product)
+
+
+def checked_product(mol, product, query, mapped):
+    retained = {}
+    anchors = {}
+    for atom in product.GetAtoms():
+        if atom.HasProp("react_atom_idx"):
+            idx = atom.GetIntProp("react_atom_idx")
+            retained[idx] = atom.GetIdx()
+            if atom.HasProp("old_mapno"):
+                anchors[atom.GetIntProp("old_mapno")] = idx
+        atom.SetAtomMapNum(0)
+    site = tuple(i for i in range(mol.GetNumAtoms()) if i not in retained)
+    if len(site) != query.GetNumAtoms() - len(mapped) or anchors.keys() != mapped.keys():
+        raise ValueError("unintended loss of atoms or attachment points")
+    # A linker inside a ring can match the atom pattern but is not a detachable branch.
+    if any(
+        b.IsInRing()
+        for i in site
+        for b in mol.GetAtomWithIdx(i).GetBonds()
+        if b.GetOtherAtomIdx(i) in retained
+    ):
+        return None
+    if any(mol.GetAtomWithIdx(i).GetIsotope() for i in site):
+        raise ValueError("isotope-labelled replacement site")
+    Chem.SanitizeMol(product)
+    restore_alkenes(mol, product, retained)
+    Chem.AssignStereochemistry(product, cleanIt=True, force=True)
+    if len(Chem.GetMolFrags(product)) != 1:
+        raise ValueError("disconnected product")
+    for i, j in retained.items():
+        a, b = mol.GetAtomWithIdx(i), product.GetAtomWithIdx(j)
+        if (a.GetAtomicNum(), a.GetFormalCharge(), a.GetIsotope()) != (
+            b.GetAtomicNum(),
+            b.GetFormalCharge(),
+            b.GetIsotope(),
+        ):
+            raise ValueError("changed retained atom")
+        if a.GetChiralTag() and not b.GetChiralTag():
+            raise ValueError("lost stereochemistry at a retained atom")
+    for bond in mol.GetBonds():
+        i, j = bond.GetBeginAtomIdx(), bond.GetEndAtomIdx()
+        if i in retained and j in retained:
+            other = product.GetBondBetweenAtoms(retained[i], retained[j])
+            if not other or bond.GetBondType() != other.GetBondType():
+                raise ValueError("changed bond outside replacement")
+            if bond.GetStereo() and not other.GetStereo():
+                raise ValueError("lost double bond stereochemistry")
+    return smiles(product), site
+
+
+def transformations(mol, pattern, *, failures=None) -> Iterator[tuple[str, tuple[int, ...]]]:
     """Yield one connected product and the original zero-based replacement site."""
     rxn = compile_reaction(pattern)
     query = rxn.GetReactantTemplate(0)
     mapped = {a.GetAtomMapNum(): a.GetIdx() for a in query.GetAtoms() if a.GetAtomMapNum()}
     for (product,) in rxn.RunReactants((mol,), maxProducts=0):
-        retained = {}
-        anchors = {}
-        for atom in product.GetAtoms():
-            if atom.HasProp("react_atom_idx"):
-                idx = atom.GetIntProp("react_atom_idx")
-                retained[idx] = atom.GetIdx()
-                if atom.HasProp("old_mapno"):
-                    anchors[atom.GetIntProp("old_mapno")] = idx
-            atom.SetAtomMapNum(0)
-        site = tuple(i for i in range(mol.GetNumAtoms()) if i not in retained)
-        if len(site) != query.GetNumAtoms() - len(mapped) or anchors.keys() != mapped.keys():
-            raise ValueError("unintended loss of atoms or attachment points")
-        # A linker inside a ring can match the atom pattern but is not a detachable branch.
-        if any(
-            b.IsInRing()
-            for i in site
-            for b in mol.GetAtomWithIdx(i).GetBonds()
-            if b.GetOtherAtomIdx(i) in retained
-        ):
+        try:
+            result = checked_product(mol, product, query, mapped)
+        except (ValueError, RuntimeError) as exc:
+            if failures is None:
+                raise
+            failures.append(str(exc))
             continue
-        Chem.SanitizeMol(product)
-        Chem.AssignStereochemistry(product, cleanIt=True, force=True)
-        if len(Chem.GetMolFrags(product)) != 1:
-            raise ValueError("disconnected product")
-        for i, j in retained.items():
-            a, b = mol.GetAtomWithIdx(i), product.GetAtomWithIdx(j)
-            if (a.GetAtomicNum(), a.GetFormalCharge(), a.GetIsotope()) != (
-                b.GetAtomicNum(),
-                b.GetFormalCharge(),
-                b.GetIsotope(),
-            ):
-                raise ValueError("changed retained atom")
-            if a.GetChiralTag() and not b.GetChiralTag():
-                raise ValueError("lost stereochemistry at a retained atom")
-        for bond in mol.GetBonds():
-            i, j = bond.GetBeginAtomIdx(), bond.GetEndAtomIdx()
-            if i in retained and j in retained:
-                other = product.GetBondBetweenAtoms(retained[i], retained[j])
-                if not other or bond.GetBondType() != other.GetBondType():
-                    raise ValueError("changed bond outside replacement")
-                if bond.GetStereo() and not other.GetStereo():
-                    raise ValueError("lost double bond stereochemistry")
-        result = smiles(product)
-        if result != smiles(mol):
-            yield result, site
+        if result and result[0] != smiles(mol):
+            yield result
