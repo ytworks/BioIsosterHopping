@@ -2,12 +2,14 @@
 
 ## Product
 
-Product requirements and the application stack are still open.
+BioIsosterHopping enumerates single-site replacements from SMILES with RDKit.
+Its primary dataset links directed rules to evidence and to 2D and 3D
+pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 
 ## Current Status
 
-The [development harness](docs/plans/2026-12-27-development-harness.md) is in place.
-Application development has yet to begin.
+The literature survey and rule database are the first milestones. Application
+development follows database validation.
 
 The progress check and five unit tests passed locally with Python 3.9.6.
 The SessionStart command was tested in a shell outside Claude Code.
@@ -15,6 +17,11 @@ The SessionStart command was tested in a shell outside Claude Code.
 and pushes to main.
 
 ## Change Log
+
+### 2026-12-27 — Start the literature and database work
+
+Record evidence and pharmacophore differences before building the offline CLI.
+See `docs/plans/2026-12-27-biohop.md`.
 
 ### 2026-12-27 — Check the progress log at session start and in CI
 
