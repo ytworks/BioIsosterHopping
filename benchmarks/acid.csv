@@ -1,0 +1,7 @@
+case_id,doi,locator,parent,expected,rule_id,notes
+C001,10.1021/acs.jmedchem.5b01963,"Table 1 and Scheme 1, 1 to 2",O=C(O)CCc1ccccc1,O=C(NO)CCc1ccccc1,AC001-F,N-Hydroxy-3-phenylpropanamide.
+C002,10.1021/acs.jmedchem.5b01963,"Table 1 and Scheme 1, 1 to 3",O=C(O)CCc1ccccc1,CC(=O)N(O)CCc1ccccc1,AC002-F,N-Hydroxy-N-phenethylacetamide attaches through nitrogen.
+C003,10.1021/acs.jmedchem.5b01963,"Table 1 and Scheme 1, 1 to 4",O=C(O)CCc1ccccc1,CONC(=O)CCc1ccccc1,AC003-F,N-Methoxy-3-phenylpropanamide.
+C004,10.1021/acs.jmedchem.5b01963,"Table 1 and Scheme 1, 1 to 5",O=C(O)CCc1ccccc1,CC(=O)NOCCc1ccccc1,AC004-F,The phenethyl chain attaches through oxygen.
+C005,10.1021/acs.jmedchem.5b01963,"Table 1 and experimental section, 1 to 15",O=C(O)CCc1ccccc1,CC(=O)NC(=O)NCc1ccccc1,AC014-F,N-(Benzylcarbamoyl)acetamide contains a benzyl group.
+C006,10.1021/acs.jmedchem.5b01963,"Table 1 and experimental section, 1 to 16",O=C(O)CCc1ccccc1,c1ccccc1CCc2nnn[nH]2,AC015-F,5-Phenethyl-1H-tetrazole.

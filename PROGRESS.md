@@ -11,7 +11,8 @@ pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 The discovery snapshot covers 26 Europe PMC topics plus PubMed, Crossref and
 OpenAlex. Draft PR #2 has an offline catalog, single-site enumeration and
 a CLI. The 264-pair build passed the structural controls and 2,232 comparisons.
-Independent benchmark and distribution checks are in progress.
+External examples matched in 8/12 cases by default and 10/12 with optional
+observations. Distribution checks are in progress.
 
 The progress check and five unit tests passed locally with Python 3.9.6.
 The SessionStart command was tested in a shell outside Claude Code.
@@ -19,6 +20,12 @@ The SessionStart command was tested in a shell outside Claude Code.
 and pushes to main.
 
 ## Change Log
+
+### 2026-12-27 — Record and reproduce literature examples
+
+All six known controls matched. In the extended evaluation, the imine anchor
+and 2H tautomer stayed unmatched. Two examples informed the E/Z fix.
+See `benchmarks/README.md` and `benchmarks/results.csv`.
 
 ### 2026-12-27 — Follow up on primary comparisons
 
