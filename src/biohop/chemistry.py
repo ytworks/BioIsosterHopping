@@ -45,7 +45,6 @@ def transformations(mol, pattern) -> Iterator[tuple[str, tuple[int, ...]]]:
     rxn = compile_reaction(pattern)
     query = rxn.GetReactantTemplate(0)
     mapped = {a.GetAtomMapNum(): a.GetIdx() for a in query.GetAtoms() if a.GetAtomMapNum()}
-    parent = smiles(mol)
     for (product,) in rxn.RunReactants((mol,), maxProducts=0):
         retained = {}
         anchors = {}
@@ -90,5 +89,5 @@ def transformations(mol, pattern) -> Iterator[tuple[str, tuple[int, ...]]]:
                 if bond.GetStereo() and not other.GetStereo():
                     raise ValueError("lost double bond stereochemistry")
         result = smiles(product)
-        if result != parent:
+        if result != smiles(mol):
             yield result, site

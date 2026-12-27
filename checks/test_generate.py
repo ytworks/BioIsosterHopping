@@ -1,0 +1,43 @@
+import json
+
+import pytest
+
+from biohop.catalog import Catalog
+from biohop.chemistry import parse, smiles
+from biohop.generate import COLUMNS, generate, select
+
+
+@pytest.fixture(scope="module")
+def db():
+    return Catalog()
+
+
+def test_one_site_only_and_symmetric_history(db):
+    rows, errors = generate(db, [db.rules["AC015-F"]], "acid", "OC(=O)CCC(=O)O")
+    assert not errors and len(rows) == 1
+    item = dict(zip(COLUMNS, rows[0], strict=True))
+    assert item["product_smiles"] == smiles(parse("OC(=O)CCc1nnn[nH]1"))
+    assert json.loads(item["atom_indices"]) == [[0, 1, 2], [5, 6, 7]]
+    assert json.loads(item["rule_ids"]) == ["AC015-F", "AC015-F"]
+
+
+def test_options_do_not_leak(db):
+    def ids(**options):
+        return {r["rule_id"] for r in select(db, **options)}
+
+    assert "AC015-F" in ids(category="acid") and "AC015-R" not in ids()
+    assert "AC015-R" in ids(reverse=True)
+    assert "FG013-F" not in ids() and "FG013-F" in ids(extended=True)
+    assert "FG013-R" not in ids(extended=True) and "FG013-R" not in ids(reverse=True)
+    assert ids(reverse=True, extended=True) == db.rules.keys()
+
+
+def test_multiple_routes_and_preserved_remote_chirality(db):
+    text = "C[C@H](O)Cc1ccccc1"
+    rules = list(select(db))
+    rows, errors = generate(db, rules, "chiral", text)
+    assert not errors
+    assert smiles(parse("C[C@H](O)Cc1ccncc1")) in [r[2] for r in rows]
+    assert rows == generate(db, rules[::-1], "chiral", text)[0]
+    assert len({r[2] for r in rows}) == len(rows)
+    assert all(r[2] != smiles(parse(text)) for r in rows)
