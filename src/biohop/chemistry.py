@@ -15,17 +15,19 @@ def parse(text):
     params = Chem.SmilesParserParams()
     params.parseName = False
     params.allowCXSMILES = False
+    # Inspect atom maps before RDKit can discard a mapped explicit hydrogen.
+    params.removeHs = False
     mol = Chem.MolFromSmiles(text, params) if text.strip() else None
     if not mol or not mol.GetNumAtoms():
         raise ValueError("invalid SMILES")
     if len(Chem.GetMolFrags(mol)) != 1:
         raise ValueError("expected a single component")
     if any(
-        a.GetAtomicNum() == 0 or a.GetAtomMapNum() or a.GetNumRadicalElectrons()
+        a.GetAtomicNum() == 0 or a.HasProp("molAtomMapNumber") or a.GetNumRadicalElectrons()
         for a in mol.GetAtoms()
     ):
         raise ValueError("dummy atoms, radical atoms and atom maps are unsupported")
-    return mol
+    return Chem.RemoveHs(mol)
 
 
 @lru_cache(maxsize=2048)

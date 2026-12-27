@@ -36,3 +36,12 @@ def test_lookup_and_single_molecule(capsys):
     assert any("AC015-F" in json.loads(r["rule_ids"]) for r in rows)
     assert main(["rules", "show", "MISSING"]) == 2
     assert main(["validate"]) == 0
+
+
+def test_hard_link_to_input_cannot_truncate_it(tmp_path):
+    source = tmp_path / "in.csv"
+    source.write_text("id,smiles\na,CC(=O)O\n")
+    dest = tmp_path / "other.csv"
+    dest.hardlink_to(source)
+    assert main(["generate", "--input", str(source), "-o", str(dest)]) == 2
+    assert source.read_text() == "id,smiles\na,CC(=O)O\n"

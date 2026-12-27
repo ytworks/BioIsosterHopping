@@ -5,6 +5,7 @@ import csv
 import json
 import sys
 from contextlib import ExitStack
+from itertools import combinations
 from pathlib import Path
 
 from rdkit import rdBase
@@ -54,7 +55,9 @@ def read_batch(reader):
 def run_batch(args, db, rules):
     report = args.report or (args.output.with_suffix(".issues.csv") if args.output else None)
     paths = [p.resolve() for p in (args.input, args.output, report) if p]
-    if len(paths) != len(set(paths)):
+    if len(paths) != len(set(paths)) or any(
+        a.samefile(b) for a, b in combinations([p for p in paths if p.exists()], 2)
+    ):
         raise ValueError("input, output and report must have different paths")
     with ExitStack() as stack:
         if args.input:

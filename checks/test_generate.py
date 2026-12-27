@@ -65,3 +65,11 @@ def test_no_silent_loss_of_isotope(db):
     assert errors and not rows
     rows, errors = generate(db, rule, "kept", "[13CH3]C(=O)O")
     assert not errors and rows[0][2] == smiles(parse("[13CH3]C(=O)NO"))
+
+
+@pytest.mark.parametrize("text", ["[H:5]OC", "[OH:0]C"])
+def test_maps_cannot_be_hidden_on_removed_hydrogen_or_zero(text):
+    with pytest.raises(ValueError, match="atom maps"):
+        parse(text)
+    assert smiles(parse("[H]OC")) == "CO"
+    assert smiles(parse("[2H]OC")) == "[2H]OC"
