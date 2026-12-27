@@ -9,8 +9,9 @@ pharmacophore comparisons. See the [plan](docs/plans/2026-12-27-biohop.md).
 ## Current Status
 
 The discovery snapshot covers 26 Europe PMC topics plus PubMed, Crossref and
-OpenAlex. An initial build reproduced 242 unique pairs and computed 2,077
-comparisons on capped examples. Curation and review continue in Draft PR #2.
+OpenAlex. Draft PR #2 has an offline catalog, single-site enumeration and
+a CLI. The 256-pair build passed the structural controls and 2,114 comparisons.
+Independent benchmark and distribution checks are in progress.
 
 The progress check and five unit tests passed locally with Python 3.9.6.
 The SessionStart command was tested in a shell outside Claude Code.
@@ -18,6 +19,12 @@ The SessionStart command was tested in a shell outside Claude Code.
 and pushes to main.
 
 ## Change Log
+
+### 2026-12-27 — Add CLI and keep edit failures local
+
+An edit beside an alkene could erase E/Z geometry and prevent further matches.
+Mapped stereo references and separate diagnostics now protect other sites.
+See `checks/test_generate.py` and `checks/test_cli.py`.
 
 ### 2026-12-27 — Test mapped substitutions and compare local features
 

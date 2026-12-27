@@ -36,3 +36,12 @@ jobs:
       - run: uv sync --locked
       - run: .venv/bin/ruff check src research checks
       - run: .venv/bin/python -m pytest -q
+      - name: Test installed CLI outside the checkout
+        run: |
+          uv build --wheel
+          uv venv --python 3.12 /tmp/wheel
+          uv pip install --python /tmp/wheel/bin/python dist/*.whl
+          cd /tmp
+          wheel/bin/biohop validate
+          wheel/bin/biohop generate --smiles 'CC(=O)O' -o products.csv
+          grep -q AC015-F products.csv
