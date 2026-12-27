@@ -1,0 +1,2 @@
+rdkit,features,features_sha256,seed,max_conformers,fit,cap_tie_tolerance_A,distance_summary
+2026.09.3,BaseFeatures.fdef,085f2194651ea7ef9e3740363540173bef1f83b69245db70853bab2e031d9806,271828,50,"proper rotations, both phenyl mappings for one cap or ties, best fit otherwise",0.0001,"minimum,median"

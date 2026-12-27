@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 .claude/settings.local.json
 .claude/worktrees/
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/

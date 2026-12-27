@@ -1,0 +1,12 @@
+candidate,reference_id,reason,decision
+Terminal phenyl to carborane,RGR01,The source distinguishes multiple cage isomers. A neutral single-bond RDKit ring cannot model their skeletal bonding reliably.,excluded
+Terminal phenyl to adamantyl,RGR01,The accessible text of Figures 11 and 12 did not resolve the adamantyl attachment position for both examples.,pending
+"meta-phenylene to cis-2,6-disubstituted [2]-ladderane",RGR02,The comparison in Figure 22 requires an explicit cis configuration with a defined ring junction.,pending
+"ortho-phenylene to 1,2-stellane",RGR02,The fused cage and stereochemistry of Figure 14 require a verified structural mapping.,pending
+"Thiophene to furan, unspecified attachment positions",RGR07,The aggregate ChemBang result does not resolve the matching regioisomers.,pending
+Phenyl to pyrazin-2-yl from the catalogue analysis,RGR07,INCB3284 Table 1 compound 11 supplies assay evidence for the same ring exchange. Keep one pair.,excluded
+"Benzene-1,2,3-triyl to bicyclo[2.1.1]hexane-1,2,4-triyl",RGR15,An alternative topology appears in Fig. S1. Confirmation of the correspondence to the middle substituent is needed.,pending
+Piperazine to 6-aza bridged scaffold,RGR13,"The abstract describes the drug analogue, but the correspondence of its ring exits requires checking the full structures.",pending
+"Unsubstituted meta-phenylene to 1,3-cuneane from sonidegib",RGR17,Fig. 2C concerns a trisubstituted aromatic ring. A simple exchange of two exits alone would not reproduce the change.,excluded
+Pyrazine to azetidine in the oxytocin series,RGR16,The ring families are specified but the attachment positions could not be confirmed.,pending
+Piperidine to piperazine in a phenyl benzamide,RGR10,TG6-264 is described as a piperazine analogue. Check distal nitrogen substitution against the structure before assigning NH.,pending
