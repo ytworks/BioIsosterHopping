@@ -45,3 +45,17 @@ def test_hard_link_to_input_cannot_truncate_it(tmp_path):
     dest.hardlink_to(source)
     assert main(["generate", "--input", str(source), "-o", str(dest)]) == 2
     assert source.read_text() == "id,smiles\na,CC(=O)O\n"
+
+
+def test_batch_id_is_trimmed_in_products_and_diagnostics(tmp_path):
+    source = tmp_path / "in.csv"
+    source.write_text("id,smiles\n good , CC(=O)O \n empty , C \n   , CCO\n")
+    dest = tmp_path / "out.csv"
+    assert main(["generate", "--input", str(source), "-o", str(dest)]) == 1
+    with dest.open() as f:
+        assert {r["input_id"] for r in csv.DictReader(f)} == {"good"}
+    with (tmp_path / "out.issues.csv").open() as f:
+        assert [(r["input_id"], r["status"]) for r in csv.DictReader(f)] == [
+            ("empty", "no_match"),
+            ("4", "invalid_input"),
+        ]

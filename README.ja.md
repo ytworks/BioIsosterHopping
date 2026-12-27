@@ -82,6 +82,7 @@ activity、property、literature、mmp の優先順、同順位は記録 ID 順�
 
 - 単一構造は `--smiles`、複数構造は `--input` で [UTF-8 CSV](examples/molecules.csv)
   を渡します。列名は `id,smiles` とし、各行に異なる ID を付けてください。
+  どちらの列も前後の空白を除いて処理します。
 - 各入力の各部位を独立に 1 回だけ置換します。生成物は立体を含む canonical SMILES で
   並べ、同じ入力行から得た同一生成物をまとめます。先頭の `input_id,input_smiles,product_smiles`
   に続く各列は JSON 配列です。各配列の同じ位置が一つの変換経路に対応します。

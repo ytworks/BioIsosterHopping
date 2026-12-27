@@ -49,7 +49,7 @@ def read_batch(reader):
         if None in row or None in row.values() or not row["id"].strip():
             yield (str(i), "", "malformed row or missing id")
         else:
-            yield (row["id"], row["smiles"].strip(), "")
+            yield (row["id"].strip(), row["smiles"].strip(), "")
 
 
 def run_batch(args, db, rules):

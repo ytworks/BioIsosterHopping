@@ -78,7 +78,7 @@ record and preserve the requested ID in `requested_rule_id`.
 ## Read the output
 
 - Pass either `--smiles` or `--input`. A [UTF-8 batch file](examples/molecules.csv)
-  needs `id,smiles` columns. Use a distinct ID for each molecule.
+  needs `id,smiles` columns. Both values are trimmed. Use a distinct ID for each molecule.
 - Each input row is processed separately. Every edit starts from the parent.
   Products are canonical isomeric SMILES, deduplicated and sorted within each input.
   After `input_id,input_smiles,product_smiles`, all CSV fields contain JSON arrays.
