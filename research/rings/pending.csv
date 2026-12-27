@@ -1,0 +1,7 @@
+candidate,reference_id,reason,decision
+Terminal phenyl to carborane,RGR01,The source distinguishes multiple cage isomers. A neutral single-bond RDKit ring cannot model their skeletal bonding reliably.,excluded
+Terminal phenyl to adamantyl,RGR01,The accessible text of Figures 11 and 12 did not resolve the adamantyl attachment position for both examples.,pending
+"meta-phenylene to cis-2,6-disubstituted [2]-ladderane",RGR02,The comparison in Figure 22 requires an explicit cis configuration with a defined ring junction.,pending
+"meta-phenylene to 1,3-cuneane",RGR02,The cage numbering and correspondence to the two exits in Figure 26 require structure-level verification.,pending
+"ortho-phenylene to 1,2-stellane",RGR02,The fused cage and stereochemistry of Figure 14 require a verified structural mapping.,pending
+"Thiophene to furan, unspecified attachment positions",RGR07,The aggregate ChemBang result does not resolve the matching regioisomers.,pending

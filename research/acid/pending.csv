@@ -1,0 +1,6 @@
+candidate,reference_id,reason,decision
+cis-3-hydroxythietan-3-yl 1-oxide (5),ACR02,Scheme 1 distinguishes cis and trans sulfoxides. The connectivity alone does not specify that face relationship.,pending
+"Ibuprofen analogues 7, 8 and 10",ACR02,"The same three headgroup substitutions are represented by 3, 4 and 6. The ibuprofen series is a separate application in Table 2.",excluded
+Fluorinated phenol 32,ACR03,The same replacement as 7 was measured on a second scaffold. Count the two observations once.,excluded
+Trifluoromethylsulfonyl phenol,ACR03,The authors report unsuccessful conversion to the sulfone following Scheme 2. No measured pair.,excluded
+cis-thietane 1-oxides 21–23,ACR04,Scheme 1 used cis amine 45. Ring stereochemistry needs a specifically validated representation.,pending

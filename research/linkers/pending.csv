@@ -1,0 +1,6 @@
+candidate,reference_id,reason,decision
+Fused lactam to triazole,LKR02,Fig. 9 changes a fused ring system. Isolating a two-point acyclic linker would remove important context.,excluded
+Urea to 2-aminopyrimidin-4-one,LKR07,Fig. 12 does not establish the second exit position in the accessible text.,pending
+Thiourea to 2-methylacrylamide,LKR07,Fig. 17 requires a check of which side was retained and of the alkene geometry.,pending
+Amide to hemiaminal,LKR15,The text following Fig. 4 describes the direct carbonyl reduction product as unstable.,excluded
+Hydrazine and amideoxy series,LKR15,Fig. 4 structures 22 and 23 also modify an adjacent residue. A generic two-point amide edit is insufficient.,excluded
